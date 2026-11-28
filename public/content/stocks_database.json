@@ -18801,7 +18801,7 @@
     "sector": "Gems, Jewellery & Watches",
     "category": "Small Cap",
     "isin": "INE785M01021",
-    "cmp": "\u20b9 14.17",
+    "cmp": "\u20b9 14.16",
     "mcap": "\u20b9 17,781 Cr.",
     "pe": "22.9",
     "industryPe": "42.0x",
@@ -19907,7 +19907,7 @@
         "Last Year": "10%"
       }
     },
-    "chg": 0.07
+    "chg": 0.0
   },
   "NTPC": {
     "symbol": "NTPC",
@@ -41666,7 +41666,7 @@
     "roce": "18.5 %",
     "roe": "16.2 %",
     "debtToEquity": "0.20",
-    "highLow": "\u20b9 1,869.40 / \u20b9 1,304.10",
+    "highLow": "\u20b9 1,869.40 / \u20b9 849.25",
     "foActive": true,
     "about": "Tech Mahindra Ltd is an established Indian corporate constituent operating in Information Technology.",
     "websiteUrl": "https://www.techm.com",
@@ -138834,7 +138834,7 @@
     "sector": "Power",
     "category": "Small Cap",
     "isin": "INE002L01015",
-    "cmp": "\u20b9 55.05",
+    "cmp": "\u20b9 55.20",
     "mcap": 0.0,
     "pe": 22.5,
     "industryPe": 24.0,
@@ -138869,7 +138869,7 @@
     "documents": [],
     "peers": [],
     "compoundingGrowth": {},
-    "chg": 0.02
+    "chg": 0.29
   },
   "SHRIPISTON": {
     "symbol": "SHRIPISTON",
