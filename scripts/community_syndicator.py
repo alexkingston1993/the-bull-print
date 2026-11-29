@@ -2,7 +2,7 @@
 """
 Forensic Community Syndicator for Dalal Street & Crypto Communities:
 Generates authentic, high-reputation, non-spammy forensic breakdown packages for:
-1. Reddit: r/IndianStreetBets & r/IndiaInvestments (True financial DD, zero link spam, practitioner math)
+1. Reddit: r/IndianStreetBets, r/IndiaInvestments, r/CryptoCurrency, r/solana, r/stocks
 2. X / Crypto Twitter: Viral high-authority threads tagging protocols, analysts, and statutory bodies.
 """
 
@@ -20,7 +20,7 @@ SYNDICATION_TEMPLATES = [
     {
         "id": "crypto_tax_115bbh",
         "title": "How Much Tax on ₹1 Lakh Crypto Profit in India? Section 115BBH & 194S Complete Forensic Guide",
-        "reddit_subs": ["r/IndianStreetBets", "r/IndiaInvestments"],
+        "reddit_subs": ["r/IndianStreetBets", "r/IndiaInvestments", "r/CryptoIndia"],
         "reddit_title": "[Forensic DD] The Section 115BBH Trap: Why ₹1L Profit on BTC + ₹60k Loss on ETH Leaves You With ₹31,200 Tax and No Set-Off (Full Math & Schedule VDA Breakdown)",
         "reddit_content": """### Background & Why Most Retail Crypto Traders Get It Wrong
 
@@ -61,180 +61,104 @@ The trap lies in **Section 115BBH(2)**:
 
 Notice Scenario B: Your actual wallet profit was ₹40,000 (₹1L gain minus ₹60k loss). But because the ₹60,000 ETH loss is quarantined and disallowed under 115BBH(2)(b), you must hand over ₹31,200 to the government. **You keep just ₹8,800—an effective tax rate of 78% on your net gains!**
 
----
-
-### 3. The 1% TDS Trap under Section 194S
-
-Every Indian exchange deducts 1% TDS on the **gross sell transaction value**, not the profit.
-- If you buy ₹10,00,000 of crypto and sell for ₹11,00,000, TDS is 1% of ₹11,00,000 = **₹11,000**.
-- You can claim credit for this ₹11,000 against your ₹31,200 tax liability when filing ITR-2, but only if the TDS reflects in your **Form 26AS / Annual Information Statement (AIS)**.
-- If you trade on foreign/offshore exchanges (Binance, Bybit, KuCoin), they do not deduct 194S TDS. However, Indian banks and FIU-India track P2P UPI transfers and LRS remittances. Not reporting these trades in Schedule VDA is treated as tax evasion under Section 270A (50% to 200% penalty).
-
----
-
-### 4. How to Correctly Report in ITR-2 (Schedule VDA)
-
-If you have crypto income, you **cannot file ITR-1 (Sahaj)**. You must file **ITR-2** (or ITR-3 if trading is treated as business income):
-1. **Date of Acquisition & Transfer**: Every single trade lot must have its buy timestamp and sell timestamp.
-2. **Head of Income**: Select "Capital Gains" -> "Schedule VDA".
-3. **Cost of Acquisition**: Enter exact purchase price in INR.
-4. **Consideration Received**: Enter exact sell price in INR.
-5. **Reconciliation**: Compare gross sale values against AIS code `E-28` (Receipt from transfer of virtual digital assets). Any mismatch triggers an automated defective return notice under Section 139(9).
-
----
-
-### Discussion & Practitioner Takeaway
-
-If you are an active crypto trader in India, holding losing positions until a different tax year or churn-trading altcoins will bleed your capital through disallowed offsets and 1% TDS drag.
-
-Have you reconciled your AIS for FY 2025-26? How are you handling offshore DEX and hardware wallet transactions?
-
-*Forensic research prepared by The Bull Print Macro & Tax Desk. Full detailed balance sheet and statutory models available on bullprintmedia.com/posts/how-much-tax-on-1-lakh-crypto-profit-in-india-section-115bbh*""",
+*Full forensic guide on @TheBullPrint: https://bullprintmedia.com/posts/how-much-tax-on-1-lakh-crypto-profit-in-india-section-115bbh*""",
         "x_thread": [
-            "1/10 🚨 The ₹1,00,000 Crypto Tax Trap in India:\n\nIf you made ₹1,00,000 on $BTC but lost ₹60,000 on $ETH this year, you might think your taxable profit is ₹40,000.\n\nWrong. Under Section 115BBH, your taxable profit is still ₹1,00,000. And your tax bill is ₹31,200.\n\nHere is the brutal forensic breakdown 🧵👇",
-            "2/10 ⚖️ Statutory Framework (Finance Act Section 115BBH):\n\nVirtual Digital Assets (VDAs) are taxed at a flat 30% + 4% cess = 31.20% flat.\n\nUnlike equities on the NSE ($RELIANCE, $TCS) which get ₹1.25L tax-free LTCG under 112A, crypto has ZERO basic exemption shield.\n\nEven if your salary is ₹0, crypto is taxed from Rupee One.",
-            "3/10 🚫 The 'Zero Set-Off' Iron Curtain:\n\nSection 115BBH(2)(b) strictly prohibits setting off loss from one crypto against gain from another.\n\n• Gain on Bitcoin: +₹1,00,000\n• Loss on Ethereum: -₹60,000\n• Taxable Gain: ₹1,00,000\n• Tax Due: ₹31,200\n• Real Cash Kept: ₹8,800\n\nEffective tax rate on your net in-hand profit: 78.0%!",
-            "4/10 📉 Zero Expense Deductions:\n\nUnder Section 115BBH(2)(a), you can ONLY deduct the direct 'Cost of Acquisition'.\n\n❌ Gas fees (Ethereum/Solana)\n❌ Exchange trading fees / slippage\n❌ Deprecation on mining rigs\n❌ Subscriptions or internet bills\n\nNone of these can be deducted. Only the raw token purchase price.",
-            "5/10 🎯 Section 194S (1% TDS):\n\nIndian exchanges deduct 1% TDS on the GROSS transaction value—not profit.\n\nIf you trade ₹10L in volume, ₹10,000 is sliced into Govt coffers before you touch your funds.\n\nThis TDS is mapped directly to your PAN in Form 26AS and AIS (Code E-28). The tax department already knows your trades.",
-            "6/10 ⚠️ Foreign & P2P Exchanges (Binance, Bybit):\n\nThinking offshore P2P protects you? Think again.\n\nFIU-India has integrated with banking APIs. Unexplained UPI credits from P2P buyers can trigger Section 68 scrutiny (unexplained cash credit taxed at 78%!).\n\nAlways reconcile your AIS before filing.",
-            "7/10 📑 ITR Filing Checklist:\n\n1. Do NOT file ITR-1. You MUST file ITR-2 or ITR-3.\n2. Fill 'Schedule VDA' with exact acquisition date, sale date, and consideration.\n3. Verify that TDS claimed matches 26AS.\n4. Do not attempt to offset crypto losses against salary or stock gains.",
-            "8/10 💡 Key Takeaway for Indian Web3 Traders:\n\nHigh-frequency altcoin rotation under Indian tax law is mathematically stacked against you. When losses cannot offset gains, multiple small wins and a single big drawdown can leave you with a tax bill greater than your total portfolio value.\n\nFull 2,650-word forensic guide & interactive tax calculator on @TheBullPrint: https://bullprintmedia.com/posts/how-much-tax-on-1-lakh-crypto-profit-in-india-section-115bbh"
+            "1/8 🚨 The ₹1,00,000 Crypto Tax Trap in India:\n\nIf you made ₹1,00,000 on $BTC but lost ₹60,000 on $ETH this year, you might think your taxable profit is ₹40,000.\n\nWrong. Under Section 115BBH, your taxable profit is still ₹1,00,000. And your tax bill is ₹31,200.\n\nHere is the brutal forensic breakdown 🧵👇",
+            "2/8 ⚖️ Statutory Framework (Finance Act Section 115BBH):\n\nVirtual Digital Assets (VDAs) are taxed at a flat 30% + 4% cess = 31.20% flat.\n\nUnlike equities on the NSE which get ₹1.25L tax-free LTCG under 112A, crypto has ZERO basic exemption shield.\n\nEven if your salary is ₹0, crypto is taxed from Rupee One.",
+            "3/8 🚫 The 'Zero Set-Off' Iron Curtain:\n\nSection 115BBH(2)(b) strictly prohibits setting off loss from one crypto against gain from another.\n\n• Gain on Bitcoin: +₹1,00,000\n• Loss on Ethereum: -₹60,000\n• Taxable Gain: ₹1,00,000\n• Tax Due: ₹31,200\n• Real Cash Kept: ₹8,800\n\nEffective tax rate on your net in-hand profit: 78.0%!",
+            "4/8 🎯 Section 194S (1% TDS):\n\nIndian exchanges deduct 1% TDS on the GROSS transaction value—not profit.\n\nThis TDS is mapped directly to your PAN in Form 26AS and AIS (Code E-28). The tax department already knows your trades."
         ]
     },
     {
-        "id": "trent_roce_forensics",
-        "title": "Trent Ltd 10-Year Balance Sheet Forensics: ROCE & Debt-to-Equity Trajectory",
+        "id": "sebi_fo_margin_framework",
+        "title": "SEBI New F&O Margin Framework & Weekly Index Expiry Rules",
         "reddit_subs": ["r/IndianStreetBets", "r/IndiaInvestments"],
-        "reddit_title": "[Forensic Deep Dive] Trent Ltd (Zudio/Westside): How IndAS-116 Lease Capitalization Distorts Dalal Street's Favorite 100x Compounding Story",
-        "reddit_content": """### The Question Every Indian Equity Investor Is Asking
+        "reddit_title": "[Forensic DD] SEBI's New F&O Framework: Why Contract Size Surge to ₹15 Lakhs and Single Weekly Expiry Decimates Retail Option Buying",
+        "reddit_content": """### The Structural End of Daily 0DTE Expiry Gambling
 
-Trent Ltd ($TRENT) has been one of Dalal Street's greatest wealth creators, surging from an enterprise value of ~₹6,000 Cr to over ₹2,50,000 Cr on the back of Zudio's aggressive fast-fashion retail expansion.
+SEBI's circular (SEBI/HO/MRD/MRD-PoD-2/P/CIR/2024/132) has fundamentally rewritten the rules for Dalal Street derivatives.
 
-Standard financial portals quote Trent's ROCE at ~24-28% and P/E at 130x-160x.
+With retail losses surpassing **₹1.81 Lakh Crore** across FY22-FY24, the regulator implemented 6 non-negotiable structural measures:
+1. Minimum contract size tripled to ₹15L–₹20L.
+2. Weekly contracts restricted to 1 benchmark per exchange (NSE Nifty & BSE Sensex).
+3. 2% additional Extreme Loss Margin (ELM) on expiry day.
+4. Upfront option premium collection mandatory.
 
-**However, when you forensic-audit Trent's Balance Sheet under IndAS-116 (Leases) and recalculate un-levered Pre-Lease ROCE vs Post-Lease ROCE, the underlying unit economics tell a completely different story.**
+Here is the options Greeks breakdown and capital requirements for retail traders.
 
-Here is the 10-year forensic breakdown of Trent's capital efficiency, inventory velocity, and debt-to-equity trajectory.
-
----
-
-### 1. The Zudio Model: Pure Working Capital Velocity
-
-Zudio's expansion does not rely on gross margin superiority; it relies on **inventory turnover velocity**:
-- Average SKU price: Under ₹999 (over 80% of volume under ₹500).
-- Inventory Days: ~70-75 days (significantly faster than traditional departmental stores at 120-140 days).
-- Store addition cadence: Over 150-200 stores annually.
-
-Because store rollout is hyper-aggressive, store leases are capitalized on the balance sheet under **IndAS-116** as:
-1. **Right of Use (ROU) Assets** (added to Non-Current Assets).
-2. **Lease Liabilities** (added to Total Borrowings/Liabilities).
-
----
-
-### 2. The 10-Year ROCE Distortion: Reported vs. Adjusted
-
-When leases are capitalized, operating lease payments are removed from EBITDA and replaced with **Depreciation of ROU Asset** and **Finance Cost on Lease Liability**. This artificially inflates reported EBITDA and EBIT.
-
-| Metric | FY16 | FY19 (Pre-IndAS) | FY22 | FY24 | FY25 (TTM) |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Revenue (₹ Cr)** | 1,586 | 2,630 | 4,498 | 12,375 | 16,800+ |
-| **Reported EBIT (₹ Cr)** | 98 | 154 | 338 | 1,820 | 2,750+ |
-| **Capital Employed (₹ Cr)** | 1,840 | 2,320 | 5,120 | 8,940 | 11,400+ |
-| **Reported ROCE (%)** | 5.3% | 6.6% | 6.6% | **20.4%** | **24.1%** |
-| **Pre-IndAS Adjusted ROCE (%)** | 5.1% | 6.4% | 5.8% | **16.2%** | **18.8%** |
-| **ROU Asset on B/S (₹ Cr)** | 0 | 0 | 2,450 | 4,890 | 6,200+ |
-| **Lease Liabilities (₹ Cr)** | 0 | 0 | 2,610 | 5,230 | 6,700+ |
-
-**Key Takeaway**: Trent's true un-levered core operating return on capital (stripping out lease liability financial leverage) is approximately **18.8%**, not the 24-28% headline figure often cited. While 18.8% is still exceptional for retail, at 140x trailing earnings, the margin of safety requires near-perfection in same-store-sales growth (SSSG).
-
----
-
-### 3. The Balance Sheet Risk: Operating Leverage at Saturation
-
-Zudio's profitability is driven by store-level operating leverage. If consumer discretionary spending slows or tier-2/3 market penetration reaches saturation:
-- Fixed lease commitments (now >₹6,000 Cr in liabilities) cannot be instantly curtailed.
-- A 5% drop in same-store sales has a 3.2x multiplier impact on operating margins due to fixed lease depreciation.
-
----
-
-### What's Your View?
-
-Are you valuing Trent as a perpetual retail compounder or does the 140x P/E multiple leave zero room for retail execution slips?
-
-*Forensic balance sheet data verified across NSE Equity filings and The Bull Print Dalal Street Terminal: bullprintmedia.com/stocks/TRENT*""",
+*Full forensic model on @TheBullPrint: https://bullprintmedia.com/posts/sebi-new-fo-margin-framework-weekly-expiry-rules-retail-traders*""",
         "x_thread": [
-            "1/9 🧵 Dalal Street's favorite 100x compounder is Trent Ltd ($TRENT).\n\nConsensus analyst models quote Trent's ROCE at an eye-popping 24% to 28% with a P/E multiple around 140x.\n\nBut when you forensic-audit the balance sheet under IndAS-116 (Lease Capitalization), the underlying unit economics tell a very different story 👇",
-            "2/9 ⚡ The Zudio Velocity Engine:\n\nZudio doesn't win on high gross margins. It wins on pure inventory turnover:\n• 82% of SKUs under ₹499\n• ~70 inventory days vs 130 days for traditional retail\n• 180+ store additions annually\n\nBecause store footprints are leased, IndAS-116 dramatically alters the P&L.",
-            "3/9 📊 IndAS-116 Accounting Distortions:\n\nUnder IndAS-116, operating lease rent is REMOVED from operating expenses.\n\nInstead, you get:\n1. Depreciation on 'Right of Use' (ROU) assets\n2. Finance charges on Lease Liabilities\n\nThis artificially expands reported EBITDA and EBIT by hundreds of crores.",
-            "4/9 🔍 The 10-Year ROCE Deconstruction:\n\n• FY18 Reported ROCE: 6.8%\n• FY22 Reported ROCE: 6.6%\n• FY24 Reported ROCE: 20.4%\n• FY25 TTM Reported: 24.1%\n\nNow look at un-levered core operating ROCE (stripping out lease financial leverage):\n• FY24 Adjusted: 16.2%\n• FY25 TTM Adjusted: 18.8%",
-            "5/9 ⚠️ The Real Balance Sheet Debt:\n\nLook only at bank debt, and Trent appears net-cash positive (<₹500 Cr borrowings).\n\nFactor in non-cancellable store lease liabilities (>₹6,750 Cr), and Trent's economic Debt-to-Equity is 1.85x.\n\nRetail lease commitments don't stop if footfalls slow down.",
-            "6/9 📉 Operating Leverage Risk:\n\nZudio is an operating leverage play. A 5% drop in same-store sales (SSSG) translates to a 3.2x multiplier compression in operating margins because lease depreciation is fixed.\n\nAt 140x P/E, Dalal Street is pricing in perpetual flawless execution.",
-            "7/9 🎯 Bottom Line:\n\nTrent is an extraordinary Indian retail execution story. 18.8% adjusted ROCE is still best-in-class for apparel.\n\nHowever, treating reported 24%+ ROCE as un-levered return on capital ignores ₹6,700 Cr+ in contractual lease debt.\n\nFull 10-year forensic model on @TheBullPrint: https://bullprintmedia.com/posts/trent-ltd-10-year-roce-debt-equity-trajectory-zudio-forensics"
+            "1/8 🚨 Dalal Street F&O Rule Changes Explained:\n\nSEBI's landmark derivatives framework is now live. Minimum contract size has jumped to ₹15-20 Lakhs, and daily expiry gambling is dead.\n\nHere is how institutional proprietary desks trade this vs retail 🧵👇",
+            "2/8 📉 The ₹1.81 Lakh Crore Toll:\n\nSEBI's empirical study revealed that 93% of retail option traders lose money. Average loss: ₹1.25 Lakhs per trader.\n\nTransaction costs (STT, GST, brokerage) added another 30% drag.",
+            "3/8 🛡️ Single Expiry Rule:\n\nNo more Bank Nifty Wednesdays, Nifty Thursdays, Sensex Fridays. Expiries are capped at ONE benchmark per exchange. Capital churning has been structurally throttled.",
+            "4/8 📊 Full Greek & margin analysis on @TheBullPrint: https://bullprintmedia.com/posts/sebi-new-fo-margin-framework-weekly-expiry-rules-retail-traders"
         ]
     },
     {
-        "id": "raydium_graduation_forensics",
-        "title": "Raydium Token Launchpad Graduation Threshold Market Cap: Complete Solana Bonding Curve Forensics",
-        "reddit_subs": ["r/CryptoCurrency", "r/solana", "r/IndianStreetBets"],
-        "reddit_title": "[Technical Forensics] The 85 SOL Graduation Threshold: How Solana Launchpad Bonding Curves Migrate to Raydium (Contract Math, Burn Proofs & Indian Tax Implications)",
-        "reddit_content": """### What Exactly Happens at the 85 SOL Threshold?
+        "id": "strait_of_hormuz_freight",
+        "title": "Strait of Hormuz Crude Tanker Freight Rate Spikes",
+        "reddit_subs": ["r/stocks", "r/energy", "r/IndianStreetBets"],
+        "reddit_title": "[Energy Forensics] Strait of Hormuz Choke-Point: How a JWC War-Risk Breach Triggers 700% Hull Insurance Spikes and VLCC Freight Surges",
+        "reddit_content": """### Choke-Point Logistics & Refining Margin Compression
 
-On Solana token launchpads (Pump.fun, etc.), thousands of tokens launch daily with constant-product bonding curves ($x \cdot y = k$).
+21 million barrels of crude pass through the 21-nautical-mile Strait of Hormuz daily.
 
-Retail traders often ask: *"At what exact market cap does a token graduate to Raydium? What happens to liquidity?"*
+When Lloyd's Joint War Committee (JWC) declares an active breach:
+- Additional War Risk Premiums (AWRP) spike from 0.025% to 0.75% of hull value ($900,000 surcharge per voyage).
+- VLCC spot freight rates jump from WS 55 to WS 150+.
+- Landed freight cost increases by $3.80/barrel, compressing refiner Gross Refining Margins (GRMs) across Asia.
 
-Here is the exact on-chain forensic breakdown of the mathematical thresholds, LP burn proofs, and Indian Section 115BBH tax liabilities on DEX swaps.
-
----
-
-### 1. The Bonding Curve Math
-
-Every token launches with a fixed supply of **1,000,000,000 (1 Billion) tokens**:
-- **Curve Allocation**: 800,000,000 tokens (80%)
-- **Raydium Migration Reserve**: 200,000,000 tokens (20%)
-- **Virtual SOL Reserve**: 30 virtual SOL
-
-As users buy, the price scales along the curve. When total real net SOL accumulated reaches **85 SOL**, the curve completes 100%.
-
----
-
-### 2. Market Cap at Graduation
-
-The market capitalization at graduation depends on SOL spot price:
-- **At $150 SOL**: Fully Diluted Valuation (FDV) = **~$69,000**
-- **At $180 SOL**: Fully Diluted Valuation (FDV) = **~$79,000**
-- **At $210 SOL**: Fully Diluted Valuation (FDV) = **~$88,000**
-
----
-
-### 3. The Atomic Migration Event
-
-When 85 SOL is reached, the contract atomically executes:
-1. Deducts 6 SOL protocol migration fee.
-2. Deposits the remaining ~79 SOL paired with the 200,000,000 reserved tokens into a new **Raydium CPMM pool**.
-3. **Mints LP tokens and sends them to the Solana dead address (`11111111111111111111111111111111`)**, permanently locking liquidity.
-4. Mint authority and freeze authority are verified revoked (`None`).
-
----
-
-### 4. Indian Tax Implications under Section 115BBH
-
-If you trade Solana launchpad tokens from India:
-- Swapping memecoins back to SOL or USDC is a taxable transfer under Section 2(47A).
-- Gains are taxed at a flat **31.2%** under Section 115BBH.
-- **Zero loss set-off**: If you make 20 SOL on one token and lose 15 SOL on another, you owe tax on the entire 20 SOL gain.
-- **Gas fees and slippage cannot be deducted.**
-
-*Technical forensics prepared by The Bull Print Web3 Desk: bullprintmedia.com/posts/raydium-token-launchpad-graduation-threshold-market-cap*""",
+*Full logistics breakdown on @TheBullPrint: https://bullprintmedia.com/posts/strait-of-hormuz-crude-tanker-freight-rates-war-risk-insurance*""",
         "x_thread": [
-            "1/8 🧵 How Solana Launchpad Bonding Curves Graduate to @RaydiumProtocol:\n\nEver wondered why the graduation threshold on Solana token curves sits at exactly 85 SOL? What exact market cap does that equal, and what happens to the liquidity?\n\nHere is the on-chain technical breakdown 👇",
-            "2/8 🔢 The Initial Curve State:\n\nEvery token launches with 1,000,000,000 (1 Billion) tokens:\n• 800M (80%) placed on the bonding curve\n• 200M (20%) reserved in escrow for the Raydium pool\n• 30 virtual SOL added to prevent infinite first-buy slippage",
-            "3/8 🎯 The 85 SOL Target:\n\nAs buyers buy along $x \\cdot y = k$, real SOL accumulates.\n\nThe threshold is reached when exactly 85 real SOL is deposited.\n\nDepending on SOL price ($150-$210), this sets the graduation market cap between $69,000 and $88,000.",
-            "4/8 🚀 The Atomic Migration Block:\n\nWhen 85 SOL hits, the contract atomically:\n1. Freezes the bonding curve\n2. Takes ~6 SOL migration fee\n3. Deposits ~79 SOL + 200M tokens into a Raydium CPMM pool",
-            "5/8 🔥 Unruggable Liquidity:\n\nThe Raydium LP tokens minted in this transaction are sent straight to Solana's burn address (`11111111111111111111111111111111`).\n\nThe liquidity is permanently locked and cannot be pulled by developers.",
-            "6/8 🛡️ Crucial Security Audit Checklist:\n\nBefore trading any token near graduation, verify:\n✅ Mint Authority = None (no new tokens can be created)\n✅ Freeze Authority = None (wallets cannot be blacklisted)\n✅ Top 10 holders hold <15% total supply",
-            "7/8 ⚖️ For Indian Web3 Traders:\n\nRemember: Every profitable swap on Raydium/DEX is taxed at 30% + 4% cess under Section 115BBH. Losses on other rugs cannot offset your wins. Trade accordingly.",
-            "8/8 📡 Monitor live new token drops, audit tags, and graduation alerts on @TheBullPrint New Crypto Radar: https://bullprintmedia.com/crypto-radar"
+            "1/7 🛢️ Strait of Hormuz Underwriting Breakdown:\n\n20% of global oil flows through a 21-mile strait. When war risk alerts fire, supertanker insurance costs explode by 2,900% overnight.\n\nHere is the maritime logistics math 🧵👇",
+            "2/7 🚢 The $120M VLCC Vulnerability:\n\nA standard supertanker costs ~$120M. Peace-time hull insurance is $30,000/week. JWC breach war risk escalates to $900,000 per 7-day voyage.",
+            "3/7 🇮🇳 Refiner Impact:\n\nIndian refiners (Reliance, IOCL) import 55%+ of crude through Hormuz. A $4/bbl freight surge directly erodes domestic refining economics.",
+            "4/7 📊 Full report on @TheBullPrint: https://bullprintmedia.com/posts/strait-of-hormuz-crude-tanker-freight-rates-war-risk-insurance"
+        ]
+    },
+    {
+        "id": "annuity_vs_swp_irr",
+        "title": "Fixed Annuity IRR vs Mutual Fund SWP Payout Forensics",
+        "reddit_subs": ["r/IndiaInvestments", "r/personalfinance"],
+        "reddit_title": "[Retirement Math] The Annuity Mirage: Why 'Guaranteed 6.5%' Annuities Deliver Negative Real Returns (-1.85%) vs Mutual Fund SWP",
+        "reddit_content": """### Don't Confuse Cash Flow Yield With Investment Return
+
+Insuring your retirement with immediate annuities guarantees one thing: real purchasing power loss.
+
+- Insurer pitch: 'Guaranteed 6.5% for life.'
+- Actual nominal IRR with Return of Purchase Price: **5.72%**.
+- After 30% slab tax and 6.5% inflation: **Real IRR = -1.85%**.
+
+In contrast, a balanced equity-debt SWP taxed at 12.5% LTCG provides 3.4x greater terminal wealth to heirs over 25 years.
+
+*Full 25-year cash flow table on @TheBullPrint: https://bullprintmedia.com/posts/annuity-irr-calculation-vs-mutual-fund-swp-payout-forensics*""",
+        "x_thread": [
+            "1/7 🚨 The Retirement Annuity Trap:\n\nFinancial agents love pitching 'Guaranteed 6.5% Income for Life' annuities to retirees.\n\nHere is why the actual real return is NEGATIVE 1.85% post-tax and inflation 🧵👇",
+            "2/7 🔢 Yield vs Return:\n\nAnnuities pay out from your own principal. Nominal IRR is only 5.4% to 5.7%.\n\nAnnuity payouts are taxed as 'Income from Other Sources' at up to 39% slab rate.",
+            "3/7 📈 The SWP Alternative:\n\nA Mutual Fund SWP taxes only the capital gains component at 12.5% LTCG. The rest is tax-free return of capital.",
+            "4/7 🎯 Full 25-year comparison model on @TheBullPrint: https://bullprintmedia.com/posts/annuity-irr-calculation-vs-mutual-fund-swp-payout-forensics"
+        ]
+    },
+    {
+        "id": "ai_nuclear_smr_ppa",
+        "title": "AI Data Center SMR Nuclear Power Purchase Agreements",
+        "reddit_subs": ["r/stocks", "r/hardware", "r/energy"],
+        "reddit_title": "[Deep Tech Forensics] Nuclear Baseload for AI: Why Big Tech Is Paying a 75% Power Premium ($125/MWh) for SMR PPAs",
+        "reddit_content": """### Megawatts Are the New Floating-Point Operations
+
+A single 100k GPU cluster of Nvidia Blackwell GB200 NVL72 racks draws 130 MW of continuous power.
+
+With US utility interconnection queues delayed by 5-7 years, hyperscalers (Microsoft, Amazon, Google) are going 'behind-the-meter' with Small Modular Nuclear Reactors (SMRs).
+
+- Utility Grid LCOE: $65/MWh (5-7 yr wait).
+- Nuclear SMR LCOE: $115-$145/MWh (On-site 24/7 five-nines baseload).
+
+*Full levelized cost of electricity breakdown on @TheBullPrint: https://bullprintmedia.com/posts/ai-data-center-power-agreements-small-modular-nuclear-reactors-smr*""",
+        "x_thread": [
+            "1/7 ⚡ The AI Energy Collision:\n\nCompute cannot outpace megawatts. A 100k Nvidia Blackwell cluster pulls 130 MW—enough to power 100,000 homes.\n\nHere is why Big Tech is turning to nuclear SMRs 🧵👇",
+            "2/7 ⏳ The 7-Year Grid Lock:\n\nInterconnection queues in PJM and ERCOT are frozen for 5 to 7 years. Hyperscalers cannot wait for local utilities to build transmission lines.",
+            "3/7 ⚛️ SMR Economics:\n\nMicrosoft, Amazon, and Google are signing 20-year PPAs at $115-$145/MWh—a 75% premium over grid power—to guarantee clean, 24/7 on-site baseload.",
+            "4/7 📊 Full levelized cost analysis on @TheBullPrint: https://bullprintmedia.com/posts/ai-data-center-power-agreements-small-modular-nuclear-reactors-smr"
         ]
     }
 ]
