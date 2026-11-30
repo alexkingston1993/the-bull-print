@@ -12,6 +12,34 @@ const AFFILIATE_LINKS: Record<string, string> = {
 const GITHUB_API = 'https://api.github.com';
 const TELEMETRY_VAR = 'AFFILIATE_TELEMETRY_JSON';
 
+const BOT_PATTERNS = [
+  /bot\b/i, /spider/i, /crawl/i, /google/i, /bing/i, /yandex/i, /baidu/i,
+  /duckduck/i, /yahoo/i, /semrush/i, /ahref/i, /mj12/i, /slurp/i,
+  /mediapartners/i, /feedfetcher/i, /facebookexternalhit/i, /twitterbot/i,
+  /whatsapp/i, /telegrambot/i, /linkedinbot/i, /applebot/i, /petalbot/i,
+  /bytespider/i, /indexnow/i, /curl\//i, /wget\//i, /python/i, /postman/i,
+  /headless/i, /lighthouse/i, /inspect/i, /uptimerobot/i, /vercel/i
+];
+
+function isAutomatedBot(userAgent: string | null, request: NextRequest): boolean {
+  if (!userAgent || userAgent.trim().length === 0) {
+    return true; // Headless requests without User-Agent
+  }
+  for (const pattern of BOT_PATTERNS) {
+    if (pattern.test(userAgent)) return true;
+  }
+  const purpose = (
+    request.headers.get('purpose') ||
+    request.headers.get('sec-purpose') ||
+    request.headers.get('x-purpose') ||
+    ''
+  ).toLowerCase();
+  if (purpose.includes('prefetch') || purpose.includes('preview')) {
+    return true;
+  }
+  return false;
+}
+
 interface TelemetryShape {
   total_clicks: number;
   brokers: Record<string, number>;
@@ -99,17 +127,24 @@ export async function GET(
   // the redirect ALWAYS fires (no lost clicks, no failed/slow redirects).
   const repo = process.env.GITHUB_REPO || 'alexkingston1993/the-bull-print';
   const token = process.env.GITHUB_PAT_TOKEN || process.env.GITHUB_TOKEN || '';
-  await Promise.race([
-    trackAffiliateClick(
-      repo,
-      token,
-      brokerKey,
-      request.nextUrl.searchParams.get('utm_source') || '',
-      request.nextUrl.searchParams.get('utm_medium') || '',
-      request.nextUrl.searchParams.get('utm_campaign') || ''
-    ),
-    new Promise((resolve) => setTimeout(resolve, 1200)),
-  ]);
+
+  const userAgent = request.headers.get('user-agent');
+  const isBot = isAutomatedBot(userAgent, request);
+
+  // Only track genuine human clicks — discard search engine crawlers & automated scrapers
+  if (!isBot) {
+    await Promise.race([
+      trackAffiliateClick(
+        repo,
+        token,
+        brokerKey,
+        request.nextUrl.searchParams.get('utm_source') || '',
+        request.nextUrl.searchParams.get('utm_medium') || '',
+        request.nextUrl.searchParams.get('utm_campaign') || ''
+      ),
+      new Promise((resolve) => setTimeout(resolve, 1200)),
+    ]);
+  }
 
   // Parse incoming UTMs from YouTube descriptions, email newsletters, or social links
   const urlObj = new URL(targetUrl);

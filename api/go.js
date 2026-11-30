@@ -10,6 +10,29 @@ const AFFILIATE_LINKS = {
 const GITHUB_API = 'https://api.github.com';
 const TELEMETRY_VAR = 'AFFILIATE_TELEMETRY_JSON';
 
+const BOT_PATTERNS = [
+  /bot\b/i, /spider/i, /crawl/i, /google/i, /bing/i, /yandex/i, /baidu/i,
+  /duckduck/i, /yahoo/i, /semrush/i, /ahref/i, /mj12/i, /slurp/i,
+  /mediapartners/i, /feedfetcher/i, /facebookexternalhit/i, /twitterbot/i,
+  /whatsapp/i, /telegrambot/i, /linkedinbot/i, /applebot/i, /petalbot/i,
+  /bytespider/i, /indexnow/i, /curl\//i, /wget\//i, /python/i, /postman/i,
+  /headless/i, /lighthouse/i, /inspect/i, /uptimerobot/i, /vercel/i
+];
+
+function isAutomatedBot(userAgent, reqHeaders = {}) {
+  if (!userAgent || typeof userAgent !== 'string' || userAgent.trim().length === 0) {
+    return true; // Headless requests without User-Agent
+  }
+  for (const pattern of BOT_PATTERNS) {
+    if (pattern.test(userAgent)) return true;
+  }
+  const purpose = (reqHeaders['purpose'] || reqHeaders['sec-purpose'] || reqHeaders['x-purpose'] || '').toLowerCase();
+  if (purpose.includes('prefetch') || purpose.includes('preview')) {
+    return true;
+  }
+  return false;
+}
+
 function blankTelemetry() {
   return { total_clicks: 0, brokers: {}, campaigns: {}, updated_at: '' };
 }
@@ -81,14 +104,17 @@ export default async function handler(req, res) {
   const repo = process.env.GITHUB_REPO || 'alexkingston1993/the-bull-print';
   const token = process.env.GITHUB_PAT_TOKEN || process.env.GITHUB_TOKEN || '';
 
-  // Bounded-wait telemetry: serverless freezes after res.end() and kills
-  // fire-and-forget promises, so we track FIRST but cap the wait at ~1.2s —
-  // the redirect ALWAYS fires (no lost clicks, no failed/slow redirects).
-  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-  await Promise.race([
-    trackAffiliateClick(repo, token, key, utm_medium, utm_campaign).catch(() => {}),
-    sleep(1200),
-  ]);
+  const userAgent = req.headers['user-agent'] || '';
+  const isBot = isAutomatedBot(userAgent, req.headers);
+
+  // Only track genuine human visitors — completely ignore search spiders & bots
+  if (!isBot) {
+    const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+    await Promise.race([
+      trackAffiliateClick(repo, token, key, utm_medium, utm_campaign).catch(() => {}),
+      sleep(1200),
+    ]);
+  }
 
   const url = new URL(target);
   url.searchParams.set('utm_source', utm_source || 'youtube');
