@@ -1,14 +1,14 @@
 {
   "provider": "vercel-edge-cron",
-  "session": "market_open",
-  "timestamp": "2026-11-30T03:29:26.544Z",
+  "session": "mid_day",
+  "timestamp": "2026-11-30T09:32:18.647Z",
   "crypto_sync": {
     "status": "SUCCESS",
     "source": "Binance Official 24hr Ticker",
     "pairs_updated": 243,
-    "btc_usd": 60337.33,
-    "eth_usd": 1670.56,
-    "sol_usd": 71.89
+    "btc_usd": 59263.71,
+    "eth_usd": 1651.79,
+    "sol_usd": 71.38
   },
   "stocks_sync": {
     "status": "SUCCESS",
@@ -16,41 +16,41 @@
     "sample": [
       {
         "symbol": "RELIANCE",
-        "cmp": "₹ 1,382.60",
-        "cmp_num": 1382.6,
-        "chg": -0.97
+        "cmp": "₹ 1,385.10",
+        "cmp_num": 1385.1,
+        "chg": 0.18
       },
       {
         "symbol": "TCS",
-        "cmp": "₹ 2,572.50",
-        "cmp_num": 2572.5,
-        "chg": -2.57
+        "cmp": "₹ 2,609.70",
+        "cmp_num": 2609.7,
+        "chg": 1.45
       },
       {
         "symbol": "HDFCBANK",
-        "cmp": "₹ 857.25",
-        "cmp_num": 857.25,
-        "chg": -0.55
+        "cmp": "₹ 872.75",
+        "cmp_num": 872.75,
+        "chg": 1.81
       },
       {
         "symbol": "BHARTIARTL",
-        "cmp": "₹ 2,067.90",
-        "cmp_num": 2067.9,
-        "chg": -1.65
+        "cmp": "₹ 2,081.40",
+        "cmp_num": 2081.4,
+        "chg": 0.65
       },
       {
         "symbol": "ICICIBANK",
-        "cmp": "₹ 1,593.40",
-        "cmp_num": 1593.4,
-        "chg": -1.09
+        "cmp": "₹ 1,635.80",
+        "cmp_num": 1635.8,
+        "chg": 2.66
       }
     ]
   },
   "articles_audit": {
-    "status": "OPTIMAL",
-    "total_articles": 468,
-    "missing_thumbnails": 0,
-    "sample_thumbnail": "/assets/editorial/the-ai-chip-cartel-how-nvidias-silicon-monopoly.webp"
+    "status": "WARNING",
+    "total_articles": 471,
+    "missing_thumbnails": 8,
+    "sample_thumbnail": "/assets/thumbnails/high_ctr_thumbnail.jpg"
   },
   "seo_audit": {
     "status": "EXCELLENT",
@@ -66,5 +66,5 @@
   "github_sync": {
     "status": "SKIPPED"
   },
-  "duration_ms": 2416
+  "duration_ms": 2180
 }
