@@ -1,14 +1,14 @@
 {
   "provider": "vercel-edge-cron",
-  "session": "market_close",
-  "timestamp": "2026-11-30T15:31:12.855Z",
+  "session": "overnight",
+  "timestamp": "2026-11-30T21:57:18.619Z",
   "crypto_sync": {
     "status": "SUCCESS",
     "source": "Binance Official 24hr Ticker",
     "pairs_updated": 243,
-    "btc_usd": 58523.36,
-    "eth_usd": 1623.01,
-    "sol_usd": 70.23
+    "btc_usd": 58955.31,
+    "eth_usd": 1645.78,
+    "sol_usd": 71.4
   },
   "stocks_sync": {
     "status": "SUCCESS",
@@ -47,10 +47,10 @@
     ]
   },
   "articles_audit": {
-    "status": "OPTIMAL",
-    "total_articles": 471,
-    "missing_thumbnails": 0,
-    "sample_thumbnail": "/assets/editorial/the-inheritance-trap-legal-nightmares-of-family.webp"
+    "status": "WARNING",
+    "total_articles": 50,
+    "missing_thumbnails": 7,
+    "sample_thumbnail": ""
   },
   "seo_audit": {
     "status": "EXCELLENT",
@@ -66,5 +66,5 @@
   "github_sync": {
     "status": "SKIPPED"
   },
-  "duration_ms": 2661
+  "duration_ms": 2381
 }
