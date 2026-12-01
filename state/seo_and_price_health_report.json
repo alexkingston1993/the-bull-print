@@ -1,10 +1,70 @@
 {
-  "timestamp": "2026-11-30T22:16:52.548622",
-  "elapsed_seconds": 9.51,
-  "crypto_updated": 418,
-  "stocks_updated": 71,
-  "articles_verified": 219,
-  "pages_audited": 22,
-  "seo_health_score": 100,
-  "status": "ALL_SYSTEMS_OPTIMAL"
+  "provider": "vercel-edge-cron",
+  "session": "market_open",
+  "timestamp": "2026-12-01T03:29:26.721Z",
+  "crypto_sync": {
+    "status": "SUCCESS",
+    "source": "Binance Official 24hr Ticker",
+    "pairs_updated": 243,
+    "btc_usd": 60385.67,
+    "eth_usd": 1699.74,
+    "sol_usd": 73.81
+  },
+  "stocks_sync": {
+    "status": "SUCCESS",
+    "tickers_verified": 54,
+    "sample": [
+      {
+        "symbol": "RELIANCE",
+        "cmp": "₹ 1,383.40",
+        "cmp_num": 1383.4,
+        "chg": 0.06
+      },
+      {
+        "symbol": "TCS",
+        "cmp": "₹ 2,600.20",
+        "cmp_num": 2600.2,
+        "chg": 1.08
+      },
+      {
+        "symbol": "HDFCBANK",
+        "cmp": "₹ 874.30",
+        "cmp_num": 874.3,
+        "chg": 1.99
+      },
+      {
+        "symbol": "BHARTIARTL",
+        "cmp": "₹ 2,146.30",
+        "cmp_num": 2146.3,
+        "chg": 3.79
+      },
+      {
+        "symbol": "ICICIBANK",
+        "cmp": "₹ 1,685.10",
+        "cmp_num": 1685.1,
+        "chg": 5.75
+      }
+    ]
+  },
+  "articles_audit": {
+    "status": "OPTIMAL",
+    "total_articles": 50,
+    "missing_thumbnails": 0,
+    "sample_thumbnail": "/assets/editorial/big-foreign-banks-sell-3200-cr-before-the-bell-the-ultima-2026-11-30-2111-ist.webp"
+  },
+  "seo_audit": {
+    "status": "EXCELLENT",
+    "pages_checked": 22,
+    "score": 100,
+    "failed_count": 0,
+    "issues": []
+  },
+  "indexnow": {
+    "status": "SUCCESS",
+    "urls_submitted": 22
+  },
+  "github_sync": {
+    "status": "SKIPPED"
+  },
+  "duration_ms": 2551
 }
