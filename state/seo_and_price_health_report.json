@@ -1,10 +1,70 @@
 {
-  "timestamp": "2026-12-01T20:02:01.413673",
-  "elapsed_seconds": 7.92,
-  "crypto_updated": 418,
-  "stocks_updated": 71,
-  "articles_verified": 219,
-  "pages_audited": 22,
-  "seo_health_score": 100,
-  "status": "ALL_SYSTEMS_OPTIMAL"
+  "provider": "vercel-edge-cron",
+  "session": "overnight",
+  "timestamp": "2026-12-01T21:57:18.746Z",
+  "crypto_sync": {
+    "status": "SUCCESS",
+    "source": "Binance Official 24hr Ticker",
+    "pairs_updated": 243,
+    "btc_usd": 60388.04,
+    "eth_usd": 1679.76,
+    "sol_usd": 73.17
+  },
+  "stocks_sync": {
+    "status": "SUCCESS",
+    "tickers_verified": 54,
+    "sample": [
+      {
+        "symbol": "RELIANCE",
+        "cmp": "₹ 1,369.10",
+        "cmp_num": 1369.1,
+        "chg": -1.03
+      },
+      {
+        "symbol": "TCS",
+        "cmp": "₹ 2,625.10",
+        "cmp_num": 2625.1,
+        "chg": 0.96
+      },
+      {
+        "symbol": "HDFCBANK",
+        "cmp": "₹ 868.05",
+        "cmp_num": 868.05,
+        "chg": -0.71
+      },
+      {
+        "symbol": "BHARTIARTL",
+        "cmp": "₹ 2,097.40",
+        "cmp_num": 2097.4,
+        "chg": -2.28
+      },
+      {
+        "symbol": "ICICIBANK",
+        "cmp": "₹ 1,646.00",
+        "cmp_num": 1646,
+        "chg": -2.32
+      }
+    ]
+  },
+  "articles_audit": {
+    "status": "OPTIMAL",
+    "total_articles": 51,
+    "missing_thumbnails": 0,
+    "sample_thumbnail": "/assets/editorial/chinas-silicon-wall-the-humanoid-robot-export-b.webp"
+  },
+  "seo_audit": {
+    "status": "EXCELLENT",
+    "pages_checked": 22,
+    "score": 100,
+    "failed_count": 0,
+    "issues": []
+  },
+  "indexnow": {
+    "status": "SUCCESS",
+    "urls_submitted": 22
+  },
+  "github_sync": {
+    "status": "SKIPPED"
+  },
+  "duration_ms": 2373
 }
