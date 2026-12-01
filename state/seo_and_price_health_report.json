@@ -1,70 +1,10 @@
 {
-  "provider": "vercel-edge-cron",
-  "session": "mid_day",
-  "timestamp": "2026-12-01T09:32:18.755Z",
-  "crypto_sync": {
-    "status": "SUCCESS",
-    "source": "Binance Official 24hr Ticker",
-    "pairs_updated": 243,
-    "btc_usd": 61062.07,
-    "eth_usd": 1708.02,
-    "sol_usd": 73.55
-  },
-  "stocks_sync": {
-    "status": "SUCCESS",
-    "tickers_verified": 54,
-    "sample": [
-      {
-        "symbol": "RELIANCE",
-        "cmp": "₹ 1,372.90",
-        "cmp_num": 1372.9,
-        "chg": -0.76
-      },
-      {
-        "symbol": "TCS",
-        "cmp": "₹ 2,622.10",
-        "cmp_num": 2622.1,
-        "chg": 0.84
-      },
-      {
-        "symbol": "HDFCBANK",
-        "cmp": "₹ 871.65",
-        "cmp_num": 871.65,
-        "chg": -0.3
-      },
-      {
-        "symbol": "BHARTIARTL",
-        "cmp": "₹ 2,100.30",
-        "cmp_num": 2100.3,
-        "chg": -2.14
-      },
-      {
-        "symbol": "ICICIBANK",
-        "cmp": "₹ 1,652.40",
-        "cmp_num": 1652.4,
-        "chg": -1.94
-      }
-    ]
-  },
-  "articles_audit": {
-    "status": "WARNING",
-    "total_articles": 50,
-    "missing_thumbnails": 5,
-    "sample_thumbnail": "/assets/editorial/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-12-01-0429-ist.webp"
-  },
-  "seo_audit": {
-    "status": "EXCELLENT",
-    "pages_checked": 22,
-    "score": 100,
-    "failed_count": 0,
-    "issues": []
-  },
-  "indexnow": {
-    "status": "SUCCESS",
-    "urls_submitted": 22
-  },
-  "github_sync": {
-    "status": "SKIPPED"
-  },
-  "duration_ms": 1926
+  "timestamp": "2026-12-01T09:48:22.732423",
+  "elapsed_seconds": 8.79,
+  "crypto_updated": 418,
+  "stocks_updated": 71,
+  "articles_verified": 219,
+  "pages_audited": 22,
+  "seo_health_score": 100,
+  "status": "ALL_SYSTEMS_OPTIMAL"
 }

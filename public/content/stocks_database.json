@@ -5,7 +5,7 @@
     "sector": "Energy & Conglomerate",
     "category": "Large Cap",
     "isin": "INE002A01018",
-    "cmp": "\u20b9 1,376.00",
+    "cmp": "\u20b9 1,371.00",
     "mcap": "\u20b9 16,26,611 Cr.",
     "pe": "21.8",
     "industryPe": "18.5x",
@@ -1120,7 +1120,7 @@
         "Last Year": "9%"
       }
     },
-    "chg": -0.53
+    "chg": -0.9
   },
   "TCS": {
     "symbol": "TCS",
@@ -1128,7 +1128,7 @@
     "sector": "Information Technology",
     "category": "Large Cap",
     "isin": "INE467B01029",
-    "cmp": "\u20b9 2,571.70",
+    "cmp": "\u20b9 2,622.00",
     "mcap": "\u20b9 8,90,375 Cr.",
     "pe": "16.3",
     "industryPe": "24.5x",
@@ -2254,7 +2254,7 @@
         "Last Year": "52%"
       }
     },
-    "chg": -1.1
+    "chg": 0.84
   },
   "HDFCBANK": {
     "symbol": "HDFCBANK",
@@ -2262,7 +2262,7 @@
     "sector": "Banks - Private",
     "category": "Large Cap",
     "isin": "INE040A01034",
-    "cmp": "\u20b9 862.50",
+    "cmp": "\u20b9 874.20",
     "mcap": "\u20b9 10,97,804 Cr.",
     "pe": "13.7",
     "industryPe": "14.5x",
@@ -3323,7 +3323,7 @@
         "Last Year": "14%"
       }
     },
-    "chg": -1.35
+    "chg": -0.01
   },
   "BHARTIARTL": {
     "symbol": "BHARTIARTL",
@@ -3331,7 +3331,7 @@
     "sector": "Telecommunications",
     "category": "Large Cap",
     "isin": "INE397D01024",
-    "cmp": "\u20b9 2,104.50",
+    "cmp": "\u20b9 2,107.90",
     "mcap": "\u20b9 11,70,428 Cr.",
     "pe": "37.5",
     "industryPe": "32.0x",
@@ -4432,7 +4432,7 @@
         "roce": "22.40"
       }
     ],
-    "chg": -1.95
+    "chg": -1.79
   },
   "ICICIBANK": {
     "symbol": "ICICIBANK",
@@ -4440,7 +4440,7 @@
     "sector": "Banks - Private",
     "category": "Large Cap",
     "isin": "INE090A01021",
-    "cmp": "\u20b9 1,646.00",
+    "cmp": "\u20b9 1,655.00",
     "mcap": "\u20b9 9,91,543 Cr.",
     "pe": "16.8",
     "industryPe": "14.5x",
@@ -4450,7 +4450,7 @@
     "roce": "7.18 %",
     "roe": "15.9 %",
     "debtToEquity": "5.80",
-    "highLow": "\u20b9 1,660.60 / \u20b9 1,187.60",
+    "highLow": "\u20b9 1,661.10 / \u20b9 1,187.60",
     "foActive": true,
     "about": "ICICI Bank Limited is a leading Indian private sector bank offering a wide range of banking products and financial services to corporate and retail customers through diverse delivery channels and specialized subsidiaries.",
     "websiteUrl": "https://www.icicibank.com",
@@ -5541,7 +5541,7 @@
         "roce": "6.85"
       }
     ],
-    "chg": -2.32
+    "chg": -1.79
   },
   "INFY": {
     "symbol": "INFY",
@@ -5549,7 +5549,7 @@
     "sector": "Information Technology",
     "category": "Large Cap",
     "isin": "INE009A01021",
-    "cmp": "\u20b9 1,162.20",
+    "cmp": "\u20b9 1,183.20",
     "mcap": "\u20b9 4,58,869 Cr.",
     "pe": "14.7",
     "industryPe": "24.5x",
@@ -6680,7 +6680,7 @@
         "Last Year": "32%"
       }
     },
-    "chg": -1.87
+    "chg": -0.1
   },
   "SBIN": {
     "symbol": "SBIN",
@@ -6688,7 +6688,7 @@
     "sector": "Banks - PSU",
     "category": "Large Cap",
     "isin": "INE062A01020",
-    "cmp": "\u20b9 1,138.20",
+    "cmp": "\u20b9 1,137.20",
     "mcap": "\u20b9 8,98,800 Cr.",
     "pe": "10.7",
     "industryPe": "8.5x",
@@ -7789,7 +7789,7 @@
         "roce": "5.20"
       }
     ],
-    "chg": -2.26
+    "chg": -2.34
   },
   "ITC": {
     "symbol": "ITC",
@@ -7797,7 +7797,7 @@
     "sector": "Cigarettes & FMCG",
     "category": "Large Cap",
     "isin": "INE154A01025",
-    "cmp": "\u20b9 308.60",
+    "cmp": "\u20b9 309.70",
     "mcap": "\u20b9 3,26,832 Cr.",
     "pe": "16.6",
     "industryPe": "38.5x",
@@ -8903,7 +8903,7 @@
         "Last Year": "29%"
       }
     },
-    "chg": -0.63
+    "chg": -0.27
   },
   "HINDUNILVR": {
     "symbol": "HINDUNILVR",
@@ -8911,7 +8911,7 @@
     "sector": "Fast Moving Consumer Goods",
     "category": "Large Cap",
     "isin": "INE030A01027",
-    "cmp": "\u20b9 2,161.00",
+    "cmp": "\u20b9 2,185.10",
     "mcap": "\u20b9 4,35,426 Cr.",
     "pe": "39.5",
     "industryPe": "42.0x",
@@ -10012,7 +10012,7 @@
         "roce": "138.50"
       }
     ],
-    "chg": 0.67
+    "chg": 1.79
   },
   "LT": {
     "symbol": "LT",
@@ -10020,7 +10020,7 @@
     "sector": "Capital Goods & Infra",
     "category": "Large Cap",
     "isin": "INE018A01030",
-    "cmp": "\u20b9 4,165.30",
+    "cmp": "\u20b9 4,141.80",
     "mcap": "\u20b9 5,03,839 Cr.",
     "pe": "28.6",
     "industryPe": "32.0x",
@@ -11121,7 +11121,7 @@
         "roce": "21.40"
       }
     ],
-    "chg": -0.83
+    "chg": -1.39
   },
   "BAJFINANCE": {
     "symbol": "BAJFINANCE",
@@ -11129,7 +11129,7 @@
     "sector": "NBFC - Retail & Consumer",
     "category": "Large Cap",
     "isin": "INE296A01032",
-    "cmp": "\u20b9 1,082.20",
+    "cmp": "\u20b9 1,092.00",
     "mcap": "\u20b9 5,96,042 Cr.",
     "pe": "27.2",
     "industryPe": "22.5x",
@@ -12230,7 +12230,7 @@
         "roce": "12.80"
       }
     ],
-    "chg": -1.39
+    "chg": -0.5
   },
   "M&M": {
     "symbol": "M&M",
@@ -12238,7 +12238,7 @@
     "sector": "Automobiles & EV",
     "category": "Large Cap",
     "isin": "INE101A01026",
-    "cmp": "\u20b9 3,493.20",
+    "cmp": "\u20b9 3,409.00",
     "mcap": "\u20b9 3,66,800 Cr.",
     "pe": "31.4",
     "industryPe": "28.5x",
@@ -13318,7 +13318,7 @@
       "BAJAJ-AUTO",
       "EICHERMOT"
     ],
-    "chg": -0.19
+    "chg": -2.6
   },
   "MARUTI": {
     "symbol": "MARUTI",
@@ -13326,7 +13326,7 @@
     "sector": "Automobiles & EV",
     "category": "Large Cap",
     "isin": "INE585B01010",
-    "cmp": "\u20b9 13,806.00",
+    "cmp": "\u20b9 13,630.00",
     "mcap": "\u20b9 3,72,500 Cr.",
     "pe": "27.2",
     "industryPe": "28.5x",
@@ -14406,7 +14406,7 @@
       "HYUNDAI",
       "HEROMOTOCO"
     ],
-    "chg": -0.53
+    "chg": -1.8
   },
   "TATAMOTORS": {
     "symbol": "TATAMOTORS",
@@ -15502,7 +15502,7 @@
     "sector": "Consumer Durables & Jewellery",
     "category": "Large Cap",
     "isin": "INE280A01028",
-    "cmp": "\u20b9 4,700.00",
+    "cmp": "\u20b9 4,722.00",
     "mcap": "\u20b9 3,02,700 Cr.",
     "pe": "86.4",
     "industryPe": "65.0x",
@@ -16583,7 +16583,7 @@
       "SENCO",
       "TRENT"
     ],
-    "chg": -0.32
+    "chg": 0.15
   },
   "TRENT": {
     "symbol": "TRENT",
@@ -16591,7 +16591,7 @@
     "sector": "Retail & Apparel",
     "category": "Large Cap",
     "isin": "INE849A01020",
-    "cmp": "\u20b9 3,324.40",
+    "cmp": "\u20b9 3,329.00",
     "mcap": "\u20b9 1,54,189 Cr.",
     "pe": "84.3",
     "industryPe": "52.0x",
@@ -17705,7 +17705,7 @@
         "Last Year": "28%"
       }
     },
-    "chg": 0.47
+    "chg": 0.6
   },
   "SUNPHARMA": {
     "symbol": "SUNPHARMA",
@@ -17713,7 +17713,7 @@
     "sector": "Pharmaceuticals & Healthcare",
     "category": "Large Cap",
     "isin": "INE044A01036",
-    "cmp": "\u20b9 1,914.90",
+    "cmp": "\u20b9 1,921.60",
     "mcap": "\u20b9 4,41,500 Cr.",
     "pe": "41.5",
     "industryPe": "35.0x",
@@ -18793,7 +18793,7 @@
       "DIVISLAB",
       "LUPIN"
     ],
-    "chg": -2.8
+    "chg": -2.46
   },
   "PCJEWELLER": {
     "symbol": "PCJEWELLER",
@@ -18801,7 +18801,7 @@
     "sector": "Gems, Jewellery & Watches",
     "category": "Small Cap",
     "isin": "INE785M01021",
-    "cmp": "\u20b9 14.24",
+    "cmp": "\u20b9 14.18",
     "mcap": "\u20b9 17,781 Cr.",
     "pe": "22.9",
     "industryPe": "42.0x",
@@ -19907,7 +19907,7 @@
         "Last Year": "10%"
       }
     },
-    "chg": 0.56
+    "chg": 0.14
   },
   "NTPC": {
     "symbol": "NTPC",
@@ -19915,7 +19915,7 @@
     "sector": "Energy & Oil",
     "category": "Large Cap",
     "isin": "INE733E01010",
-    "cmp": "\u20b9 325.85",
+    "cmp": "\u20b9 327.85",
     "mcap": "\u20b9 4,02,400 Cr.",
     "pe": "18.5",
     "industryPe": "19.2x",
@@ -20995,7 +20995,7 @@
       "ADANIGREEN",
       "JSWENERGY"
     ],
-    "chg": -2.83
+    "chg": -2.24
   },
   "BEL": {
     "symbol": "BEL",
@@ -21003,7 +21003,7 @@
     "sector": "Aerospace & Defense",
     "category": "Large Cap",
     "isin": "INE263A01024",
-    "cmp": "\u20b9 415.55",
+    "cmp": "\u20b9 420.55",
     "mcap": "\u20b9 2,25,400 Cr.",
     "pe": "54.2",
     "industryPe": "48.0x",
@@ -22083,7 +22083,7 @@
       "BDL",
       "COCHINSHIP"
     ],
-    "chg": 1.19
+    "chg": 2.41
   },
   "KOTAKBANK": {
     "symbol": "KOTAKBANK",
@@ -22091,7 +22091,7 @@
     "sector": "Financial Services",
     "category": "Large Cap",
     "isin": "INE237A01036",
-    "cmp": "\u20b9 514.50",
+    "cmp": "\u20b9 522.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -22101,7 +22101,7 @@
     "roce": "18.5 %",
     "roe": "16.2 %",
     "debtToEquity": "0.20",
-    "highLow": "\u20b9 521.50 / \u20b9 345.50",
+    "highLow": "\u20b9 525.20 / \u20b9 345.50",
     "foActive": true,
     "about": "Kotak Mahindra Bank Ltd is an established Indian corporate constituent operating in Financial Services.",
     "websiteUrl": "https://www.kotakbank.com",
@@ -23170,7 +23170,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": 0.58
+    "chg": 2.04
   },
   "AXISBANK": {
     "symbol": "AXISBANK",
@@ -23178,7 +23178,7 @@
     "sector": "Financial Services",
     "category": "Large Cap",
     "isin": "INE238A01034",
-    "cmp": "\u20b9 1,408.00",
+    "cmp": "\u20b9 1,418.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -24257,7 +24257,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": 1.22
+    "chg": 1.94
   },
   "ULTRACEMCO": {
     "symbol": "ULTRACEMCO",
@@ -24265,7 +24265,7 @@
     "sector": "Construction Materials",
     "category": "Large Cap",
     "isin": "INE481G01011",
-    "cmp": "\u20b9 12,717.00",
+    "cmp": "\u20b9 12,640.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -25344,7 +25344,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -0.78
+    "chg": -1.38
   },
   "WIPRO": {
     "symbol": "WIPRO",
@@ -25352,7 +25352,7 @@
     "sector": "Information Technology",
     "category": "Large Cap",
     "isin": "INE075A01022",
-    "cmp": "\u20b9 193.09",
+    "cmp": "\u20b9 195.90",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "28.4",
     "industryPe": "24.0x",
@@ -26431,7 +26431,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -0.24
+    "chg": 1.21
   },
   "ADANIENT": {
     "symbol": "ADANIENT",
@@ -26439,7 +26439,7 @@
     "sector": "Metals & Mining / Energy",
     "category": "Large Cap",
     "isin": "INE423A01024",
-    "cmp": "\u20b9 2,607.20",
+    "cmp": "\u20b9 2,625.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -27518,7 +27518,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -1.21
+    "chg": -0.53
   },
   "HCLTECH": {
     "symbol": "HCLTECH",
@@ -27526,7 +27526,7 @@
     "sector": "Information Technology",
     "category": "Large Cap",
     "isin": "INE860A01027",
-    "cmp": "\u20b9 1,424.00",
+    "cmp": "\u20b9 1,437.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "28.4",
     "industryPe": "24.0x",
@@ -28605,7 +28605,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -0.75
+    "chg": 0.15
   },
   "ASIANPAINT": {
     "symbol": "ASIANPAINT",
@@ -28613,7 +28613,7 @@
     "sector": "Consumer Paints & Decor",
     "category": "Large Cap",
     "isin": "INE021A01026",
-    "cmp": "\u20b9 2,574.90",
+    "cmp": "\u20b9 2,580.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "44.5",
     "industryPe": "24.0x",
@@ -29692,7 +29692,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": 1.13
+    "chg": 1.33
   },
   "DMART": {
     "symbol": "DMART",
@@ -30786,7 +30786,7 @@
     "sector": "FMCG & Nutrition",
     "category": "Large Cap",
     "isin": "INE239A01024",
-    "cmp": "\u20b9 1,312.20",
+    "cmp": "\u20b9 1,308.50",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "44.5",
     "industryPe": "24.0x",
@@ -31865,7 +31865,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -0.88
+    "chg": -1.16
   },
   "POWERGRID": {
     "symbol": "POWERGRID",
@@ -31873,7 +31873,7 @@
     "sector": "Power Transmission",
     "category": "Large Cap",
     "isin": "INE752E01010",
-    "cmp": "\u20b9 270.85",
+    "cmp": "\u20b9 272.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -32952,7 +32952,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -3.18
+    "chg": -2.77
   },
   "BAJAJFINSV": {
     "symbol": "BAJAJFINSV",
@@ -32960,7 +32960,7 @@
     "sector": "Financial Services",
     "category": "Large Cap",
     "isin": "INE918I01026",
-    "cmp": "\u20b9 1,868.00",
+    "cmp": "\u20b9 1,844.50",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -34039,7 +34039,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -0.85
+    "chg": -2.1
   },
   "ONGC": {
     "symbol": "ONGC",
@@ -34047,7 +34047,7 @@
     "sector": "Oil & Gas Exploration",
     "category": "Large Cap",
     "isin": "INE213A01029",
-    "cmp": "\u20b9 225.36",
+    "cmp": "\u20b9 224.55",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -35126,7 +35126,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": 0.88
+    "chg": 0.51
   },
   "COALINDIA": {
     "symbol": "COALINDIA",
@@ -35134,7 +35134,7 @@
     "sector": "Metals & Mining",
     "category": "Large Cap",
     "isin": "INE522F01014",
-    "cmp": "\u20b9 393.85",
+    "cmp": "\u20b9 396.50",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -36213,7 +36213,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": 0.74
+    "chg": 1.42
   },
   "TATASTEEL": {
     "symbol": "TATASTEEL",
@@ -36221,7 +36221,7 @@
     "sector": "Metals & Steel",
     "category": "Large Cap",
     "isin": "INE081A01020",
-    "cmp": "\u20b9 164.42",
+    "cmp": "\u20b9 163.96",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -37300,7 +37300,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -0.8
+    "chg": -1.08
   },
   "JSWSTEEL": {
     "symbol": "JSWSTEEL",
@@ -37308,7 +37308,7 @@
     "sector": "Metals & Steel",
     "category": "Large Cap",
     "isin": "INE019A01038",
-    "cmp": "\u20b9 1,346.70",
+    "cmp": "\u20b9 1,339.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -38387,7 +38387,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": 1.07
+    "chg": 0.5
   },
   "ADANIPORTS": {
     "symbol": "ADANIPORTS",
@@ -38395,7 +38395,7 @@
     "sector": "Port Infrastructure",
     "category": "Large Cap",
     "isin": "INE742F01042",
-    "cmp": "\u20b9 1,853.10",
+    "cmp": "\u20b9 1,872.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -39474,7 +39474,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -0.05
+    "chg": 0.97
   },
   "GRASIM": {
     "symbol": "GRASIM",
@@ -39482,7 +39482,7 @@
     "sector": "Diversified Chemicals / Paints",
     "category": "Large Cap",
     "isin": "INE047A01021",
-    "cmp": "\u20b9 3,188.50",
+    "cmp": "\u20b9 3,170.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -40561,7 +40561,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -1.56
+    "chg": -2.13
   },
   "HINDALCO": {
     "symbol": "HINDALCO",
@@ -40569,7 +40569,7 @@
     "sector": "Metals & Aluminium",
     "category": "Large Cap",
     "isin": "INE038A01020",
-    "cmp": "\u20b9 916.15",
+    "cmp": "\u20b9 917.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -41648,7 +41648,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -1.2
+    "chg": -1.11
   },
   "TECHM": {
     "symbol": "TECHM",
@@ -41656,7 +41656,7 @@
     "sector": "Information Technology",
     "category": "Large Cap",
     "isin": "INE669C01036",
-    "cmp": "\u20b9 919.50",
+    "cmp": "\u20b9 920.75",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "28.4",
     "industryPe": "24.0x",
@@ -42735,7 +42735,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -3.26
+    "chg": -3.13
   },
   "DIVISLAB": {
     "symbol": "DIVISLAB",
@@ -42743,7 +42743,7 @@
     "sector": "Healthcare & API",
     "category": "Large Cap",
     "isin": "INE361B01024",
-    "cmp": "\u20b9 12,077.00",
+    "cmp": "\u20b9 12,162.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -42753,7 +42753,7 @@
     "roce": "18.5 %",
     "roe": "16.2 %",
     "debtToEquity": "0.20",
-    "highLow": "\u20b9 12,110.00 / \u20b9 5,647.50",
+    "highLow": "\u20b9 12,162.00 / \u20b9 5,647.50",
     "foActive": true,
     "about": "Divi's Laboratories Ltd is an established Indian corporate constituent operating in Healthcare & API.",
     "websiteUrl": "https://www.divislab.com",
@@ -43822,7 +43822,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -0.67
+    "chg": 0.03
   },
   "CIPLA": {
     "symbol": "CIPLA",
@@ -43830,7 +43830,7 @@
     "sector": "Healthcare & Pharma",
     "category": "Large Cap",
     "isin": "INE059A01026",
-    "cmp": "\u20b9 1,449.80",
+    "cmp": "\u20b9 1,464.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -44909,7 +44909,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -0.38
+    "chg": 0.6
   },
   "DRREDDY": {
     "symbol": "DRREDDY",
@@ -44917,7 +44917,7 @@
     "sector": "Healthcare & Generics",
     "category": "Large Cap",
     "isin": "INE089A01031",
-    "cmp": "\u20b9 1,387.00",
+    "cmp": "\u20b9 1,384.90",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -45996,7 +45996,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": 1.47
+    "chg": 1.32
   },
   "EICHERMOT": {
     "symbol": "EICHERMOT",
@@ -46004,7 +46004,7 @@
     "sector": "Automobile & Motorcycles",
     "category": "Large Cap",
     "isin": "INE066A01021",
-    "cmp": "\u20b9 8,225.00",
+    "cmp": "\u20b9 8,099.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -47083,7 +47083,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": 1.92
+    "chg": 0.36
   },
   "BRITANNIA": {
     "symbol": "BRITANNIA",
@@ -50349,7 +50349,7 @@
     "sector": "Oil Refining & Marketing",
     "category": "Large Cap",
     "isin": "INE029A01011",
-    "cmp": "\u20b9 305.55",
+    "cmp": "\u20b9 304.85",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -51428,7 +51428,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -1.91
+    "chg": -2.13
   },
   "TATACONSUM": {
     "symbol": "TATACONSUM",
@@ -51436,7 +51436,7 @@
     "sector": "FMCG & Beverages",
     "category": "Large Cap",
     "isin": "INE192A01025",
-    "cmp": "\u20b9 1,125.70",
+    "cmp": "\u20b9 1,136.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "44.5",
     "industryPe": "24.0x",
@@ -52515,7 +52515,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": 1.21
+    "chg": 2.14
   },
   "APOLLOHOSP": {
     "symbol": "APOLLOHOSP",
@@ -52523,7 +52523,7 @@
     "sector": "Healthcare & Hospitals",
     "category": "Large Cap",
     "isin": "INE437A01024",
-    "cmp": "\u20b9 9,057.50",
+    "cmp": "\u20b9 9,155.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -53602,7 +53602,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -0.4
+    "chg": 0.67
   },
   "SHRIRAMFIN": {
     "symbol": "SHRIRAMFIN",
@@ -53610,7 +53610,7 @@
     "sector": "Financial Services",
     "category": "Large Cap",
     "isin": "INE721A01047",
-    "cmp": "\u20b9 923.25",
+    "cmp": "\u20b9 923.50",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -54689,7 +54689,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -1.72
+    "chg": -1.69
   },
   "BAJAJ-AUTO": {
     "symbol": "BAJAJ-AUTO",
@@ -55783,7 +55783,7 @@
     "sector": "Automobile & 2-Wheelers",
     "category": "Large Cap",
     "isin": "INE158A01026",
-    "cmp": "\u20b9 5,590.00",
+    "cmp": "\u20b9 5,480.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -56862,7 +56862,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -2.48
+    "chg": -4.4
   },
   "HAL": {
     "symbol": "HAL",
@@ -56870,7 +56870,7 @@
     "sector": "Aerospace & Defence",
     "category": "Large Cap",
     "isin": "INE066F01020",
-    "cmp": "\u20b9 5,362.00",
+    "cmp": "\u20b9 5,411.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -56880,7 +56880,7 @@
     "roce": "18.5 %",
     "roe": "16.2 %",
     "debtToEquity": "0.20",
-    "highLow": "\u20b9 5,422.00 / \u20b9 3,479.10",
+    "highLow": "\u20b9 5,430.50 / \u20b9 3,479.10",
     "foActive": true,
     "about": "Hindustan Aeronautics Ltd is an established Indian corporate constituent operating in Aerospace & Defence.",
     "websiteUrl": "https://www.hal.com",
@@ -57949,7 +57949,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": 1.66
+    "chg": 2.59
   },
   "ZOMATO": {
     "symbol": "ZOMATO",
@@ -59043,7 +59043,7 @@
     "sector": "Financial Technology & AMC",
     "category": "Large Cap",
     "isin": "INE758E01017",
-    "cmp": "\u20b9 224.55",
+    "cmp": "\u20b9 224.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "28.4",
     "industryPe": "24.0x",
@@ -60122,7 +60122,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": 0.0
+    "chg": -0.24
   },
   "VEDL": {
     "symbol": "VEDL",
@@ -60130,7 +60130,7 @@
     "sector": "Metals & Natural Resources",
     "category": "Large Cap",
     "isin": "INE205A01025",
-    "cmp": "\u20b9 242.92",
+    "cmp": "\u20b9 243.41",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -61209,7 +61209,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -0.11
+    "chg": 0.09
   },
   "PNB": {
     "symbol": "PNB",
@@ -64475,7 +64475,7 @@
     "sector": "Financial Services",
     "category": "Large Cap",
     "isin": "INE095A01012",
-    "cmp": "\u20b9 952.35",
+    "cmp": "\u20b9 961.20",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -65554,7 +65554,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": 0.25
+    "chg": 1.18
   },
   "IDFCFIRSTB": {
     "symbol": "IDFCFIRSTB",
@@ -67734,7 +67734,7 @@
     "sector": "Financial Services (Vehicle NBFC)",
     "category": "Large Cap",
     "isin": "INE121A01024",
-    "cmp": "\u20b9 1,802.10",
+    "cmp": "\u20b9 1,800.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -68813,7 +68813,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -0.11
+    "chg": -0.23
   },
   "POONAWALLA": {
     "symbol": "POONAWALLA",
@@ -70993,7 +70993,7 @@
     "sector": "Information Technology",
     "category": "Mid Cap",
     "isin": "INE262H01021",
-    "cmp": "\u20b9 6,276.00",
+    "cmp": "\u20b9 6,297.50",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "28.4",
     "industryPe": "24.0x",
@@ -72072,7 +72072,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -2.57
+    "chg": -2.24
   },
   "COFORGE": {
     "symbol": "COFORGE",
@@ -104660,7 +104660,7 @@
     "sector": "Hydroelectric Power",
     "category": "Mid Cap",
     "isin": "INE848E01016",
-    "cmp": "\u20b9 78.63",
+    "cmp": "\u20b9 79.80",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -105739,7 +105739,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -1.06
+    "chg": 0.42
   },
   "SUZLON": {
     "symbol": "SUZLON",
@@ -105747,7 +105747,7 @@
     "sector": "Wind Energy Turbines",
     "category": "Mid Cap",
     "isin": "INE040H01021",
-    "cmp": "\u20b9 36.64",
+    "cmp": "\u20b9 36.63",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -106826,7 +106826,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -0.03
+    "chg": -0.05
   },
   "MAZDOCK": {
     "symbol": "MAZDOCK",
@@ -106834,7 +106834,7 @@
     "sector": "Defense Shipbuilding",
     "category": "Large Cap",
     "isin": "INE249Z01020",
-    "cmp": "\u20b9 1,947.10",
+    "cmp": "\u20b9 1,941.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -107913,7 +107913,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": 0.89
+    "chg": 0.57
   },
   "COCHINSHIP": {
     "symbol": "COCHINSHIP",
@@ -107921,7 +107921,7 @@
     "sector": "Defense Shipbuilding",
     "category": "Large Cap",
     "isin": "INE704P01025",
-    "cmp": "\u20b9 1,150.80",
+    "cmp": "\u20b9 1,148.50",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -109000,7 +109000,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": 0.95
+    "chg": 0.75
   },
   "IRFC": {
     "symbol": "IRFC",
@@ -109008,7 +109008,7 @@
     "sector": "Railway Financing",
     "category": "Large Cap",
     "isin": "INE053F01010",
-    "cmp": "\u20b9 82.53",
+    "cmp": "\u20b9 82.38",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -110087,7 +110087,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -0.42
+    "chg": -0.6
   },
   "RVNL": {
     "symbol": "RVNL",
@@ -110095,7 +110095,7 @@
     "sector": "Railway Infrastructure",
     "category": "Large Cap",
     "isin": "INE415G01027",
-    "cmp": "\u20b9 192.78",
+    "cmp": "\u20b9 193.47",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -111174,7 +111174,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": 1.25
+    "chg": 1.61
   },
   "BDL": {
     "symbol": "BDL",
@@ -122042,7 +122042,7 @@
     "sector": "Real Estate Development",
     "category": "Large Cap",
     "isin": "INE271C01023",
-    "cmp": "\u20b9 804.10",
+    "cmp": "\u20b9 802.00",
     "mcap": "\u20b9 48,500 Cr.",
     "pe": "22.5",
     "industryPe": "24.0x",
@@ -123121,7 +123121,7 @@
       "HDFCBANK",
       "INFY"
     ],
-    "chg": -0.73
+    "chg": -0.99
   },
   "GODREJPROP": {
     "symbol": "GODREJPROP",
@@ -125448,7 +125448,7 @@
     "sector": "Wires, Cables & FMEG",
     "category": "Large Cap",
     "isin": "INE455K01017",
-    "cmp": "\u20b9 7,570.00",
+    "cmp": "\u20b9 7,577.50",
     "mcap": "\u20b9 50,000 Cr.",
     "pe": "44.0",
     "industryPe": "32.0x",
@@ -125588,7 +125588,7 @@
         "Last Year": "25.4%"
       }
     },
-    "chg": -0.28
+    "chg": -0.18
   },
   "DIXON": {
     "symbol": "DIXON",
@@ -125596,7 +125596,7 @@
     "sector": "Electronics Manufacturing (EMS)",
     "category": "Large Cap",
     "isin": "INE935N01020",
-    "cmp": "\u20b9 13,403.00",
+    "cmp": "\u20b9 13,330.00",
     "mcap": "\u20b9 50,000 Cr.",
     "pe": "95.0",
     "industryPe": "32.0x",
@@ -125736,7 +125736,7 @@
         "Last Year": "28.0%"
       }
     },
-    "chg": 2.71
+    "chg": 2.15
   },
   "BSE": {
     "symbol": "BSE",
@@ -125744,7 +125744,7 @@
     "sector": "Financial Exchange Infrastructure",
     "category": "Mid Cap",
     "isin": "INE118H01025",
-    "cmp": "\u20b9 4,136.00",
+    "cmp": "\u20b9 4,088.00",
     "mcap": "\u20b9 50,000 Cr.",
     "pe": "58.0",
     "industryPe": "32.0x",
@@ -125884,7 +125884,7 @@
         "Last Year": "22.4%"
       }
     },
-    "chg": 2.06
+    "chg": 0.87
   },
   "CDSL": {
     "symbol": "CDSL",
@@ -125892,7 +125892,7 @@
     "sector": "Capital Markets Infrastructure",
     "category": "Mid Cap",
     "isin": "INE736A01011",
-    "cmp": "\u20b9 1,469.40",
+    "cmp": "\u20b9 1,461.10",
     "mcap": "\u20b9 50,000 Cr.",
     "pe": "48.2",
     "industryPe": "32.0x",
@@ -126032,7 +126032,7 @@
         "Last Year": "29.4%"
       }
     },
-    "chg": -0.58
+    "chg": -1.14
   },
   "KALYANKJIL": {
     "symbol": "KALYANKJIL",
@@ -127531,7 +127531,7 @@
     "sector": "Financial Services",
     "category": "Large Cap",
     "isin": "INE732I01021",
-    "cmp": "\u20b9 387.55",
+    "cmp": "\u20b9 385.05",
     "mcap": 0.0,
     "pe": 22.5,
     "industryPe": 24.0,
@@ -127566,7 +127566,7 @@
     "documents": [],
     "peers": [],
     "compoundingGrowth": {},
-    "chg": 0.53
+    "chg": -0.12
   },
   "ANTHEM": {
     "symbol": "ANTHEM",
@@ -136478,7 +136478,7 @@
     "sector": "Financial Services",
     "category": "Small Cap",
     "isin": "INE745G01043",
-    "cmp": "\u20b9 4,027.90",
+    "cmp": "\u20b9 3,972.50",
     "mcap": 0.0,
     "pe": 22.5,
     "industryPe": 24.0,
@@ -136513,7 +136513,7 @@
     "documents": [],
     "peers": [],
     "compoundingGrowth": {},
-    "chg": -1.78
+    "chg": -3.13
   },
   "NATCOPHARM": {
     "symbol": "NATCOPHARM",
@@ -137361,7 +137361,7 @@
     "sector": "Information Technology",
     "category": "Small Cap",
     "isin": "INE881D01027",
-    "cmp": "\u20b9 9,728.50",
+    "cmp": "\u20b9 9,675.00",
     "mcap": 0.0,
     "pe": 22.5,
     "industryPe": 24.0,
@@ -137396,7 +137396,7 @@
     "documents": [],
     "peers": [],
     "compoundingGrowth": {},
-    "chg": 0.99
+    "chg": 0.43
   },
   "POLICYBZR": {
     "symbol": "POLICYBZR",
@@ -138076,7 +138076,7 @@
     "sector": "Financial Services",
     "category": "Small Cap",
     "isin": "INE134E01011",
-    "cmp": "\u20b9 331.60",
+    "cmp": "\u20b9 332.55",
     "mcap": 0.0,
     "pe": 22.5,
     "industryPe": 24.0,
@@ -138111,7 +138111,7 @@
     "documents": [],
     "peers": [],
     "compoundingGrowth": {},
-    "chg": -2.28
+    "chg": -2.0
   },
   "PREMIERENE": {
     "symbol": "PREMIERENE",
@@ -138371,7 +138371,7 @@
     "sector": "Financial Services",
     "category": "Small Cap",
     "isin": "INE020B01018",
-    "cmp": "\u20b9 300.80",
+    "cmp": "\u20b9 302.30",
     "mcap": 0.0,
     "pe": 22.5,
     "industryPe": 24.0,
@@ -138406,7 +138406,7 @@
     "documents": [],
     "peers": [],
     "compoundingGrowth": {},
-    "chg": -1.38
+    "chg": -0.89
   },
   "RHIM": {
     "symbol": "RHIM",
@@ -138834,7 +138834,7 @@
     "sector": "Power",
     "category": "Small Cap",
     "isin": "INE002L01015",
-    "cmp": "\u20b9 55.30",
+    "cmp": "\u20b9 55.25",
     "mcap": 0.0,
     "pe": 22.5,
     "industryPe": 24.0,
@@ -138869,7 +138869,7 @@
     "documents": [],
     "peers": [],
     "compoundingGrowth": {},
-    "chg": 1.71
+    "chg": 1.62
   },
   "SHRIPISTON": {
     "symbol": "SHRIPISTON",
@@ -141817,7 +141817,7 @@
     "sector": "Telecommunication",
     "category": "Small Cap",
     "isin": "INE669E01016",
-    "cmp": "\u20b9 11.88",
+    "cmp": "\u20b9 11.84",
     "mcap": 0.0,
     "pe": 22.5,
     "industryPe": 24.0,
@@ -141852,7 +141852,7 @@
     "documents": [],
     "peers": [],
     "compoundingGrowth": {},
-    "chg": 2.06
+    "chg": 1.72
   },
   "VOLTAS": {
     "symbol": "VOLTAS",
@@ -142112,7 +142112,7 @@
     "sector": "Financial Services",
     "category": "Small Cap",
     "isin": "INE528G01035",
-    "cmp": "\u20b9 17.90",
+    "cmp": "\u20b9 17.83",
     "mcap": 0.0,
     "pe": 22.5,
     "industryPe": 24.0,
@@ -142147,7 +142147,7 @@
     "documents": [],
     "peers": [],
     "compoundingGrowth": {},
-    "chg": -0.06
+    "chg": -0.45
   },
   "ZFCVINDIA": {
     "symbol": "ZFCVINDIA",
