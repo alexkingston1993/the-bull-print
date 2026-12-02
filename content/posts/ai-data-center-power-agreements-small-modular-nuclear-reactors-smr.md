@@ -1,6 +1,6 @@
 ---
 title: "AI Data Center Power Purchase Agreements: Small Modular Nuclear Reactor (SMR) Levelized Cost Forensics (2026)"
-date: "2026-11-30 06:34:37"
+date: "2026-12-01 06:34:56"
 author: "The Bull Print Technology Infrastructure Desk"
 category: "Artificial Intelligence"
 tags: ["AI Data Centers", "Small Modular Reactors", "SMR Nuclear", "Nvidia Blackwell", "Power Purchase Agreements", "Clean Energy"]
