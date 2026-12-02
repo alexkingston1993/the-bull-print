@@ -1,7 +1,7 @@
 [app]
 video_source = "pexels" # "pexels" or "pixabay"
 voice_name = "christopher" # Signature authoritative documentary narrator (Christopher cloned voice)
-telegram_bot_token = "8829963924:AAE7v_xEQXLmy3-YEx8kqMo2GRfnbnxf4GA"
+telegram_bot_token = "YOUR_TELEGRAM_BOT_TOKEN_HERE"
 telegram_chat_id = "1126599043"
 
 # 是否隐藏配置面板

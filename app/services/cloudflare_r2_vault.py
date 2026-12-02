@@ -242,7 +242,7 @@ class CloudflareD1Client:
 
     def _dispatch_dlq_alert(self, video_id: str, platform: str, release_slot: str, attempts: int, error: str) -> None:
         """Dispatches an urgent DLQ alert to ARIA via Telegram."""
-        tg_token = os.getenv("TELEGRAM_BOT_TOKEN", "8829963924:AAE7v_xEQXLmy3-YEx8kqMo2GRfnbnxf4GA")
+        tg_token = os.getenv("TELEGRAM_BOT_TOKEN", "")
         tg_chat_id = os.getenv("TELEGRAM_CHAT_ID", "1126599043")
         if not tg_token or not tg_chat_id:
             return

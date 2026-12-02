@@ -476,7 +476,7 @@ Subscribe to @TheBullPrint for daily financial intelligence and macroeconomic br
         # Dispatch Telegram notification via ARIA
         try:
             import requests
-            tg_token = "8829963924:AAE7v_xEQXLmy3-YEx8kqMo2GRfnbnxf4GA"
+            tg_token = os.getenv("TELEGRAM_BOT_TOKEN", "")
             tg_chat_id = "1126599043"
             msg = f"✅ *ARIA Task Complete: Short 04*\n\n*{title}*\n• 11 Micro-Beat Cuts (1 frame every 3.0s)\n• 2048px Google Flow 35mm photographic plates\n• MagnatesMedia 3D forward-sheared typography & tactical badges\n• Uploaded to YouTube (Private): {url}"
             requests.post(f"https://api.telegram.org/bot{tg_token}/sendMessage", json={"chat_id": tg_chat_id, "text": msg, "parse_mode": "Markdown"}, timeout=10)

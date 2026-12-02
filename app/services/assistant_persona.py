@@ -27,7 +27,7 @@ class AriaQuirkyAssistant:
     NAME = "Aria"
 
     def __init__(self):
-        self.bot_token = os.getenv("TELEGRAM_BOT_TOKEN") or config.app.get("telegram_bot_token", "8829963924:AAE7v_xEQXLmy3-YEx8kqMo2GRfnbnxf4GA")
+        self.bot_token = os.getenv("TELEGRAM_BOT_TOKEN") or config.app.get("telegram_bot_token", "")
         self.chat_id = os.getenv("TELEGRAM_CHAT_ID") or config.app.get("telegram_chat_id", "1126599043")
 
     def _send(self, message: str) -> bool:

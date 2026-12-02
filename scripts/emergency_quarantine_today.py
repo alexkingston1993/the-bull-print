@@ -23,7 +23,7 @@ if str(BASE_DIR) not in sys.path:
 
 from app.services.youtube_uploader import get_uploader
 
-TG_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN") or "8829963924:AAE7v_xEQXLmy3-YEx8kqMo2GRfnbnxf4GA"
+TG_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN") or ""
 TG_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID") or "1126599043"
 
 

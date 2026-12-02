@@ -28,7 +28,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 if str(BASE_DIR) not in sys.path:
     sys.path.insert(0, str(BASE_DIR))
 
-TG_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN") or "8829963924:AAE7v_xEQXLmy3-YEx8kqMo2GRfnbnxf4GA"
+TG_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN") or ""
 TG_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID") or "1126599043"
 GH_REPO = os.getenv("GITHUB_REPOSITORY") or "alexkingston1993/the-bull-print"
 GH_TOKEN = os.getenv("GITHUB_TOKEN") or os.getenv("GITHUB_PAT_TOKEN") or ""

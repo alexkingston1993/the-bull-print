@@ -1,7 +1,7 @@
 // Vercel Serverless Function: Agent Aria Interactive Telegram Webhook (The Bull Print)
 // 24/7/365 Real-Time Operations Manager & Executive Assistant with Natural Language AI Brain & Automated Pipeline Control.
 
-const TG_TOKEN = process.env.TELEGRAM_BOT_TOKEN || '8829963924:AAE7v_xEQXLmy3-YEx8kqMo2GRfnbnxf4GA';
+const TG_TOKEN = process.env.TELEGRAM_BOT_TOKEN || '';
 const AUTH_CHAT_ID = process.env.TELEGRAM_CHAT_ID || '1126599043';
 const GH_REPO = process.env.GITHUB_REPO || 'alexkingston1993/the-bull-print';
 const GH_TOKEN = process.env.GITHUB_PAT_TOKEN || process.env.GITHUB_TOKEN || '';

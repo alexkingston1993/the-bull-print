@@ -263,7 +263,7 @@ def drip_single_short(video_item: Dict[str, Any], slot_name: Optional[str] = Non
 
 def _notify_aria(res: Dict[str, Any]) -> None:
     """Dispatches a clean delivery notification to ARIA on Telegram."""
-    tg_token = os.getenv("TELEGRAM_BOT_TOKEN", "8829963924:AAE7v_xEQXLmy3-YEx8kqMo2GRfnbnxf4GA")
+    tg_token = os.getenv("TELEGRAM_BOT_TOKEN", "")
     tg_chat_id = os.getenv("TELEGRAM_CHAT_ID", "1126599043")
     if not tg_token or not tg_chat_id:
         return

@@ -26,7 +26,7 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE_DIR))
 
-TG_TOKEN = "8829963924:AAE7v_xEQXLmy3-YEx8kqMo2GRfnbnxf4GA"
+TG_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
 TG_CHAT_ID = "1126599043"
 
 def send_telegram(text: str):

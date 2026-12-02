@@ -72,7 +72,7 @@ TAGS = [
 
 def send_telegram_live_alert(title: str, live_url: str, watch_url: str):
     import urllib.request, urllib.parse
-    tg_token = "8829963924:AAE7v_xEQXLmy3-YEx8kqMo2GRfnbnxf4GA"
+    tg_token = os.getenv("TELEGRAM_BOT_TOKEN", "")
     chat_id = "1126599043"
     msg = (
         f"🔴 <b>THE BULL PRINT - LIVE BROADCAST INITIATED</b>\n\n"

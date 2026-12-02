@@ -73,7 +73,7 @@ def get_bgm(seg_num: int) -> Path:
     return BGM_DIR / "bed_01_subterranean_pulse.wav"
 
 def send_telegram_alert(video_title: str, video_url: str, doc_key: str):
-    tg_token = "8829963924:AAE7v_xEQXLmy3-YEx8kqMo2GRfnbnxf4GA"
+    tg_token = os.getenv("TELEGRAM_BOT_TOKEN", "")
     chat_id = "1126599043"
     msg = (
         f"🏆 <b>THE BULL PRINT - MASTER DOCUMENTARY (FULL 3D VISUAL ENGINE)</b>\n\n"
