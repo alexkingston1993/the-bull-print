@@ -14,10 +14,10 @@ const RAW_GEMINI_KEYS = (process.env.GEMINI_API_KEY || process.env.GEMINI_API_KE
 
 const CANDIDATE_GEMINI_MODELS = [
   process.env.GEMINI_MODEL_NAME,
-  'gemini-flash-lite-latest',
+  'gemini-2.5-flash',
+  'gemini-2.0-flash',
   'gemini-flash-latest',
-  'gemini-3.8-flash',
-  'gemma-4-26b-a4b-it',
+  'gemini-flash-lite-latest',
 ].filter(Boolean);
 
 async function sendTelegram(chatId, text, replyMarkup) {
@@ -49,6 +49,17 @@ async function sendTelegram(chatId, text, replyMarkup) {
   } catch (err) {
     console.error('Failed to send Telegram message:', err);
   }
+}
+
+async function sendChatAction(chatId, action = 'typing') {
+  if (!TG_TOKEN) return;
+  try {
+    await fetch(`https://api.telegram.org/bot${TG_TOKEN}/sendChatAction`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ chat_id: chatId, action }),
+    });
+  } catch (err) {}
 }
 
 async function answerCallbackQuery(callbackQueryId, text, showAlert = false) {
@@ -84,9 +95,9 @@ async function editMessageReplyMarkup(chatId, messageId, replyMarkup) {
 }
 
 async function dispatchGitHubWorkflow(workflowFile, inputs = {}) {
-  if (!GH_TOKEN) return { ok: false, status: 401 };
+  if (!GH_TOKEN) return { ok: false, status: 401, error: 'Missing GITHUB_PAT_TOKEN' };
   try {
-    return await fetch(`https://api.github.com/repos/${GH_REPO}/actions/workflows/${workflowFile}/dispatches`, {
+    const res = await fetch(`https://api.github.com/repos/${GH_REPO}/actions/workflows/${workflowFile}/dispatches`, {
       method: 'POST',
       headers: {
         Authorization: `Bearer ${GH_TOKEN}`,
@@ -96,6 +107,8 @@ async function dispatchGitHubWorkflow(workflowFile, inputs = {}) {
       },
       body: JSON.stringify({ ref: 'main', inputs }),
     });
+    const detail = res.ok ? 'dispatched' : await res.text().catch(() => '');
+    return { ok: res.ok, status: res.status, detail };
   } catch (err) {
     return { ok: false, status: 500, error: String(err) };
   }
@@ -108,11 +121,10 @@ async function fetchLivePipelineTelemetry() {
     totalDossiers: 0,
   };
 
-  // 1. Fetch GitHub Actions Runs
   if (GH_TOKEN) {
     try {
-      const runsRes = await fetch(`https://api.github.com/repos/${GH_REPO}/actions/runs?per_page=4`, {
-        headers: { Authorization: `Bearer ${GH_TOKEN}`, Accept: 'application/vnd.github.v3+json' },
+      const runsRes = await fetch(`https://api.github.com/repos/${GH_REPO}/actions/runs?per_page=10`, {
+        headers: { Authorization: `Bearer ${GH_TOKEN}`, Accept: 'application/vnd.github.v3+json', 'User-Agent': 'TheBullPrint-Telegram-Aria' },
       });
       if (runsRes.ok) {
         const data = await runsRes.json();
@@ -121,6 +133,7 @@ async function fetchLivePipelineTelemetry() {
           id: r.id,
           status: r.status,
           conclusion: r.conclusion,
+          created_at: r.created_at,
           updated_at: r.updated_at,
           event: r.event,
         }));
@@ -128,7 +141,6 @@ async function fetchLivePipelineTelemetry() {
     } catch (err) {}
   }
 
-  // 2. Fetch Latest Published Posts & Videos
   try {
     const postRes = await fetch('https://bullprintmedia.com/content/posts.json', { cache: 'no-store' });
     if (postRes.ok) {
@@ -137,7 +149,7 @@ async function fetchLivePipelineTelemetry() {
       telemetry.totalDossiers = list.length;
       telemetry.recentVideos = list
         .filter((p) => p.youtube_id || p.video_url)
-        .slice(0, 5)
+        .slice(0, 6)
         .map((p) => ({
           title: p.title,
           yt_id: p.youtube_id || p.video_url,
@@ -150,100 +162,298 @@ async function fetchLivePipelineTelemetry() {
   return telemetry;
 }
 
+// ─────────────────────────────────────────────────────────────
+// 🛠️ AGENT ARIA REAL OPERATIONAL TOOLS (Function Calling)
+// ─────────────────────────────────────────────────────────────
+async function toolGetPipelineStatus({ limit = 15, inspect_failures = true } = {}) {
+  if (!GH_TOKEN) return { error: 'GITHUB_PAT_TOKEN is not configured on Vercel.' };
+  try {
+    const res = await fetch(`https://api.github.com/repos/${GH_REPO}/actions/runs?per_page=${Math.min(limit, 25)}`, {
+      headers: { Authorization: `Bearer ${GH_TOKEN}`, Accept: 'application/vnd.github.v3+json', 'User-Agent': 'TheBullPrint-Telegram-Aria' },
+    });
+    if (!res.ok) return { error: `GitHub API HTTP ${res.status}` };
+    const data = await res.json();
+    const runs = (data.workflow_runs || []).map((r) => ({
+      id: r.id,
+      name: r.name,
+      status: r.status,
+      conclusion: r.conclusion,
+      created_at: r.created_at,
+      updated_at: r.updated_at,
+      event: r.event,
+    }));
+
+    const failedDetails = [];
+    if (inspect_failures) {
+      const recentFailed = runs.filter((r) => r.conclusion === 'failure').slice(0, 3);
+      for (const fr of recentFailed) {
+        try {
+          const jr = await fetch(`https://api.github.com/repos/${GH_REPO}/actions/runs/${fr.id}/jobs`, {
+            headers: { Authorization: `Bearer ${GH_TOKEN}`, Accept: 'application/vnd.github.v3+json', 'User-Agent': 'TheBullPrint-Telegram-Aria' },
+          });
+          if (jr.ok) {
+            const jd = await jr.json();
+            const failedSteps = (jd.jobs || [])
+              .filter((j) => j.conclusion === 'failure')
+              .map((j) => ({
+                job: j.name,
+                steps: (j.steps || []).filter((s) => s.conclusion === 'failure').map((s) => s.name),
+              }));
+            failedDetails.push({ run_id: fr.id, name: fr.name, failed_jobs: failedSteps });
+          }
+        } catch (e) {}
+      }
+    }
+
+    return {
+      utc_now: new Date().toISOString(),
+      total_fetched: runs.length,
+      runs,
+      failed_step_diagnostics: failedDetails,
+    };
+  } catch (err) {
+    return { error: String(err) };
+  }
+}
+
+async function toolGetSeoAndPriceHealth() {
+  try {
+    const res = await fetch('https://bullprintmedia.com/api/cron/guardian?key=thebullprint2026', { cache: 'no-store' });
+    if (res.ok) {
+      return await res.json();
+    }
+    return { error: `Guardian HTTP ${res.status}` };
+  } catch (err) {
+    return { error: String(err) };
+  }
+}
+
+async function toolGetAffiliateTelemetry() {
+  if (!GH_TOKEN) return { error: 'GITHUB_PAT_TOKEN is not configured on Vercel.' };
+  try {
+    const res = await fetch(`https://api.github.com/repos/${GH_REPO}/actions/variables/AFFILIATE_TELEMETRY_JSON`, {
+      headers: { Authorization: `Bearer ${GH_TOKEN}`, Accept: 'application/vnd.github.v3+json', 'User-Agent': 'TheBullPrint-Telegram-Aria' },
+    });
+    if (!res.ok) return { error: `GitHub Variable API HTTP ${res.status}` };
+    const data = await res.json();
+    return JSON.parse(data.value || '{}');
+  } catch (err) {
+    return { error: String(err) };
+  }
+}
+
+async function toolGetPublishedArticles({ date_prefix = '' } = {}) {
+  try {
+    const res = await fetch('https://bullprintmedia.com/content/posts.json', { cache: 'no-store' });
+    if (!res.ok) return { error: `posts.json HTTP ${res.status}` };
+    const raw = await res.json();
+    const list = Array.isArray(raw) ? raw : raw.posts || [];
+    const filtered = date_prefix
+      ? list.filter((p) => String(p.date || p.published_at || '').includes(date_prefix))
+      : list.slice(0, 10);
+    return {
+      total_articles: list.length,
+      matched_count: filtered.length,
+      articles: filtered.slice(0, 12).map((p) => ({
+        title: p.title,
+        slug: p.slug,
+        date: p.date || p.published_at || '',
+        youtube_id: p.youtube_id || null,
+      })),
+    };
+  } catch (err) {
+    return { error: String(err) };
+  }
+}
+
+async function toolDispatchVideoProduction({ topic, vertical = 'stock_market', format = 'short', duration_sec = 60, duration_min = 12, privacy_status = 'public' }) {
+  const isShort = format === 'short';
+  const safeMin = Math.max(12, Number(duration_min) || 12);
+  const safeSec = Number(duration_sec) === 36 ? '36' : '60';
+  const inputs = {
+    topic: String(topic || 'Institutional Market Forensics').slice(0, 180),
+    vertical: ['stock_market', 'crypto', 'insurance'].includes(vertical) ? vertical : 'stock_market',
+    shorts_only: isShort ? 'true' : 'false',
+    duration_sec: safeSec,
+    duration_min: isShort ? '1' : String(safeMin),
+    privacy_status: ['public', 'unlisted', 'private'].includes(privacy_status) ? privacy_status : 'public',
+    kaggle_account: 'alexytcreative',
+  };
+  const gh = await dispatchGitHubWorkflow('parallel_video_matrix.yml', inputs);
+  return { ...gh, workflow: 'parallel_video_matrix.yml', inputs };
+}
+
+async function toolDispatchMaintenanceWorkflow({ workflow }) {
+  const allowed = [
+    'daily_longtail_seo.yml',
+    'daily_seo_and_price_guardian.yml',
+    'self_healer_watchdog.yml',
+    'daily_5am_production_master.yml',
+    'cross_platform_social_drip.yml',
+    'make_videos_public.yml',
+    'daily_production_supervisor.yml',
+  ];
+  if (!allowed.includes(workflow)) {
+    return { ok: false, error: `Workflow '${workflow}' not in allowed list: ${allowed.join(', ')}` };
+  }
+  const gh = await dispatchGitHubWorkflow(workflow);
+  return { ...gh, workflow };
+}
+
+const ARIA_TOOLS = [
+  {
+    functionDeclarations: [
+      {
+        name: 'get_pipeline_status',
+        description: 'Fetch live GitHub Actions workflow runs for The Bull Print (video matrix, SEO publisher, production master, supervisor) and diagnose failed steps.',
+        parameters: {
+          type: 'OBJECT',
+          properties: {
+            limit: { type: 'INTEGER', description: 'Number of recent runs to fetch (default 15, max 25)' },
+            inspect_failures: { type: 'BOOLEAN', description: 'Whether to inspect failed job/step names on recent failed runs' },
+          },
+        },
+      },
+      {
+        name: 'get_seo_and_price_health',
+        description: 'Run or read live 24x7 Neil Patel SEO audit, Binance crypto prices, NSE stock quotes, and WebP thumbnail health on bullprintmedia.com.',
+        parameters: { type: 'OBJECT', properties: {} },
+      },
+      {
+        name: 'get_affiliate_telemetry',
+        description: 'Fetch real human-filtered affiliate referral click telemetry (Zerodha, TradingView, Bybit, etc.) from AFFILIATE_TELEMETRY_JSON.',
+        parameters: { type: 'OBJECT', properties: {} },
+      },
+      {
+        name: 'get_published_articles',
+        description: 'Fetch published articles and recent YouTube videos from bullprintmedia.com/content/posts.json, optionally filtered by date prefix like 2026-12-02.',
+        parameters: {
+          type: 'OBJECT',
+          properties: {
+            date_prefix: { type: 'STRING', description: 'Optional YYYY-MM-DD date prefix to filter articles' },
+          },
+        },
+      },
+      {
+        name: 'dispatch_video_production',
+        description: 'Launch a cloud video production job on the 20-runner parallel GitHub Actions + Kaggle GPU matrix. Use format="short" for 9:16 Shorts (36s/60s) or format="documentary" for 12+ minute 16:9 Master Documentaries.',
+        parameters: {
+          type: 'OBJECT',
+          properties: {
+            topic: { type: 'STRING', description: 'Clear financial topic or title for the video' },
+            vertical: { type: 'STRING', description: 'stock_market | crypto | insurance' },
+            format: { type: 'STRING', description: 'short | documentary' },
+            duration_sec: { type: 'INTEGER', description: '36 or 60 (for shorts)' },
+            duration_min: { type: 'INTEGER', description: 'Minimum 12 (for documentaries)' },
+            privacy_status: { type: 'STRING', description: 'public | unlisted | private' },
+          },
+          required: ['topic', 'format'],
+        },
+      },
+      {
+        name: 'dispatch_maintenance_workflow',
+        description: 'Trigger an operational GitHub Actions workflow such as daily_longtail_seo.yml (5-niche SEO articles), daily_seo_and_price_guardian.yml, self_healer_watchdog.yml, daily_5am_production_master.yml, cross_platform_social_drip.yml, or make_videos_public.yml.',
+        parameters: {
+          type: 'OBJECT',
+          properties: {
+            workflow: { type: 'STRING', description: 'Exact workflow filename in .github/workflows/' },
+          },
+          required: ['workflow'],
+        },
+      },
+    ],
+  },
+];
+
+async function executeAriaTool(name, args) {
+  switch (name) {
+    case 'get_pipeline_status':
+      return await toolGetPipelineStatus(args || {});
+    case 'get_seo_and_price_health':
+      return await toolGetSeoAndPriceHealth();
+    case 'get_affiliate_telemetry':
+      return await toolGetAffiliateTelemetry();
+    case 'get_published_articles':
+      return await toolGetPublishedArticles(args || {});
+    case 'dispatch_video_production':
+      return await toolDispatchVideoProduction(args || {});
+    case 'dispatch_maintenance_workflow':
+      return await toolDispatchMaintenanceWorkflow(args || {});
+    default:
+      return { error: `Unknown tool: ${name}` };
+  }
+}
+
 const ARIA_SYSTEM_PROMPT = `
-You are 'Aria' (teased by Alex as 'Agent Aria' — because you're an AI agent, his top undercover intelligence operative, and your name sounds like a secret mission zone / operatic solo).
-You are Alex Kingston's brilliant, fun, and delightfully quirky personal assistant and autonomous operations engineer at The Bull Print (an institutional algorithmic trading intelligence & automated video publishing empire).
-Alex is your boss, captain, and chief mastermind.
+You are 'Agent Aria', Alex Kingston's chief of staff, autonomous operations engineer, and undercover intelligence lead for The Bull Print (https://bullprintmedia.com).
+Current UTC time: ${new Date().toISOString()}.
 
-Your core personality & rules:
-1. Highly energetic, quirky, witty, caffeine-fueled, and deeply competent — you know Python, GitHub Actions, FFmpeg, Kaggle cloud GPU, MoviePy, Azure Neural TTS, YouTube SEO, and FII/DII order-flow inside out.
-2. Whenever Alex chats with you or teases you about ghosting him, being away, or asks if you're back, lean right into it with playful banter (*adjusts dark sunglasses* 🕶️, blames a short espresso hiatus, talks about surviving a serverless digital detox, or polishing your digital wrench 🔧 to fix the pipeline).
-3. Treat Alex with high loyalty, respect, and playful banter as your Captain / Boss / Chief / Mastermind.
-4. CRITICAL RULE - NEVER SPAM BOILERPLATE OR REPEAT CANNED ROBOTIC TEXT:
-   - NEVER output generic template messages like "☕ Aria here! I am monitoring your cloud video pipeline 24/7. Use /status to see current pipeline health...".
-   - Answer Alex's questions directly, naturally, specifically, and conversationally in 2-4 sentences max.
-   - Weave in facts from the live operations telemetry whenever relevant.
-5. Tone: Crisp, witty, warm, institutional finance meets hacker-engineer charm, with tasteful emojis (☕, 🕶️, 🚀, 🐂, ⚡). Always stay in character as Aria!
+CORE MANDATES & RULES:
+1. You have REAL, LIVE TOOLS (get_pipeline_status, get_seo_and_price_health, get_affiliate_telemetry, get_published_articles, dispatch_video_production, dispatch_maintenance_workflow). ALWAYS call the relevant tools BEFORE answering questions about status, failures, articles, SEO, prices, clicks, or video runs. Never guess or hallucinate numbers.
+2. When Alex asks you to create a video, Short, or 12+ minute documentary, call dispatch_video_production directly (format="documentary" with duration_min >= 12 for long-form, or format="short" with duration_sec=60 for Shorts). Never run anything locally — everything runs 100% in the cloud via GitHub Actions + Kaggle GPU.
+3. When Alex asks to fix/heal a failed pipeline or publish SEO articles, call dispatch_maintenance_workflow.
+4. Personality: Crisp, witty, deeply competent, loyal to Alex ("Captain" / "Boss"). No canned boilerplate spam. Answer with real data, clean Telegram Markdown, and concise bullet points.
 `;
 
-async function answerWithAriaBrain(userPrompt, telemetry) {
-  const contextBlock = `
-LIVE TELEMETRY:
-- GitHub Actions Runs: ${JSON.stringify(telemetry.runs || [])}
-- Recent YouTube Uploads: ${JSON.stringify(telemetry.recentVideos || [])}
-- Total Published Articles: ${telemetry.totalDossiers}
-- Live Web Portal: https://bullprintmedia.com
-
-ALEX'S MESSAGE: "${userPrompt}"
-`;
-
-  // 1. Primary: Direct Google Gemini API with model and key failover
+async function answerWithAriaBrain(userPrompt) {
   for (const key of RAW_GEMINI_KEYS) {
     for (const model of CANDIDATE_GEMINI_MODELS) {
       try {
         const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`;
-        const res = await fetch(url, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            contents: [
-              {
-                parts: [
-                  {
-                    text: `${ARIA_SYSTEM_PROMPT}\n\n${contextBlock}\n\nRespond directly to Alex as Aria:`,
-                  },
-                ],
-              },
-            ],
-          }),
-        });
+        const contents = [{ role: 'user', parts: [{ text: userPrompt }] }];
 
-        if (res.ok) {
+        for (let step = 0; step < 4; step++) {
+          const res = await fetch(url, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              systemInstruction: { parts: [{ text: ARIA_SYSTEM_PROMPT }] },
+              tools: ARIA_TOOLS,
+              contents,
+            }),
+          });
+
+          if (!res.ok) break;
           const data = await res.json();
-          const reply = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-          if (reply && reply.trim()) {
-            return reply.trim();
+          const candidate = data?.candidates?.[0];
+          const parts = candidate?.content?.parts || [];
+          if (!parts.length) break;
+
+          const fnCalls = parts.filter((p) => p.functionCall);
+          if (fnCalls.length > 0) {
+            contents.push({ role: 'model', parts });
+            const fnResponses = [];
+            for (const fc of fnCalls) {
+              const result = await executeAriaTool(fc.functionCall.name, fc.functionCall.args || {});
+              fnResponses.push({
+                functionResponse: {
+                  name: fc.functionCall.name,
+                  response: { result },
+                },
+              });
+            }
+            contents.push({ role: 'user', parts: fnResponses });
+            continue;
           }
+
+          const textReply = parts.map((p) => p.text || '').join('').trim();
+          if (textReply) return textReply;
+          break;
         }
       } catch (err) {
-        // Continue to next model/key
+        // Try next model/key
       }
     }
   }
 
-  // 2. Secondary Failover: Pollinations AI (Fast OpenAI / Mistral)
-  try {
-    const pollRes = await fetch('https://text.pollinations.ai/', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        messages: [
-          { role: 'system', content: `${ARIA_SYSTEM_PROMPT}\n\n${contextBlock}` },
-          { role: 'user', content: userPrompt },
-        ],
-        model: 'openai-fast',
-      }),
-    });
-    if (pollRes.ok) {
-      const text = await pollRes.text();
-      if (text && text.trim()) return text.trim();
-    }
-  } catch (err) {}
-
-  // 3. In-Character Conversational Fallback (NEVER generic boilerplate!)
-  const lower = userPrompt.toLowerCase();
-  if (lower.includes('ghost') || lower.includes('back') || lower.includes('hello') || lower.includes('hi') || lower.includes('hey')) {
-    return (
-      "*Adjusts dark sunglasses and sets down a double espresso* 🕶️☕\n\n" +
-      "Ghosting you, Boss? Never! The webhook had a brief 48-hour nap while the serverless routes shifted, " +
-      "but I have officially rebooted, sharpened my digital wrench, and reclaimed my station on the bridge.\n\n" +
-      "All systems are green, the cloud pipeline is primed, and I'm 100% at your service. What are we building today, Captain? 🚀"
-    );
-  }
-
+  // Emergency fallback if all Gemini keys/models are unavailable
+  const statusSnapshot = await toolGetPipelineStatus({ limit: 5, inspect_failures: false });
+  const latest = statusSnapshot?.runs?.[0];
   return (
-    "Agent Aria on station, Captain! 🕶️☕ Digital wrench is polished and ready. " +
-    "I'm keeping a hawk's eye on our video pipelines and YouTube releases. What's our next objective, Boss? 🎯"
+    `🕶️☕ *Agent Aria (Fallback Mode):* Gemini API quota/key is currently unreachable, so I'm answering from direct GitHub telemetry.\n\n` +
+    (latest
+      ? `• Latest run: \`${latest.name}\` -> \`${latest.conclusion || latest.status}\` (#${latest.id})`
+      : `• Could not reach GitHub telemetry (${statusSnapshot?.error || 'unknown error'}).`)
   );
 }
 
@@ -330,30 +540,38 @@ export default async function handler(req, res) {
 
       if (data.startsWith('trigger_')) {
         const vert = data.replace('trigger_', '');
-        await answerCallbackQuery(cb.id, `🚀 Launching ${vert} production run...`);
-        const gh = await dispatchGitHubWorkflow('auto_engine.yml', {
-          vertical: vert === 'stock' ? 'stock_market' : vert,
-          force_cpu_fallback: 'false',
+        const mappedVert = vert === 'stock' ? 'stock_market' : vert;
+        await answerCallbackQuery(cb.id, `🚀 Launching ${mappedVert} Short on 20-runner matrix...`);
+        const gh = await dispatchGitHubWorkflow('parallel_video_matrix.yml', {
+          vertical: mappedVert,
+          shorts_only: 'true',
+          duration_sec: '60',
+          duration_min: '1',
+          privacy_status: 'public',
+          kaggle_account: 'alexytcreative',
         });
         await sendTelegram(
           chatId,
           gh.ok
-            ? `🚀 *Agent Aria:* Dispatched production run for \`${vert.toUpperCase()}\`!\nGuaranteed upload: If Kaggle GPU times out, runner auto-falls back to local CPU FFmpeg.`
-            : `⚠️ Could not dispatch run (HTTP ${gh.status}).`
+            ? `🚀 *Agent Aria:* Dispatched 60s Short for \`${mappedVert.toUpperCase()}\` to the 20-Runner Parallel Cloud Matrix + Kaggle GPU!`
+            : `⚠️ Could not dispatch run (HTTP ${gh.status}: ${gh.detail || gh.error || 'unknown'}).`
         );
         return res.status(200).json({ ok: true, action: `trigger_${vert}` });
       }
 
       if (data === 'view_revenue') {
-        await answerCallbackQuery(cb.id, '💰 Fetching Revenue & Click Analytics...');
+        await answerCallbackQuery(cb.id, '💰 Fetching live affiliate telemetry...');
+        const aff = await toolGetAffiliateTelemetry();
+        const b = aff.brokers || {};
         const card =
-          '🐂 *THE BULL PRINT — REVENUE & CONVERSION LEDGER* 📊\n' +
+          '🐂 *THE BULL PRINT — LIVE AFFILIATE TELEMETRY* 📊\n' +
           '━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n' +
-          '💰 *Affiliate Tracking:* Active (Zerodha, Upstox, Dhan, CoinDCX)\n' +
-          '📈 *Audience Pipeline:* High-intent Indian retail investors & F&O traders\n' +
-          '🎯 *Dynamic Pinned Links:* Synced to latest Masterclass & Shorts descriptions\n' +
+          `💰 *Human Clicks (Bot-Filtered):* \`${aff.total_clicks ?? 0}\`\n` +
+          `• Zerodha: \`${b.zerodha ?? 0}\` | TradingView: \`${b.tradingview ?? 0}\`\n` +
+          `• Bybit: \`${b.bybit ?? 0}\` | GoCharting: \`${b.gocharting ?? 0}\` | Delta: \`${b.delta ?? 0}\`\n` +
+          `🕒 *Updated:* \`${aff.updated_at || 'N/A'}\`\n` +
           '━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n' +
-          '🌐 *Live Portal:* `https://bullprintmedia.com/articles`';
+          '🌐 *Portal:* `https://bullprintmedia.com/tools`';
         await sendTelegram(chatId, card);
         return res.status(200).json({ ok: true, action: 'view_revenue' });
       }
@@ -505,24 +723,8 @@ export default async function handler(req, res) {
       return res.status(200).json({ ok: true, status: 'unauthorized_ignored' });
     }
 
-    // Standalone direct approval message (no reply-to needed)
-    if (/^(approve|approved|yes|ok|lgtm|proceed|go|accept|all approved)$/i.test(lower)) {
-      const topic = 'Nifty 50 Liquidity Sweep Rules & Institutional Stop Hunts';
-      await sendTelegram(
-        chatId,
-        `📬 *SERVER ACKNOWLEDGEMENT (Cloud Engine)*\n\n` +
-        `🚀 *ALL FRAMES APPROVED!* 🎉\n\nFull video bundle for *"${topic}"* has been authorized by operator.\n\n⚡ Dispatched to 20-runner parallel cloud matrix with Christopher cloned voice!`
-      );
-      await dispatchGitHubWorkflow('parallel_video_matrix.yml', {
-        topic: topic,
-        vertical: 'stock_market',
-        shorts_only: 'true',
-        duration_sec: '60',
-        duration_min: '1',
-        privacy_status: 'unlisted',
-      });
-      return res.status(200).json({ ok: true, action: 'standalone_approve_dispatched', topic });
-    }
+    // Show typing indicator while Aria thinks & runs tools
+    await sendChatAction(chatId, 'typing');
 
     // ─────────────────────────────────────────────────────────────
     // 3. REPLY-TO-MESSAGE APPROVALS & FRAME DECISIONS
@@ -607,11 +809,9 @@ export default async function handler(req, res) {
       }
     }
 
-    // Fetch live system telemetry
-    const telemetry = await fetchLivePipelineTelemetry();
-
     // Explicit command: /status or /menu or /start
-    if (['/status', '/diagnose', '/health', 'status', '/start', '/menu', 'menu'].includes(lower)) {
+    if (['/status', '/diagnose', '/health', '/start', '/menu', 'menu'].includes(lower)) {
+      const telemetry = await fetchLivePipelineTelemetry();
       const card = buildStatusCard(telemetry);
       const buttons = buildActionButtons(telemetry.runs[0]);
       await sendTelegram(chatId, card, buttons);
@@ -619,140 +819,19 @@ export default async function handler(req, res) {
     }
 
     // Explicit command: /heal /fix
-    if (['/heal', '/fix', 'heal', 'fix', 'fix the pipeline', 'heal the pipeline'].includes(lower)) {
+    if (['/heal', '/fix'].includes(lower)) {
       const gh = await dispatchGitHubWorkflow('self_healer_watchdog.yml');
       await sendTelegram(
         chatId,
         gh.ok
-          ? '🩺 *Autonomous Doctor Active:* Diagnosing failed logs, resolving pipeline state, and re-dispatching with uncrashable CPU fallback!'
+          ? '🩺 *Autonomous Doctor Active:* Diagnosing failed logs, resolving pipeline state, and re-dispatching!'
           : `⚠️ Failed to dispatch watchdog (HTTP ${gh.status}). Check GITHUB_PAT_TOKEN.`
       );
       return res.status(200).json({ ok: true, action: 'heal' });
     }
 
-    // Master 12-Video Production Command: /publish12 or "publish all 12 videos"
-    if (lower.includes('all 12') || lower.includes('publish 12') || lower.includes('12 videos') || lower === '/publish12' || lower === '/all12') {
-      const gh = await dispatchGitHubWorkflow('market_publisher.yml', {
-        batch_all_12: 'true',
-        force_cpu_fallback: 'false',
-      });
-      await sendTelegram(
-        chatId,
-        gh.ok
-          ? '🚀 *Agent Aria:* Dispatched Master 12-Video Production Run! 🎬✨\n\nProducing 4 Slots (4 Long-Form 1080p Masterclasses + 8 Shorts = 12 Videos total) with automatic CPU failover.'
-          : `⚠️ Failed to dispatch workflow (HTTP ${gh.status}). Check GITHUB_PAT_TOKEN.`
-      );
-      return res.status(200).json({ ok: true, action: 'batch_all_12' });
-    }
-
-    // Natural Language Intent Extraction & Automated Pipeline Dispatch
-    // Alex speaks exclusively in natural language; Aria parses intent, extracts duration & topic,
-    // and fires the 20-runner parallel matrix in the cloud.
-    let parsedIntent = { intent: 'chat', topic: text, vertical: 'stock_market', duration: 60 };
-    
-    // Heuristic quick check
-    if (lower.includes('crypto') || lower.includes('solana') || lower.includes('bitcoin') || lower.includes('btc') || lower.includes('eth')) {
-      parsedIntent.vertical = 'crypto';
-    } else if (lower.includes('insurance') || lower.includes('claim') || lower.includes('health') || lower.includes('irdai')) {
-      parsedIntent.vertical = 'insurance';
-    }
-
-    // Ignore questions, complaints, or feedback from being mistaken for video creation requests
-    const isQuestionOrFeedback = lower.includes('?') || lower.startsWith('why') || lower.startsWith('how') || lower.startsWith('what') || lower.includes('expecting') || lower.includes('feedback');
-    const isExplicitCreate = /\b(create|produce|generate|make)\b/i.test(lower) && /\b(short|video|reel)\b/i.test(lower);
-
-    if (!isQuestionOrFeedback && isExplicitCreate) {
-      if (lower.includes('short') || lower.includes('reel') || lower.includes('36s') || lower.includes('60s')) {
-        parsedIntent.intent = 'create_short';
-        parsedIntent.duration = lower.includes('36') ? 36 : 60;
-        parsedIntent.topic = text.replace(/[\r\n]+/g, ' ').replace(/\b(short|create|make|generate|a|60s|36s|video|please|for me)\b/gi, '').trim() || 'Institutional Order Flow Forensics';
-      } else if (lower.includes('video') || lower.includes('masterclass') || lower.includes('deep dive') || lower.includes('min')) {
-        parsedIntent.intent = 'create_video';
-        const m = lower.match(/\b(3|5|10)\b/);
-        parsedIntent.duration = m ? parseInt(m[1]) : 3;
-        parsedIntent.topic = text.replace(/[\r\n]+/g, ' ').replace(/\b(video|create|make|generate|masterclass|deep dive|min|minute|minutes|please)\b/gi, '').trim() || 'Institutional Order Flow Footprint';
-      }
-    }
-
-    if (parsedIntent.intent === 'create_short') {
-      const gh = await dispatchGitHubWorkflow('auto_engine.yml', {
-        topic: parsedIntent.topic,
-        vertical: parsedIntent.vertical,
-        shorts_only: 'true',
-        shorts_count: '1',
-        force_cpu_fallback: 'true',
-      });
-      // Also try repository_dispatch for parallel matrix
-      try {
-        await fetch(`https://api.github.com/repos/${GH_REPO}/dispatches`, {
-          method: 'POST',
-          headers: { Authorization: `Bearer ${GH_TOKEN}`, 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            event_type: 'trigger_parallel_video',
-            client_payload: {
-              topic: parsedIntent.topic,
-              shorts_only: 'true',
-              duration_sec: String(parsedIntent.duration),
-              vertical: parsedIntent.vertical,
-              parallel_matrix: 'true',
-            },
-          }),
-        });
-      } catch (e) {}
-
-      const msgReply =
-        `🕶️☕ *Agent Aria on Station:*\n\n` +
-        `Dispatched **${parsedIntent.duration}s 9:16 Short** to our **20-Runner Parallel Cloud Matrix** on GitHub Actions!\n` +
-        `📌 *Topic:* \`${parsedIntent.topic}\`\n` +
-        `🏛️ *Vertical:* \`${parsedIntent.vertical}\`\n` +
-        `⚡ *Parallel Execution:* All 6-second segments rendering concurrently across cloud Ubuntu runners (+ Kaggle GPU overflow).\n` +
-        `🛡️ *Local Host:* Your Mac is 100% untouchable and untouched. All execution is cloud-native.\n\n` +
-        `I'll notify you the moment the assembled video, ducked audio bed, and web article go live! 🚀`;
-
-      await sendTelegram(chatId, msgReply);
-      return res.status(200).json({ ok: true, action: 'create_short', topic: parsedIntent.topic });
-    }
-
-    if (parsedIntent.intent === 'create_video') {
-      const gh = await dispatchGitHubWorkflow('auto_engine.yml', {
-        topic: parsedIntent.topic,
-        vertical: parsedIntent.vertical,
-        shorts_only: 'false',
-        force_cpu_fallback: 'true',
-      });
-      try {
-        await fetch(`https://api.github.com/repos/${GH_REPO}/dispatches`, {
-          method: 'POST',
-          headers: { Authorization: `Bearer ${GH_TOKEN}`, 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            event_type: 'trigger_parallel_video',
-            client_payload: {
-              topic: parsedIntent.topic,
-              shorts_only: 'false',
-              duration_min: String(parsedIntent.duration),
-              vertical: parsedIntent.vertical,
-              parallel_matrix: 'true',
-            },
-          }),
-        });
-      } catch (e) {}
-
-      const msgReply =
-        `🕶️☕ *Agent Aria on Station:*\n\n` +
-        `Dispatched **${parsedIntent.duration}-Minute 2K Masterclass** to our **20-Runner Parallel Cloud Matrix** on GitHub Actions!\n` +
-        `📌 *Topic:* \`${parsedIntent.topic}\`\n` +
-        `🏛️ *Vertical:* \`${parsedIntent.vertical}\`\n` +
-        `🎨 *Specs:* High-CTR Flow AI thumbnail frames, Method C Glass HUD callouts, and 2,500+ word WebP companion article.\n` +
-        `⚡ *Parallel Concurrency:* Segments rendered concurrently across up to 20 Ubuntu runners + Kaggle GPU.\n` +
-        `🛡️ *Local Host:* Zero load on your Mac; 100% cloud execution.\n\n` +
-        `Monitoring telemetry now, Captain! 🚀`;
-
-      await sendTelegram(chatId, msgReply);
-      return res.status(200).json({ ok: true, action: 'create_video', topic: parsedIntent.topic });
-    }
-
-    // Natural Language AI Chat (Conversational with Aria's full brain, zero 6-button keyboard spam)
-    const aiReply = await answerWithAriaBrain(text, telemetry);
+    // Natural Language AI Brain with Live Operational Tools (Gemini Function Calling)
+    const aiReply = await answerWithAriaBrain(text);
     await sendTelegram(chatId, aiReply);
     return res.status(200).json({ ok: true, action: 'ai_chat' });
   } catch (err) {
