@@ -3,34 +3,42 @@
   "name": "The Bull Print",
   "description": "Institutional Indian equity research, 2,643 NSE/BSE stock dossiers, 1,000 cryptocurrency Section 115BBH/194S tax audits, and 218+ financial intelligence articles.",
   "url": "https://bullprintmedia.com",
-  "llms_txt": "https://bullprintmedia.com/llms.txt",
-  "llms_full_txt": "https://bullprintmedia.com/llms-full.txt",
-  "sitemaps": [
-    "https://bullprintmedia.com/sitemap.xml",
-    "https://bullprintmedia.com/sitemap-stocks.xml",
-    "https://bullprintmedia.com/sitemap-crypto.xml",
-    "https://bullprintmedia.com/sitemap-articles.xml",
-    "https://bullprintmedia.com/sitemap-news.xml"
-  ],
-  "feeds": [
-    "https://bullprintmedia.com/rss.xml",
-    "https://bullprintmedia.com/feed.xml"
-  ],
-  "resources": [
+  "entries": [
     {
-      "name": "NSE & BSE Stock Dossiers",
-      "url_template": "https://bullprintmedia.com/stocks/{symbol}",
-      "description": "Live share price, ROCE, and 10-year financials for 2,643 Indian equities."
+      "name": "LLMs Compact Index",
+      "type": "llms-txt",
+      "url": "https://bullprintmedia.com/llms.txt",
+      "description": "AI-ready site index of The Bull Print tools, sitemaps, and research feeds."
     },
     {
-      "name": "Crypto Tax & Price Terminal",
-      "url_template": "https://bullprintmedia.com/crypto/{symbol}",
+      "name": "LLMs Full Knowledge Index",
+      "type": "llms-txt",
+      "url": "https://bullprintmedia.com/llms-full.txt",
+      "description": "Expanded LLM/RAG knowledge summary with latest 30 research dossiers."
+    },
+    {
+      "name": "NSE & BSE Stock Dossiers",
+      "type": "webpage",
+      "url": "https://bullprintmedia.com/screener",
+      "description": "Fundamental & ROCE screeners across 2,643 Indian equities."
+    },
+    {
+      "name": "Crypto Live Terminal & Tax Audit",
+      "type": "webpage",
+      "url": "https://bullprintmedia.com/crypto",
       "description": "Live USD/INR prices and Section 115BBH/194S tax audits for 1,000 tokens."
     },
     {
-      "name": "Financial Calculators",
+      "name": "Financial & Tax Calculators",
+      "type": "webpage",
       "url": "https://bullprintmedia.com/calculators",
       "description": "Interactive SIP, SWP, Annuity IRR, and India Crypto Tax calculators."
+    },
+    {
+      "name": "Master Sitemap Index",
+      "type": "sitemap",
+      "url": "https://bullprintmedia.com/sitemap.xml",
+      "description": "Canonical XML sitemap index covering 3,884 pages."
     }
   ]
 }
