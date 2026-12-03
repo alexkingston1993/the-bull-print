@@ -1,6 +1,6 @@
 ---
 title: "Strait of Hormuz Crude Tanker Freight Rate Spikes: War-Risk Underwriting and VLCC Route Forensics (2026)"
-date: "2026-12-03 06:31:25"
+date: "2026-12-03 06:34:11"
 author: "The Bull Print Macro Intelligence Desk"
 category: "Global Macro"
 tags: ["Strait of Hormuz", "VLCC Tankers", "War Risk Insurance", "Brent Crude", "Maritime Logistics", "Energy Crisis"]
