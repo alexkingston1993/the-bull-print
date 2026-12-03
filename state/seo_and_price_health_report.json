@@ -1,70 +1,10 @@
 {
-  "provider": "vercel-edge-cron",
-  "session": "mid_day",
-  "timestamp": "2026-12-03T09:32:18.686Z",
-  "crypto_sync": {
-    "status": "SUCCESS",
-    "source": "Binance Official 24hr Ticker",
-    "pairs_updated": 243,
-    "btc_usd": 55359.52,
-    "eth_usd": 1564.08,
-    "sol_usd": 66.45
-  },
-  "stocks_sync": {
-    "status": "SUCCESS",
-    "tickers_verified": 54,
-    "sample": [
-      {
-        "symbol": "RELIANCE",
-        "cmp": "₹ 1,333.30",
-        "cmp_num": 1333.3,
-        "chg": -1.17
-      },
-      {
-        "symbol": "TCS",
-        "cmp": "₹ 2,500.60",
-        "cmp_num": 2500.6,
-        "chg": -0.86
-      },
-      {
-        "symbol": "HDFCBANK",
-        "cmp": "₹ 861.75",
-        "cmp_num": 861.75,
-        "chg": 0.42
-      },
-      {
-        "symbol": "BHARTIARTL",
-        "cmp": "₹ 2,035.50",
-        "cmp_num": 2035.5,
-        "chg": -0.71
-      },
-      {
-        "symbol": "ICICIBANK",
-        "cmp": "₹ 1,637.10",
-        "cmp_num": 1637.1,
-        "chg": -0.78
-      }
-    ]
-  },
-  "articles_audit": {
-    "status": "WARNING",
-    "total_articles": 50,
-    "missing_thumbnails": 9,
-    "sample_thumbnail": ""
-  },
-  "seo_audit": {
-    "status": "EXCELLENT",
-    "pages_checked": 22,
-    "score": 100,
-    "failed_count": 0,
-    "issues": []
-  },
-  "indexnow": {
-    "status": "SUCCESS",
-    "urls_submitted": 22
-  },
-  "github_sync": {
-    "status": "SKIPPED"
-  },
-  "duration_ms": 2317
+  "timestamp": "2026-12-03T11:09:28.700553",
+  "elapsed_seconds": 8.41,
+  "crypto_updated": 418,
+  "stocks_updated": 71,
+  "articles_verified": 0,
+  "pages_audited": 22,
+  "seo_health_score": 100,
+  "status": "ALL_SYSTEMS_OPTIMAL"
 }
