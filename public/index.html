@@ -18,13 +18,20 @@
     <meta name="tiktok-developers-site-verification" content="tiktok-developers-site-verification=YthlYyPhvhHZZACkOdVx5aASc7qPoqAO">
     <meta name="tiktok-developers-site-verification" content="YthlYyPhvhHZZACkOdVx5aASc7qPoqAO">
 
-    <!-- Google Analytics 4 (GA4) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-S3E3FQ3SP0"></script>
+    <!-- Google Analytics 4 (Deferred post-load for zero TBT/FCP impact) -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-S3E3FQ3SP0', { 'anonymize_ip': true });
+      window.addEventListener('load', function() {
+        setTimeout(function() {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-S3E3FQ3SP0';
+          document.head.appendChild(s);
+          gtag('js', new Date());
+          gtag('config', 'G-S3E3FQ3SP0', { 'anonymize_ip': true });
+        }, 1800);
+      });
     </script>
 
     <!-- Open Graph / Social Sharing -->
@@ -39,6 +46,7 @@
     <meta name="twitter:description" content="Free institutional equity screener, 10-year balance sheet compounding audits, live Nifty 50 weights, and daily Dalal Street intelligence.">
     <meta name="twitter:image" content="https://bullprintmedia.com/brand_assets/opengraph_social_card_1200x630.webp">
     <link rel="canonical" href="https://bullprintmedia.com/">
+    <link rel="ard" href="/.well-known/ard.json">
 
     <!-- Structured JSON-LD Schema (Organization, FinancialService, WebSite & SearchAction) -->
     <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["FinancialService", "NewsMediaOrganization", "LocalBusiness"], "@id": "https://bullprintmedia.com/#organization", "name": "The Bull Print", "alternateName": "BullPrint Media", "url": "https://bullprintmedia.com/", "logo": {"@type": "ImageObject", "url": "https://bullprintmedia.com/brand_assets/logo_master_1024x1024.webp", "width": 1024, "height": 1024}, "image": "https://bullprintmedia.com/brand_assets/opengraph_social_card_1200x630.webp", "description": "Quantitative market intelligence desk, fundamental equity screener, and educational financial calculators for Indian retail and institutional investors.", "address": {"@type": "PostalAddress", "addressLocality": "Chennai", "addressRegion": "Tamil Nadu", "addressCountry": "IN"}, "priceRange": "Free", "currenciesAccepted": "INR", "sameAs": ["https://www.youtube.com/@thebullprint", "https://www.instagram.com/thebullprint/", "https://twitter.com/thebullprint"], "datePublished": "2026-12-03T06:40:00Z", "dateModified": "2026-12-03T06:40:00Z", "publisher": {"@type": "Organization", "name": "The Bull Print", "url": "https://bullprintmedia.com", "logo": {"@type": "ImageObject", "url": "https://bullprintmedia.com/brand_assets/website_favicon_192x192.webp"}}}, {"@type": "WebSite", "@id": "https://bullprintmedia.com/#website", "url": "https://bullprintmedia.com/", "name": "The Bull Print", "publisher": {"@id": "https://bullprintmedia.com/#organization"}, "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://bullprintmedia.com/stocks/{search_term_string}"}, "query-input": "required name=search_term_string"}, "datePublished": "2026-12-03T06:40:00Z", "dateModified": "2026-12-03T06:40:00Z"}]}</script>
@@ -47,23 +55,27 @@
     <link rel="icon" type="image/png" sizes="32x32" href="brand_assets/website_favicon_32x32.webp">
     <link rel="apple-touch-icon" sizes="192x192" href="brand_assets/website_favicon_64x64.webp">
 
-    <!-- Google Fonts: Plus Jakarta Sans, Outfit, JetBrains Mono -->
+    <!-- Google Fonts: Plus Jakarta Sans, Outfit, JetBrains Mono (Non-blocking) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
 
-    <!-- Lenis Smooth Scrolling Library -->
-    <script defer src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
-
-    <!-- Official TradingView Library for Interactive Charting -->
-    <!-- Global Theme CSS & Auth System (Default: Light Mode) -->
-    <link rel="stylesheet" href="brand_assets/global-theme.css">
+    <!-- Global Theme CSS & Auth System (Non-blocking with critical vars inlined) -->
+    <link rel="stylesheet" href="brand_assets/global-theme.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="brand_assets/global-theme.css"></noscript>
     <script defer src="brand_assets/theme-auth.js"></script>
 
     <style>
         :root {
+            --bg-canvas: #f8fafc;
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --bg-surface: #ffffff;
+            --navbar-bg: rgba(255, 255, 255, 0.92);
+            --border-subtle: rgba(15, 23, 42, 0.08);
+            --groww-mint: #00875a;
+            --market-red: #dc2626;
             --groww-mint-glow: rgba(0, 135, 90, 0.25);
             --font-display: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
             --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -2458,19 +2470,24 @@
 
     <!-- 8. Application Logic & Data Binding -->
     <script>
-        // Initialize Lenis Buttery Smooth Scrolling with Calibrated Inertia
-        const lenis = new Lenis({
-            duration: 1.1,
-            easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-            smoothWheel: true,
-            wheelMultiplier: 1.0,
-            touchMultiplier: 1.5
-        });
-        function raf(time) {
-            lenis.raf(time);
-            requestAnimationFrame(raf);
+        // WebMCP Tool Registration for Agentic Browsing
+        if (typeof navigator !== 'undefined' && navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+            try {
+                navigator.modelContext.registerTool({
+                    name: 'lookup_nse_stock',
+                    description: 'Look up live share price, ROCE, and 10-year financials for any NSE/BSE stock symbol on The Bull Print.',
+                    inputSchema: {
+                        type: 'object',
+                        properties: { symbol: { type: 'string', description: 'NSE ticker symbol such as RELIANCE, TCS, or HDFCBANK' } },
+                        required: ['symbol']
+                    },
+                    execute: async function(args) {
+                        const sym = String(args.symbol || 'RELIANCE').toUpperCase().trim();
+                        return { url: 'https://bullprintmedia.com/stocks/' + encodeURIComponent(sym) };
+                    }
+                });
+            } catch (e) {}
         }
-        requestAnimationFrame(raf);
 
         // Global State & Data Cache
         let indexData = null;
@@ -3541,21 +3558,29 @@
             }
         };
 
-        // Initialize Everything on DOM Load
+        // Initialize Everything on DOM Load with Staggered Non-Blocking Yielding
         document.addEventListener('DOMContentLoaded', () => {
             // Immediate: Above-the-fold telemetry & index strip
             loadIndexData();
             renderTrendingStocks('gainers');
 
-            // Idle deferred: Heavy below-the-fold tabs and datasets
-            const scheduleWork = window.requestIdleCallback || function(cb) { setTimeout(cb, 50); };
-            scheduleWork(() => {
-                loadNseStocks();
-                filterMoversTable('gainers');
-                renderSectorsGrid();
-                renderScreenerTable('roce');
-                loadHomeEventsPreview();
-                loadResearchReports();
+            // Staggered post-load hydration so main-thread TBT stays near zero
+            window.addEventListener('load', () => {
+                const tasks = [
+                    () => loadNseStocks(),
+                    () => filterMoversTable('gainers'),
+                    () => renderSectorsGrid(),
+                    () => renderScreenerTable('roce'),
+                    () => loadHomeEventsPreview(),
+                    () => loadResearchReports()
+                ];
+                let idx = 0;
+                function runNext() {
+                    if (idx >= tasks.length) return;
+                    try { tasks[idx++](); } catch (e) {}
+                    setTimeout(runNext, 120);
+                }
+                setTimeout(runNext, 450);
             });
         });
     </script>

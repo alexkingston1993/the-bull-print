@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "name": "The Bull Print",
+  "description": "Institutional Indian equity research, 2,643 NSE/BSE stock dossiers, 1,000 cryptocurrency Section 115BBH/194S tax audits, and 218+ financial intelligence articles.",
+  "url": "https://bullprintmedia.com",
+  "llms_txt": "https://bullprintmedia.com/llms.txt",
+  "llms_full_txt": "https://bullprintmedia.com/llms-full.txt",
+  "sitemaps": [
+    "https://bullprintmedia.com/sitemap.xml",
+    "https://bullprintmedia.com/sitemap-stocks.xml",
+    "https://bullprintmedia.com/sitemap-crypto.xml",
+    "https://bullprintmedia.com/sitemap-articles.xml",
+    "https://bullprintmedia.com/sitemap-news.xml"
+  ],
+  "feeds": [
+    "https://bullprintmedia.com/rss.xml",
+    "https://bullprintmedia.com/feed.xml"
+  ],
+  "resources": [
+    {
+      "name": "NSE & BSE Stock Dossiers",
+      "url_template": "https://bullprintmedia.com/stocks/{symbol}",
+      "description": "Live share price, ROCE, and 10-year financials for 2,643 Indian equities."
+    },
+    {
+      "name": "Crypto Tax & Price Terminal",
+      "url_template": "https://bullprintmedia.com/crypto/{symbol}",
+      "description": "Live USD/INR prices and Section 115BBH/194S tax audits for 1,000 tokens."
+    },
+    {
+      "name": "Financial Calculators",
+      "url": "https://bullprintmedia.com/calculators",
+      "description": "Interactive SIP, SWP, Annuity IRR, and India Crypto Tax calculators."
+    }
+  ]
+}
