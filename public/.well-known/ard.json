@@ -5,52 +5,71 @@
   "url": "https://bullprintmedia.com",
   "entries": [
     {
-      "identifier": "tbp-llms-txt",
+      "identifier": "urn:air:bullprintmedia.com:docs:llms-txt",
       "displayName": "The Bull Print LLMs Index",
-      "mediaType": "text/plain",
+      "type": "text/plain",
       "url": "https://bullprintmedia.com/llms.txt",
       "description": "AI-ready site index of The Bull Print tools, sitemaps, and research feeds.",
-      "representativeQueries": ["The Bull Print AI index", "bullprintmedia llms.txt"]
+      "representativeQueries": [
+        "The Bull Print AI index",
+        "bullprintmedia llms.txt"
+      ]
     },
     {
-      "identifier": "tbp-llms-full-txt",
+      "identifier": "urn:air:bullprintmedia.com:docs:llms-full-txt",
       "displayName": "The Bull Print Full LLM Knowledge Index",
-      "mediaType": "text/plain",
+      "type": "text/plain",
       "url": "https://bullprintmedia.com/llms-full.txt",
       "description": "Expanded LLM/RAG knowledge summary with latest 30 research dossiers.",
-      "representativeQueries": ["The Bull Print research archive", "Indian finance LLM knowledge base"]
+      "representativeQueries": [
+        "The Bull Print research archive",
+        "Indian finance LLM knowledge base"
+      ]
     },
     {
-      "identifier": "tbp-stock-screener",
+      "identifier": "urn:air:bullprintmedia.com:tools:stock-screener",
       "displayName": "NSE & BSE Stock Screener",
-      "mediaType": "text/html",
+      "type": "text/html",
       "url": "https://bullprintmedia.com/screener",
       "description": "Fundamental & ROCE screeners across 2,643 Indian equities.",
-      "representativeQueries": ["NSE stock screener", "Indian equity ROCE screener", "RELIANCE share price financials"]
+      "representativeQueries": [
+        "NSE stock screener",
+        "Indian equity ROCE screener",
+        "RELIANCE share price financials"
+      ]
     },
     {
-      "identifier": "tbp-crypto-terminal",
+      "identifier": "urn:air:bullprintmedia.com:tools:crypto-terminal",
       "displayName": "Crypto Live Terminal & India Tax Audit",
-      "mediaType": "text/html",
+      "type": "text/html",
       "url": "https://bullprintmedia.com/crypto",
       "description": "Live USD/INR prices and Section 115BBH/194S tax audits for 1,000 tokens.",
-      "representativeQueries": ["India crypto tax calculator 115BBH", "Bitcoin price INR live"]
+      "representativeQueries": [
+        "India crypto tax calculator 115BBH",
+        "Bitcoin price INR live"
+      ]
     },
     {
-      "identifier": "tbp-calculators",
+      "identifier": "urn:air:bullprintmedia.com:tools:calculators",
       "displayName": "Financial & Tax Calculators",
-      "mediaType": "text/html",
+      "type": "text/html",
       "url": "https://bullprintmedia.com/calculators",
       "description": "Interactive SIP, SWP, Annuity IRR, and India Crypto Tax calculators.",
-      "representativeQueries": ["SIP step up calculator India", "SWP vs annuity IRR calculator"]
+      "representativeQueries": [
+        "SIP step up calculator India",
+        "SWP vs annuity IRR calculator"
+      ]
     },
     {
-      "identifier": "tbp-sitemap-index",
+      "identifier": "urn:air:bullprintmedia.com:sitemaps:master-index",
       "displayName": "Master XML Sitemap Index",
-      "mediaType": "application/xml",
+      "type": "application/xml",
       "url": "https://bullprintmedia.com/sitemap.xml",
       "description": "Canonical XML sitemap index covering 3,884 pages.",
-      "representativeQueries": ["bullprintmedia sitemap"]
+      "representativeQueries": [
+        "bullprintmedia sitemap",
+        "The Bull Print XML sitemap index"
+      ]
     }
   ]
 }
