@@ -1,0 +1,16 @@
+# The Bull Print (bullprintmedia.com)
+> Institutional-grade Indian equity forensics, 2,643+ NSE/BSE stock dossiers, 1,000+ cryptocurrency tax & tokenomics pages, and 218+ long-form financial research articles.
+
+## Core Research & Tools
+- [NSE & BSE Stock Screener](https://bullprintmedia.com/screener): Fundamental & ROCE screeners across 2,643 Indian equities.
+- [Financial & Tax Calculators](https://bullprintmedia.com/calculators): SIP, SWP, Annuity IRR, and Section 115BBH crypto tax calculators.
+- [Crypto Live Terminal & Tax Audit](https://bullprintmedia.com/crypto): Live Binance USD/INR prices and Section 115BBH / 194S tax breakdowns across 1,000 tokens.
+- [Research Articles Hub](https://bullprintmedia.com/articles): Deep-dive macro, SEBI regulation, AI infrastructure, and Dalal Street forensics.
+- [F&O Institutional Tracker](https://bullprintmedia.com/fno): Derivatives margin rules, expiry forensics, and retail positioning data.
+
+## Programmatic Data & Sitemaps
+- [Master Sitemap Index](https://bullprintmedia.com/sitemap.xml)
+- [2,643 Stock Pages Sitemap](https://bullprintmedia.com/sitemap-stocks.xml)
+- [1,000 Crypto Pages Sitemap](https://bullprintmedia.com/sitemap-crypto.xml)
+- [218 Research Articles Sitemap](https://bullprintmedia.com/sitemap-articles.xml)
+- [Live Article Feed JSON](https://bullprintmedia.com/content/posts.json)
