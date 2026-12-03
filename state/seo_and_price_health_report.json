@@ -1,14 +1,14 @@
 {
   "provider": "vercel-edge-cron",
   "session": "scheduled_cron",
-  "timestamp": "2026-12-03T05:57:08.556Z",
+  "timestamp": "2026-12-03T06:38:13.152Z",
   "crypto_sync": {
     "status": "SUCCESS",
     "source": "Binance Official 24hr Ticker",
     "pairs_updated": 243,
-    "btc_usd": 57048.81,
-    "eth_usd": 1588.5,
-    "sol_usd": 68
+    "btc_usd": 57561.67,
+    "eth_usd": 1608.2,
+    "sol_usd": 68.49
   },
   "stocks_sync": {
     "status": "SUCCESS",
@@ -16,41 +16,41 @@
     "sample": [
       {
         "symbol": "RELIANCE",
-        "cmp": "₹ 1,344.50",
-        "cmp_num": 1344.5,
-        "chg": -0.34
+        "cmp": "₹ 1,337.90",
+        "cmp_num": 1337.9,
+        "chg": -0.83
       },
       {
         "symbol": "TCS",
-        "cmp": "₹ 2,503.00",
-        "cmp_num": 2503,
-        "chg": -0.77
+        "cmp": "₹ 2,500.60",
+        "cmp_num": 2500.6,
+        "chg": -0.86
       },
       {
         "symbol": "HDFCBANK",
-        "cmp": "₹ 862.55",
-        "cmp_num": 862.55,
-        "chg": 0.51
+        "cmp": "₹ 858.00",
+        "cmp_num": 858,
+        "chg": -0.02
       },
       {
         "symbol": "BHARTIARTL",
-        "cmp": "₹ 2,026.50",
-        "cmp_num": 2026.5,
-        "chg": -1.15
+        "cmp": "₹ 2,016.20",
+        "cmp_num": 2016.2,
+        "chg": -1.65
       },
       {
         "symbol": "ICICIBANK",
-        "cmp": "₹ 1,654.60",
-        "cmp_num": 1654.6,
-        "chg": 0.28
+        "cmp": "₹ 1,638.20",
+        "cmp_num": 1638.2,
+        "chg": -0.72
       }
     ]
   },
   "articles_audit": {
-    "status": "OPTIMAL",
-    "total_articles": 55,
-    "missing_thumbnails": 0,
-    "sample_thumbnail": "/assets/editorial/federal-reserve-minutes-trigger-rate-hike-panic.webp"
+    "status": "WARNING",
+    "total_articles": 50,
+    "missing_thumbnails": 9,
+    "sample_thumbnail": ""
   },
   "seo_audit": {
     "status": "EXCELLENT",
@@ -66,5 +66,5 @@
   "github_sync": {
     "status": "SKIPPED"
   },
-  "duration_ms": 2217
+  "duration_ms": 1956
 }
