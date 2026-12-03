@@ -252,7 +252,7 @@ async function toolGetPublishedArticles({ date_prefix = '' } = {}) {
       ? list.filter((p) => String(p.date || p.published_at || '').includes(date_prefix))
       : list.slice(0, 10);
     return {
-      total_articles: list.length,
+      total_articles_in_feed: list.length,
       matched_count: filtered.length,
       articles: filtered.slice(0, 12).map((p) => ({
         title: p.title,
@@ -264,6 +264,33 @@ async function toolGetPublishedArticles({ date_prefix = '' } = {}) {
   } catch (err) {
     return { error: String(err) };
   }
+}
+
+async function toolGetSiteInventory() {
+  const sitemaps = ['sitemap-core.xml', 'sitemap-articles.xml', 'sitemap-stocks.xml', 'sitemap-crypto.xml'];
+  const counts = {};
+  let total = 0;
+  for (const sm of sitemaps) {
+    try {
+      const res = await fetch(`https://bullprintmedia.com/${sm}`, { cache: 'no-store' });
+      if (res.ok) {
+        const xml = await res.text();
+        const matches = xml.match(/<loc>/g);
+        const count = matches ? matches.length : 0;
+        counts[sm] = count;
+        total += count;
+      } else {
+        counts[sm] = `HTTP ${res.status}`;
+      }
+    } catch (err) {
+      counts[sm] = `error: ${String(err)}`;
+    }
+  }
+  return {
+    total_live_sitemap_urls: total,
+    breakdown: counts,
+    note: 'sitemap-stocks.xml holds individual NSE/BSE stock pages, sitemap-crypto.xml holds individual crypto pages, sitemap-articles.xml holds all articles, sitemap-core.xml holds core money/tool pages.',
+  };
 }
 
 async function toolDispatchVideoProduction({ topic, vertical = 'stock_market', format = 'short', duration_sec = 60, duration_min = 12, privacy_status = 'public' }) {
@@ -326,13 +353,18 @@ const ARIA_TOOLS = [
       },
       {
         name: 'get_published_articles',
-        description: 'Fetch published articles and recent YouTube videos from bullprintmedia.com/content/posts.json, optionally filtered by date prefix like 2026-12-02.',
+        description: 'Fetch recent articles and YouTube videos from bullprintmedia.com/content/posts.json (latest ~55 feed items), optionally filtered by date prefix like 2026-12-03. For total site page count across stocks, crypto, and all articles, use get_site_inventory.',
         parameters: {
           type: 'OBJECT',
           properties: {
             date_prefix: { type: 'STRING', description: 'Optional YYYY-MM-DD date prefix to filter articles' },
           },
         },
+      },
+      {
+        name: 'get_site_inventory',
+        description: 'Count all live pages across bullprintmedia.com sitemaps (sitemap-stocks.xml, sitemap-crypto.xml, sitemap-articles.xml, sitemap-core.xml). ALWAYS use this when asked about total website pages, stock pages, crypto pages, or sitemap counts.',
+        parameters: { type: 'OBJECT', properties: {} },
       },
       {
         name: 'dispatch_video_production',
@@ -375,6 +407,8 @@ async function executeAriaTool(name, args) {
       return await toolGetAffiliateTelemetry();
     case 'get_published_articles':
       return await toolGetPublishedArticles(args || {});
+    case 'get_site_inventory':
+      return await toolGetSiteInventory();
     case 'dispatch_video_production':
       return await toolDispatchVideoProduction(args || {});
     case 'dispatch_maintenance_workflow':
@@ -389,7 +423,7 @@ You are 'Agent Aria', Alex Kingston's chief of staff, autonomous operations engi
 Current UTC time: ${new Date().toISOString()}.
 
 CORE MANDATES & RULES:
-1. You have REAL, LIVE TOOLS (get_pipeline_status, get_seo_and_price_health, get_affiliate_telemetry, get_published_articles, dispatch_video_production, dispatch_maintenance_workflow). ALWAYS call the relevant tools BEFORE answering questions about status, failures, articles, SEO, prices, clicks, or video runs. Never guess or hallucinate numbers.
+1. You have REAL, LIVE TOOLS (get_pipeline_status, get_seo_and_price_health, get_affiliate_telemetry, get_published_articles, get_site_inventory, dispatch_video_production, dispatch_maintenance_workflow). ALWAYS call the relevant tools BEFORE answering questions about status, failures, articles, total pages, SEO, prices, clicks, or video runs. Never guess or hallucinate numbers.
 2. When Alex asks you to create a video, Short, or 12+ minute documentary, call dispatch_video_production directly (format="documentary" with duration_min >= 12 for long-form, or format="short" with duration_sec=60 for Shorts). Never run anything locally — everything runs 100% in the cloud via GitHub Actions + Kaggle GPU.
 3. When Alex asks to fix/heal a failed pipeline or publish SEO articles, call dispatch_maintenance_workflow.
 4. Personality: Crisp, witty, deeply competent, loyal to Alex ("Captain" / "Boss"). No canned boilerplate spam. Answer with real data, clean Telegram Markdown, and concise bullet points.
