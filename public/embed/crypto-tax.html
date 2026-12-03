@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>India Crypto Tax Calculator (115BBH &amp; 194S) | The Bull Print</title>
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://bullprintmedia.com/calculators">
+  <style>
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body { margin: 0; padding: 14px; background: #0b1220; color: #f8fafc; }
+    .card { border: 1px solid #1e293b; border-radius: 12px; padding: 16px; background: #111827; max-width: 520px; margin: 0 auto; }
+    h2 { margin: 0 0 10px; font-size: 1.05rem; color: #facc15; }
+    label { display: block; font-size: 0.82rem; color: #94a3b8; margin: 8px 0 4px; }
+    input { width: 100%; padding: 8px 10px; border-radius: 8px; border: 1px solid #334155; background: #0f172a; color: #fff; font-size: 0.95rem; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
+    .stat { background: #0f172a; padding: 10px; border-radius: 8px; border: 1px solid #1e293b; }
+    .stat span { display: block; font-size: 0.72rem; color: #94a3b8; }
+    .stat strong { font-size: 1.05rem; color: #10b981; }
+    .stat strong.warn { color: #f87171; }
+    .footer { margin-top: 12px; font-size: 0.75rem; color: #94a3b8; display: flex; justify-content: space-between; align-items: center; }
+    .footer a { color: #38bdf8; text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>India Crypto Tax Calculator (Sec 115BBH + 194S)</h2>
+    <label for="buy">Buy Value (INR ₹)</label>
+    <input id="buy" type="number" value="100000" min="0" oninput="calc()">
+    <label for="sell">Sell Value (INR ₹)</label>
+    <input id="sell" type="number" value="200000" min="0" oninput="calc()">
+    <div class="grid">
+      <div class="stat"><span>30% Flat Tax + 4% Cess</span><strong id="tax" class="warn">₹31,200</strong></div>
+      <div class="stat"><span>1% TDS (Sec 194S)</span><strong id="tds">₹2,000</strong></div>
+      <div class="stat"><span>Net Post-Tax Profit</span><strong id="net">₹68,800</strong></div>
+      <div class="stat"><span>Effective Tax Rate</span><strong id="eff">31.20%</strong></div>
+    </div>
+    <div class="footer">
+      <span>Sec 115BBH FY 2026-27</span>
+      <a href="https://bullprintmedia.com/calculators" target="_blank" rel="noopener">Powered by The Bull Print &rarr;</a>
+    </div>
+  </div>
+  <script>
+    function calc() {
+      const b = Math.max(0, Number(document.getElementById('buy').value) || 0);
+      const s = Math.max(0, Number(document.getElementById('sell').value) || 0);
+      const gain = Math.max(0, s - b);
+      const tax = gain * 0.312;
+      const tds = s * 0.01;
+      const net = (s - b) - tax;
+      document.getElementById('tax').textContent = '₹' + Math.round(tax).toLocaleString('en-IN');
+      document.getElementById('tds').textContent = '₹' + Math.round(tds).toLocaleString('en-IN');
+      document.getElementById('net').textContent = '₹' + Math.round(net).toLocaleString('en-IN');
+      document.getElementById('eff').textContent = gain > 0 ? '31.20%' : '0.00%';
+    }
+    calc();
+  </script>
+</body>
+</html>

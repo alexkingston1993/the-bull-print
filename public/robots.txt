@@ -39,3 +39,4 @@ Sitemap: https://bullprintmedia.com/sitemap-core.xml
 Sitemap: https://bullprintmedia.com/sitemap-stocks.xml
 Sitemap: https://bullprintmedia.com/sitemap-crypto.xml
 Sitemap: https://bullprintmedia.com/sitemap-articles.xml
+Sitemap: https://bullprintmedia.com/sitemap-news.xml

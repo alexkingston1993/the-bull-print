@@ -14,3 +14,9 @@
 - [1,000 Crypto Pages Sitemap](https://bullprintmedia.com/sitemap-crypto.xml)
 - [218 Research Articles Sitemap](https://bullprintmedia.com/sitemap-articles.xml)
 - [Live Article Feed JSON](https://bullprintmedia.com/content/posts.json)
+
+## Original Data Studies, Feeds & Embeds
+- [2026 Retail F&O Forensics Dataset + CSV](https://bullprintmedia.com/reports/india-retail-fo-2026)
+- [Google News Sitemap (48h)](https://bullprintmedia.com/sitemap-news.xml)
+- [RSS 2.0 Feed (WebSub Enabled)](https://bullprintmedia.com/rss.xml)
+- [Embeddable Crypto Tax Widget](https://bullprintmedia.com/embed/crypto-tax.html)

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIP Wealth &amp; SWP Calculator | The Bull Print</title>
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://bullprintmedia.com/calculators">
+  <style>
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body { margin: 0; padding: 14px; background: #0b1220; color: #f8fafc; }
+    .card { border: 1px solid #1e293b; border-radius: 12px; padding: 16px; background: #111827; max-width: 520px; margin: 0 auto; }
+    h2 { margin: 0 0 10px; font-size: 1.05rem; color: #38bdf8; }
+    label { display: block; font-size: 0.82rem; color: #94a3b8; margin: 8px 0 4px; }
+    input { width: 100%; padding: 8px 10px; border-radius: 8px; border: 1px solid #334155; background: #0f172a; color: #fff; font-size: 0.95rem; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
+    .stat { background: #0f172a; padding: 10px; border-radius: 8px; border: 1px solid #1e293b; }
+    .stat span { display: block; font-size: 0.72rem; color: #94a3b8; }
+    .stat strong { font-size: 1.05rem; color: #10b981; }
+    .footer { margin-top: 12px; font-size: 0.75rem; color: #94a3b8; display: flex; justify-content: space-between; align-items: center; }
+    .footer a { color: #38bdf8; text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>SIP Compounding &amp; Wealth Forecaster</h2>
+    <label for="amt">Monthly SIP (INR ₹)</label>
+    <input id="amt" type="number" value="15000" min="500" oninput="calcSip()">
+    <label for="rate">Expected Annual Return (%)</label>
+    <input id="rate" type="number" value="12" min="1" max="40" step="0.5" oninput="calcSip()">
+    <label for="yrs">Time Horizon (Years)</label>
+    <input id="yrs" type="number" value="15" min="1" max="40" oninput="calcSip()">
+    <div class="grid">
+      <div class="stat"><span>Total Invested</span><strong id="inv">₹27,00,000</strong></div>
+      <div class="stat"><span>Projected Corpus</span><strong id="tot">₹75,68,640</strong></div>
+    </div>
+    <div class="footer">
+      <span>Indian Equity Compounding</span>
+      <a href="https://bullprintmedia.com/calculators" target="_blank" rel="noopener">Powered by The Bull Print &rarr;</a>
+    </div>
+  </div>
+  <script>
+    function calcSip() {
+      const p = Math.max(0, Number(document.getElementById('amt').value) || 0);
+      const r = (Number(document.getElementById('rate').value) || 0) / 100 / 12;
+      const n = Math.max(1, (Number(document.getElementById('yrs').value) || 1) * 12);
+      const inv = p * n;
+      const tot = r > 0 ? p * ((Math.pow(1 + r, n) - 1) / r) * (1 + r) : inv;
+      document.getElementById('inv').textContent = '₹' + Math.round(inv).toLocaleString('en-IN');
+      document.getElementById('tot').textContent = '₹' + Math.round(tot).toLocaleString('en-IN');
+    }
+    calcSip();
+  </script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+segment,metric,value,unit,source_filing,year
+Retail Derivatives Traders,Net Loss Share,93,percent,SEBI Derivatives Study,2024-2026
+Retail Derivatives Traders,Aggregate Net Losses,181000,INR_Crore,SEBI Derivatives Study,2024-2026
+Index Options,Minimum Contract Size (Pre-Nov 2024),500000,INR,SEBI Circular,2024
+Index Options,Minimum Contract Size (Post-Nov 2024),1500000,INR,SEBI Circular,2024-2026
+Weekly Index Expiries,Permitted Per Exchange,1,count,SEBI Circular,2024-2026
+Retail Traders,Transaction Cost Drag (Average Loss Share),26,percent,SEBI Derivatives Study,2024-2026
+Proprietary & FPI HFT Desks,Gross Trading Profits,61000,INR_Crore,SEBI Derivatives Study,2024-2026
+Crypto VDA Gains,Section 115BBH Flat Tax + Cess,31.2,percent,Income Tax Act India,2026
+Crypto VDA Transfers,Section 194S TDS,1.0,percent,Income Tax Act India,2026
