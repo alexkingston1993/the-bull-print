@@ -1,14 +1,14 @@
 {
   "provider": "vercel-edge-cron",
   "session": "scheduled_cron",
-  "timestamp": "2026-12-03T05:52:22.691Z",
+  "timestamp": "2026-12-03T05:54:41.584Z",
   "crypto_sync": {
     "status": "SUCCESS",
     "source": "Binance Official 24hr Ticker",
     "pairs_updated": 243,
-    "btc_usd": 57265.73,
-    "eth_usd": 1593.48,
-    "sol_usd": 68.25
+    "btc_usd": 57117.76,
+    "eth_usd": 1589.78,
+    "sol_usd": 68.17
   },
   "stocks_sync": {
     "status": "SUCCESS",
@@ -16,33 +16,33 @@
     "sample": [
       {
         "symbol": "RELIANCE",
-        "cmp": "₹ 1,343.60",
-        "cmp_num": 1343.6,
-        "chg": -0.41
+        "cmp": "₹ 1,344.40",
+        "cmp_num": 1344.4,
+        "chg": -0.35
       },
       {
         "symbol": "TCS",
-        "cmp": "₹ 2,501.30",
-        "cmp_num": 2501.3,
-        "chg": -0.83
+        "cmp": "₹ 2,503.00",
+        "cmp_num": 2503,
+        "chg": -0.77
       },
       {
         "symbol": "HDFCBANK",
-        "cmp": "₹ 861.05",
-        "cmp_num": 861.05,
-        "chg": 0.34
+        "cmp": "₹ 863.05",
+        "cmp_num": 863.05,
+        "chg": 0.57
       },
       {
         "symbol": "BHARTIARTL",
-        "cmp": "₹ 2,026.50",
-        "cmp_num": 2026.5,
-        "chg": -1.15
+        "cmp": "₹ 2,026.90",
+        "cmp_num": 2026.9,
+        "chg": -1.13
       },
       {
         "symbol": "ICICIBANK",
-        "cmp": "₹ 1,653.10",
-        "cmp_num": 1653.1,
-        "chg": 0.19
+        "cmp": "₹ 1,653.70",
+        "cmp_num": 1653.7,
+        "chg": 0.22
       }
     ]
   },
@@ -66,5 +66,5 @@
   "github_sync": {
     "status": "SKIPPED"
   },
-  "duration_ms": 2097
+  "duration_ms": 2304
 }
