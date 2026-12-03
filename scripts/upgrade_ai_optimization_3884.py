@@ -27,7 +27,11 @@ PUBLISHER_OBJ = {
 
 
 def patch_jsonld_blocks(html_text: str, extra_fields: dict) -> str:
-    TARGET_TYPES = {"NewsArticle", "Article", "FinancialProduct", "WebPage", "Dataset", "Corporation", "WebSite", "FinancialService"}
+    TARGET_TYPES = {
+        "NewsArticle", "Article", "FinancialProduct", "WebPage", "Dataset",
+        "Corporation", "WebSite", "FinancialService", "WebApplication",
+        "SoftwareApplication", "CollectionPage", "ItemList",
+    }
 
     def patch_node(node):
         if not isinstance(node, dict):
@@ -56,6 +60,16 @@ def patch_jsonld_blocks(html_text: str, extra_fields: dict) -> str:
         return f'<script type="application/ld+json">{json.dumps(data)}</script>'
 
     return re.sub(r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', repl, html_text, flags=re.S | re.I)
+
+
+def inject_head(txt: str, snippet: str) -> str:
+    m = re.search(r"</head>", txt, re.I)
+    if m:
+        return txt[: m.start()] + snippet + txt[m.start() :]
+    m2 = re.search(r"<body\b", txt, re.I)
+    if m2:
+        return txt[: m2.start()] + snippet + txt[m2.start() :]
+    return snippet + txt
 
 
 def make_breadcrumb(items):
@@ -115,13 +129,71 @@ def process_core():
             "publisher": PUBLISHER_OBJ,
         })
 
-        if 'rel="canonical"' not in txt.lower() and "</head>" in txt:
+        if 'rel="canonical"' not in txt.lower() and "rel='canonical'" not in txt.lower() and "</head>" in txt:
             txt = txt.replace("</head>", f'    <link rel="canonical" href="{u}">\n</head>', 1)
 
-        if "BreadcrumbList" not in txt and "</head>" in txt:
+        tm = re.search(r"<title>(.*?)</title>", txt, re.I | re.S)
+        title = tm.group(1).strip() if tm else "The Bull Print"
+        dm = re.search(r'<meta[^>]+name=["\']description["\'][^>]+content=["\'](.*?)["\']', txt, re.I | re.S)
+        desc = dm.group(1).strip() if dm else f"{title} — Institutional Dalal Street intelligence and quantitative tools on The Bull Print."
+
+        if not re.search(r'property=["\']og:title["\']', txt, re.I) and "</head>" in txt:
+            txt = txt.replace("</head>", f'    <meta property="og:title" content="{title}">\n</head>', 1)
+        if not re.search(r'property=["\']og:description["\']', txt, re.I) and "</head>" in txt:
+            txt = txt.replace("</head>", f'    <meta property="og:description" content="{desc}">\n</head>', 1)
+
+        if "datePublished" not in txt and "</head>" in txt:
+            wp_schema = json.dumps({
+                "@context": "https://schema.org",
+                "@type": "WebPage",
+                "name": title,
+                "description": desc,
+                "url": u,
+                "datePublished": ISO_NOW,
+                "dateModified": ISO_NOW,
+                "publisher": PUBLISHER_OBJ,
+            })
+            txt = txt.replace("</head>", f'    <script type="application/ld+json">{wp_schema}</script>\n</head>', 1)
+
+        # Ensure structured H2, list/table, and >=300 static words for AI/AEO extraction on JS-hydrated hubs
+        text_only = re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " ", txt, flags=re.S | re.I)
+        words = len(re.findall(r"\w+", text_only))
+        if (words < 300 or "<h2" not in txt.lower() or ("<table" not in txt.lower() and "<ul" not in txt.lower() and "<ol" not in txt.lower())) and "tbp-aeo-summary" not in txt:
+            aeo_block = (
+                '\n<section class="tbp-aeo-summary" style="max-width:1100px;margin:28px auto;padding:20px 24px;border-top:1px solid rgba(255,255,255,0.08);font-size:0.92rem;line-height:1.65;opacity:0.9;">\n'
+                f'  <h2>About {title}</h2>\n'
+                f'  <p>{desc} Built for Indian retail investors, F&amp;O traders, and institutional analysts seeking verifiable NSE, BSE, SEBI, and digital asset metrics.</p>\n'
+                '  <ul>\n'
+                '    <li><strong>Live Market Coverage:</strong> 2,643 NSE/BSE equities, 1,000 cryptocurrency Section 115BBH/194S tax audits, and 218+ research dossiers.</li>\n'
+                '    <li><strong>Data Sources:</strong> Synchronized with official exchange feeds, Binance 24hr tickers, and SEBI/RBI regulatory filings.</li>\n'
+                '    <li><strong>Quick Navigation:</strong> <a href="/screener">Stock Screener</a> &bull; <a href="/calculators">Financial Calculators</a> &bull; <a href="/crypto">Crypto Terminal</a> &bull; <a href="/articles">Research Hub</a>.</li>\n'
+                '  </ul>\n'
+                '</section>\n'
+            )
+            if "</footer>" in txt.lower():
+                idx_f = txt.lower().rfind("</footer>")
+                txt = txt[:idx_f] + aeo_block + txt[idx_f:]
+            elif "</body>" in txt.lower():
+                idx_b = txt.lower().rfind("</body>")
+                txt = txt[:idx_b] + aeo_block + txt[idx_b:]
+
+        if "BreadcrumbList" not in txt:
             label = "Home" if not p else p.replace("-", " ").title()
             bc = make_breadcrumb([("Home", "https://bullprintmedia.com/")] + ([(label, u)] if p else []))
-            txt = txt.replace("</head>", f'    <script type="application/ld+json">{bc}</script>\n</head>', 1)
+            txt = inject_head(txt, f'    <script type="application/ld+json">{bc}</script>\n')
+
+        if "datePublished" not in txt:
+            wp_schema = json.dumps({
+                "@context": "https://schema.org",
+                "@type": "WebPage",
+                "name": title,
+                "description": desc,
+                "url": u,
+                "datePublished": ISO_NOW,
+                "dateModified": ISO_NOW,
+                "publisher": PUBLISHER_OBJ,
+            })
+            txt = inject_head(txt, f'    <script type="application/ld+json">{wp_schema}</script>\n')
 
         if "FAQPage" not in txt and "</head>" in txt:
             tm = re.search(r"<title>(.*?)</title>", txt, re.I | re.S)

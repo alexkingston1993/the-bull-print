@@ -197,3 +197,25 @@ Use this skill whenever you need to:
 4. **Optimize Conversion Rates**: Design and inject Hello Bars, lead capture mechanisms, and interactive calculator widgets.
 
 See the detailed reference guides in `references/` for full checklists, email templates, and audit scripts.
+
+---
+
+## 8. AI Search & Answer Optimization Audit (GEO, AEO, LLMO, AIO, AI SEO, AISO, GAIO, GSO, LLM SEO)
+
+Alongside traditional blue-link SEO, EVERY `/neil-patel-seo` audit **MUST** verify AI Search & Answer Optimization across all sitemap pages (`core`, `articles`, `stocks`, `crypto`):
+
+1. **GEO / GAIO / GSO (Generative Engine & Google AI Overviews Citation Readiness)**:
+   * **Freshness Signals**: ISO 8601 `datePublished` and `dateModified` inside JSON-LD (`NewsArticle`, `FinancialProduct`, `Corporation`, `WebPage`).
+   * **Publisher & Author Attribution**: Explicit `Organization` `publisher` schema so ChatGPT, Perplexity, Gemini, and Google AI Overviews attribute citations to The Bull Print.
+   * **Factual / Statistical Density**: Verifiable numbers (`₹`, `$`, `%`, dates, SEBI/RBI/NSE/Section 115BBH entities) in static HTML.
+2. **AEO (Answer Engine Optimization — Featured Snippets, PAA, Voice)**:
+   * **`FAQPage` JSON-LD Schema** with direct `Question` / `Answer` pairs on every page.
+   * **Extractable Structure**: Clean HTML `<table>`, `<ul>`, `<ol>` lists and a direct answer/summary block in static HTML (never hidden behind JS-only hydration).
+3. **LLMO / LLM SEO (Large Language Model Retrieval & Entity Clarity)**:
+   * **`llms.txt` & `llms-full.txt`**: Maintained at `/llms.txt` and `/llms-full.txt` following the `llmstxt.org` standard.
+   * **AI Crawler Access (`robots.txt`)**: Explicitly allow `GPTBot`, `OAI-SearchBot`, `ChatGPT-User`, `ClaudeBot`, `Claude-Web`, `PerplexityBot`, `Google-Extended`, and `Applebot-Extended`.
+   * **Hierarchy & Entities**: Valid `<h1>` + `<h2>` structure, `BreadcrumbList` JSON-LD, and entity schemas (`Corporation`, `FinancialProduct`, `NewsArticle`, `WebPage`).
+4. **AIO / AI SEO / AISO (Indexability & Google AI Optimization)**:
+   * Valid `<link rel="canonical">`, OpenGraph metadata, and zero `noindex`/`noai`/`noimageai` directives on indexable pages.
+5. **Automated Verification Command**:
+   * Run `python3 scripts/ai_opt_deep_scan.py` to audit all 3,884+ sitemap URLs across every GEO/AEO/LLMO/AIO/GAIO/GSO dimension and confirm 100% coverage.
