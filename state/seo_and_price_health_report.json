@@ -1,70 +1,10 @@
 {
-  "provider": "vercel-edge-cron",
-  "session": "scheduled_cron",
-  "timestamp": "2026-12-03T17:34:43.022Z",
-  "crypto_sync": {
-    "status": "SUCCESS",
-    "source": "Binance Official 24hr Ticker",
-    "pairs_updated": 243,
-    "btc_usd": 53413.94,
-    "eth_usd": 1607.24,
-    "sol_usd": 68.13
-  },
-  "stocks_sync": {
-    "status": "SUCCESS",
-    "tickers_verified": 54,
-    "sample": [
-      {
-        "symbol": "RELIANCE",
-        "cmp": "₹ 1,335.70",
-        "cmp_num": 1335.7,
-        "chg": -0.99
-      },
-      {
-        "symbol": "TCS",
-        "cmp": "₹ 2,500.00",
-        "cmp_num": 2500,
-        "chg": -0.88
-      },
-      {
-        "symbol": "HDFCBANK",
-        "cmp": "₹ 862.00",
-        "cmp_num": 862,
-        "chg": 0.45
-      },
-      {
-        "symbol": "BHARTIARTL",
-        "cmp": "₹ 2,053.90",
-        "cmp_num": 2053.9,
-        "chg": 0.19
-      },
-      {
-        "symbol": "ICICIBANK",
-        "cmp": "₹ 1,643.00",
-        "cmp_num": 1643,
-        "chg": -0.42
-      }
-    ]
-  },
-  "articles_audit": {
-    "status": "WARNING",
-    "total_articles": 50,
-    "missing_thumbnails": 5,
-    "sample_thumbnail": "/assets/editorial/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-03-1619-ist.webp"
-  },
-  "seo_audit": {
-    "status": "EXCELLENT",
-    "pages_checked": 22,
-    "score": 100,
-    "failed_count": 0,
-    "issues": []
-  },
-  "indexnow": {
-    "status": "SUCCESS",
-    "urls_submitted": 22
-  },
-  "github_sync": {
-    "status": "SKIPPED"
-  },
-  "duration_ms": 2201
+  "timestamp": "2026-12-03T20:56:59.534000",
+  "elapsed_seconds": 9.38,
+  "crypto_updated": 418,
+  "stocks_updated": 71,
+  "articles_verified": 0,
+  "pages_audited": 22,
+  "seo_health_score": 100,
+  "status": "ALL_SYSTEMS_OPTIMAL"
 }
