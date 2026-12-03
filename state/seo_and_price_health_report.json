@@ -1,10 +1,70 @@
 {
-  "timestamp": "2026-12-03T01:12:06.048188",
-  "elapsed_seconds": 10.33,
-  "crypto_updated": 418,
-  "stocks_updated": 71,
-  "articles_verified": 219,
-  "pages_audited": 22,
-  "seo_health_score": 100,
-  "status": "ALL_SYSTEMS_OPTIMAL"
+  "provider": "vercel-edge-cron",
+  "session": "market_open",
+  "timestamp": "2026-12-03T03:29:26.616Z",
+  "crypto_sync": {
+    "status": "SUCCESS",
+    "source": "Binance Official 24hr Ticker",
+    "pairs_updated": 243,
+    "btc_usd": 59349.32,
+    "eth_usd": 1661.97,
+    "sol_usd": 71.06
+  },
+  "stocks_sync": {
+    "status": "SUCCESS",
+    "tickers_verified": 54,
+    "sample": [
+      {
+        "symbol": "RELIANCE",
+        "cmp": "₹ 1,349.10",
+        "cmp_num": 1349.1,
+        "chg": -1.46
+      },
+      {
+        "symbol": "TCS",
+        "cmp": "₹ 2,522.30",
+        "cmp_num": 2522.3,
+        "chg": -3.92
+      },
+      {
+        "symbol": "HDFCBANK",
+        "cmp": "₹ 858.15",
+        "cmp_num": 858.15,
+        "chg": -1.14
+      },
+      {
+        "symbol": "BHARTIARTL",
+        "cmp": "₹ 2,050.00",
+        "cmp_num": 2050,
+        "chg": -2.26
+      },
+      {
+        "symbol": "ICICIBANK",
+        "cmp": "₹ 1,650.00",
+        "cmp_num": 1650,
+        "chg": 0.24
+      }
+    ]
+  },
+  "articles_audit": {
+    "status": "OPTIMAL",
+    "total_articles": 55,
+    "missing_thumbnails": 0,
+    "sample_thumbnail": "/assets/editorial/federal-reserve-minutes-trigger-rate-hike-panic.webp"
+  },
+  "seo_audit": {
+    "status": "EXCELLENT",
+    "pages_checked": 22,
+    "score": 100,
+    "failed_count": 0,
+    "issues": []
+  },
+  "indexnow": {
+    "status": "SUCCESS",
+    "urls_submitted": 22
+  },
+  "github_sync": {
+    "status": "SKIPPED"
+  },
+  "duration_ms": 2523
 }
