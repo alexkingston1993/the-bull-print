@@ -13,7 +13,7 @@ import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/apple/Documents/Antigravity/untitled folder")
+ROOT = Path(__file__).resolve().parent.parent
 PUBLIC = ROOT / "public"
 POSTS_DIR = ROOT / "content" / "posts"
 QUEUE_FILE = ROOT / "state" / "article_drip_queue.json"

@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-12-04T02:52:43.673956+00:00",
+  "endpoints_checked": 14,
+  "endpoint_failures": [],
+  "xml_auto_repaired": [],
+  "xml_invalid": [],
+  "posts_synced": 59,
+  "thumbnails_auto_repaired": 3,
+  "guardian_seo_score": 100,
+  "guardian_articles_status": {
+    "status": "WARNING",
+    "total_articles": 50,
+    "missing_thumbnails": 5,
+    "sample_thumbnail": "/assets/editorial/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-03-1619-ist.webp"
+  },
+  "status": "HEALTHY"
+}
