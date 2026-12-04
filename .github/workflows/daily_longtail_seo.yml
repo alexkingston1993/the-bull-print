@@ -1,10 +1,12 @@
 name: Daily Long-Tail SEO Publisher & IndexNow Ping
 
 on:
-  schedule:
-    # Run daily at 06:00 UTC / 11:30 AM IST (dalal street mid-morning research cycle)
-    - cron: '0 6 * * *'
+  # Triggered exclusively by Vercel Cron (0 6 * * * = 11:30 AM IST Daily) via workflow_dispatch
   workflow_dispatch:
+
+concurrency:
+  group: daily-longtail-seo
+  cancel-in-progress: false
 
 permissions:
   contents: write
