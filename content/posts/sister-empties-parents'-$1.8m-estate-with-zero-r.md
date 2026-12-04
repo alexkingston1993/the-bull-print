@@ -3,7 +3,7 @@ title: "Sister Empties Parents' $1.8M Estate With Zero Resistance: Institutional
 slug: "sister-empties-parents'-$1.8m-estate-with-zero-r"
 description: "Comprehensive forensic analysis of Sister Empties Parents' $1.8M Estate With Zero Resistance by The Bull Print."
 youtube_video_id: "hzUpntPxo8I"
-date: "2026-10-24"
+date: "2026-12-04"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---

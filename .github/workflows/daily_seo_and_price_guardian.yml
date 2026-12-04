@@ -1,16 +1,12 @@
 name: 24x7 Neil Patel SEO & Price Guardian Engine
 
 on:
-  schedule:
-    # 03:00 UTC = 08:30 IST (Market Open)
-    - cron: '0 3 * * *'
-    # 09:00 UTC = 14:30 IST (Mid-Day Market Cycle)
-    - cron: '0 9 * * *'
-    # 15:00 UTC = 20:30 IST (Market Close & Evening Macro)
-    - cron: '0 15 * * *'
-    # 21:00 UTC = 02:30 IST (Overnight Global Crypto & Forex)
-    - cron: '0 21 * * *'
+  # Triggered via Vercel Edge Cron (/api/cron/guardian) or manual workflow_dispatch (no duplicate GitHub schedule)
   workflow_dispatch:
+
+concurrency:
+  group: daily-seo-price-guardian
+  cancel-in-progress: false
 
 permissions:
   contents: write

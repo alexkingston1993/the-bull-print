@@ -1,0 +1,44 @@
+name: Drip-Feed Unpublished Articles (Neil Patel SEO + GEO)
+
+on:
+  # Triggered exclusively by Vercel Cron via workflow_dispatch (no duplicate GitHub schedule)
+  workflow_dispatch:
+    inputs:
+      count:
+        description: 'Articles to drip-publish per run'
+        required: false
+        default: '3'
+
+concurrency:
+  group: drip-feed-articles
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  drip-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Drip-Publish & Verify Next Batch (Neil Patel SEO + AI Optimization)
+        run: |
+          python scripts/drip_feed_unpublished_articles.py --count "${{ github.event.inputs.count || '3' }}"
+
+      - name: Ping IndexNow
+        run: |
+          python scripts/ping_indexnow.py
+
+      - name: Commit & Push Drip Batch
+        run: |
+          git config user.name "TheBullPrint-Autobot"
+          git config user.email "bot@bullprintmedia.com"
+          git add content/posts/ content/posts.json public/content/posts.json public/articles/ public/sitemap-articles.xml public/sitemap-news.xml public/rss.xml public/feed.xml state/article_drip_queue.json content/syndication/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "feat(seo+drip): drip-publish verified 2,500+ word articles & ping IndexNow [skip ci]" && git pull --rebase -X ours origin main && git push origin main)
