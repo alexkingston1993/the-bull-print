@@ -3,7 +3,7 @@ title: "Trump Media $450 Million Loan Highlights Crypto-Political Debt: Institut
 slug: "trump-media-$450-million-loan-highlights-crypto-"
 description: "Comprehensive forensic analysis of Trump Media $450 Million Loan Highlights Crypto-Political Debt by The Bull Print."
 youtube_video_id: "RlVKsovYdAE"
-date: "2026-10-24"
+date: "2026-12-04"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
