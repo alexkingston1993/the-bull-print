@@ -51,10 +51,15 @@ export default async function handler(req, res) {
   const authHeader = req.headers['authorization'];
   const cronSecret = process.env.CRON_SECRET;
   const adminKey = req.query.key || req.headers['x-admin-key'];
-  const isVercelCron = req.headers['x-vercel-cron'] === '1' || (cronSecret && authHeader === `Bearer ${cronSecret}`);
-  const isAdmin = adminKey && adminKey === (process.env.ADMIN_DASHBOARD_PASS || 'thebullprint2026');
+  const isCronAuthorized = Boolean(cronSecret) && authHeader === `Bearer ${cronSecret}`;
+  const isAdmin = Boolean(adminKey) && adminKey === process.env.ADMIN_DASHBOARD_PASS;
 
-  if (cronSecret && !isVercelCron && !isAdmin) {
+  if (!cronSecret && !process.env.ADMIN_DASHBOARD_PASS) {
+    console.error('CRON_SECRET and ADMIN_DASHBOARD_PASS are both unset; refusing guardian run.');
+    return res.status(500).json({ error: 'Guardian is not configured.' });
+  }
+
+  if (!isCronAuthorized && !isAdmin) {
     return res.status(401).json({ error: 'Unauthorized: Vercel Edge Cron or admin key required.' });
   }
 

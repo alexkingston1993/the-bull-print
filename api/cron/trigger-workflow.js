@@ -9,13 +9,15 @@ module.exports = async function handler(req, res) {
   const authHeader = req.headers['authorization'];
   const cronSecret = process.env.CRON_SECRET;
   const adminKey = req.headers['x-admin-key'];
-  const isVercelCron = req.headers['x-vercel-cron'] === '1';
-  const isAuthorized =
-    isVercelCron ||
-    (cronSecret && authHeader === `Bearer ${cronSecret}`) ||
-    (adminKey && adminKey === process.env.ADMIN_DASHBOARD_PASS);
+  const isCronAuthorized = Boolean(cronSecret) && authHeader === `Bearer ${cronSecret}`;
+  const isAdmin = Boolean(adminKey) && adminKey === process.env.ADMIN_DASHBOARD_PASS;
 
-  if (!isAuthorized) {
+  if (!cronSecret && !process.env.ADMIN_DASHBOARD_PASS) {
+    console.error('CRON_SECRET and ADMIN_DASHBOARD_PASS are both unset; refusing cron dispatch.');
+    return res.status(500).json({ error: 'Cron dispatch is not configured.' });
+  }
+
+  if (!isCronAuthorized && !isAdmin) {
     return res.status(401).json({ error: 'Unauthorized cron dispatch request.' });
   }
 
