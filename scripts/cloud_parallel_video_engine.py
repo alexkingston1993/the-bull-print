@@ -2298,7 +2298,10 @@ def aggregate_and_publish(bundle_dir: Path, segments_dir: Path, output_dir: Opti
             reg_req = urllib.request.Request(
                 f"{cf_worker_url}/register-video",
                 data=reg_payload,
-                headers={"Content-Type": "application/json"}
+                headers={
+                    "Content-Type": "application/json",
+                    "x-orchestrator-key": os.getenv("ORCHESTRATOR_API_KEY", "")
+                }
             )
             with urllib.request.urlopen(reg_req, timeout=10) as reg_resp:
                 logger.success(f"🌐 [Cloudflare D1] Video {vid_id} registered successfully in control plane.")

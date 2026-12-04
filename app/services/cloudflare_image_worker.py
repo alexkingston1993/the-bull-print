@@ -32,6 +32,7 @@ DEFAULT_WORKER_URL = os.getenv(
     "CLOUDFLARE_WORKER_URL",
     "https://tbp-cloudflare-orchestrator.cloudflare-orchestrator.workers.dev"
 )
+ORCHESTRATOR_API_KEY = os.getenv("ORCHESTRATOR_API_KEY", "")
 
 
 class CloudflareImageWorker:
@@ -67,7 +68,8 @@ class CloudflareImageWorker:
                     data=payload,
                     headers={
                         "Content-Type": "application/json",
-                        "User-Agent": "TheBullPrint-CloudImageWorker/1.0"
+                        "User-Agent": "TheBullPrint-CloudImageWorker/1.0",
+                        "x-orchestrator-key": ORCHESTRATOR_API_KEY
                     }
                 )
                 start_t = time.time()

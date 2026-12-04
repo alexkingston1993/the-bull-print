@@ -47,6 +47,8 @@ jobs:
   prepare_session:
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    env:
+      ORCHESTRATOR_API_KEY: ${{ secrets.ORCHESTRATOR_API_KEY }}
     concurrency:
       group: kaggle-gpu-prep-${{ github.event.inputs.kaggle_account || 'alexytcreative' }}
       cancel-in-progress: false
@@ -170,6 +172,8 @@ jobs:
     if: needs.prepare_session.outputs.is_short != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    env:
+      ORCHESTRATOR_API_KEY: ${{ secrets.ORCHESTRATOR_API_KEY }}
     strategy:
       fail-fast: false
       max-parallel: 20
@@ -239,6 +243,8 @@ jobs:
     if: needs.prepare_session.outputs.has_overflow == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    env:
+      ORCHESTRATOR_API_KEY: ${{ secrets.ORCHESTRATOR_API_KEY }}
 
     steps:
       - name: 📥 Checkout Repository
@@ -285,6 +291,8 @@ jobs:
     if: always() && needs.prepare_session.result == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 75
+    env:
+      ORCHESTRATOR_API_KEY: ${{ secrets.ORCHESTRATOR_API_KEY }}
 
     steps:
       - name: 📥 Checkout Repository

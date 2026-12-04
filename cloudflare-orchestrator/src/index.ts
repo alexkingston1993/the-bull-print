@@ -24,6 +24,7 @@ export interface Env {
   TIKTOK_CLIENT_SECRET?: string;
   TIKTOK_ACCESS_TOKEN?: string;
   TIKTOK_REFRESH_TOKEN?: string;
+  ORCHESTRATOR_API_KEY?: string;
 }
 
 export default {
@@ -70,6 +71,39 @@ export default {
   async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
     const path = url.pathname;
+
+    // Authentication gate for all mutating endpoints
+    const PROTECTED_PATHS = new Set([
+      "/dispatch",
+      "/sync-privacy",
+      "/register-video",
+      "/drip-instagram",
+      "/drip-tiktok",
+      "/generate-plate"
+    ]);
+
+    if (PROTECTED_PATHS.has(path)) {
+      const expectedKey = env.ORCHESTRATOR_API_KEY;
+      if (!expectedKey) {
+        return new Response(JSON.stringify({ error: "Orchestrator API key is not configured." }), {
+          status: 500,
+          headers: { "Content-Type": "application/json" }
+        });
+      }
+
+      const authHeader = request.headers.get("authorization") || "";
+      const bearerKey = authHeader.toLowerCase().startsWith("bearer ")
+        ? authHeader.slice(7).trim()
+        : "";
+      const providedKey = request.headers.get("x-orchestrator-key") || bearerKey;
+
+      if (providedKey !== expectedKey) {
+        return new Response(JSON.stringify({ error: "Unauthorized." }), {
+          status: 401,
+          headers: { "Content-Type": "application/json" }
+        });
+      }
+    }
 
     if (path === "/" || path === "/status") {
       return await handleGetStatus(env);

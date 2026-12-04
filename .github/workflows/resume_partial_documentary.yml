@@ -26,6 +26,8 @@ jobs:
   resume_and_publish:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    env:
+      ORCHESTRATOR_API_KEY: ${{ secrets.ORCHESTRATOR_API_KEY }}
 
     steps:
       - name: 📥 Checkout Repository
