@@ -1,0 +1,38 @@
+name: 24x7 Website Watchdog & Auto-Healer
+
+on:
+  # Triggered exclusively by Vercel Cron (0 */2 * * *) via workflow_dispatch
+  workflow_dispatch:
+
+concurrency:
+  group: website-24x7-watchdog
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run 24x7 Website Watchdog & Auto-Healer
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python scripts/website_24x7_watchdog.py
+
+      - name: Commit & Push Auto-Healed Artifacts (If Any)
+        run: |
+          git config user.name "TheBullPrint-Autobot"
+          git config user.email "bot@bullprintmedia.com"
+          git add content/posts.json public/content/posts.json public/sitemap*.xml public/rss.xml public/feed.xml state/website_24x7_watchdog_report.json content/syndication/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(watchdog): 24x7 website auto-heal & health report [skip ci]" && git pull --rebase -X ours origin main && git push origin main)

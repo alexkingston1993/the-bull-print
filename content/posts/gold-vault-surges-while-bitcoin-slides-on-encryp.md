@@ -3,7 +3,7 @@ title: "Gold Vault Surges While Bitcoin Slides on Encryption Panic: Institutiona
 slug: "gold-vault-surges-while-bitcoin-slides-on-encryp"
 description: "Comprehensive forensic analysis of Gold Vault Surges While Bitcoin Slides on Encryption Panic by The Bull Print."
 youtube_video_id: "jkOfyoPyQgA"
-date: "2026-10-24"
+date: "2026-12-04"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---

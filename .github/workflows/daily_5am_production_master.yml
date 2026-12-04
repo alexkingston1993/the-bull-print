@@ -1,14 +1,17 @@
 name: Daily 5:00 AM Production Master (3 Shorts + 1 Master Documentary)
 
 on:
-  schedule:
-    - cron: '30 23 * * *'  # Exactly 05:00 AM IST Daily (23:30 UTC)
+  # Triggered exclusively by Vercel Cron (30 23 * * * = 05:00 AM IST Daily) via workflow_dispatch
   workflow_dispatch:
     inputs:
       dry_run:
         description: 'Dry run test (true/false)'
         required: false
         default: 'false'
+
+concurrency:
+  group: daily-5am-production-master
+  cancel-in-progress: false
 
 permissions:
   contents: write

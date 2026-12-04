@@ -206,6 +206,14 @@
     {
       "path": "/api/cron/trigger-workflow?workflow=daily_135pm_deferred_publisher.yml",
       "schedule": "5 8 * * *"
+    },
+    {
+      "path": "/api/cron/trigger-workflow?workflow=drip_feed_articles.yml",
+      "schedule": "15 3,8,14 * * *"
+    },
+    {
+      "path": "/api/cron/trigger-workflow?workflow=website_24x7_watchdog.yml",
+      "schedule": "0 */2 * * *"
     }
   ],
   "headers": [

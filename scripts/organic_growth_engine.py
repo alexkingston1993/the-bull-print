@@ -16,7 +16,7 @@ from datetime import datetime, timezone
 from email.utils import format_datetime
 from pathlib import Path
 
-ROOT = Path("/Users/apple/Documents/Antigravity/untitled folder")
+ROOT = Path(__file__).resolve().parent.parent
 PUBLIC = ROOT / "public"
 BASE_URL = "https://bullprintmedia.com"
 
