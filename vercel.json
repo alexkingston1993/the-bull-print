@@ -210,6 +210,10 @@
     {
       "path": "/api/cron/trigger-workflow?workflow=drip_feed_articles.yml",
       "schedule": "15 3,8,14 * * *"
+    },
+    {
+      "path": "/api/cron/trigger-workflow?workflow=website_24x7_watchdog.yml",
+      "schedule": "0 */2 * * *"
     }
   ],
   "headers": [
@@ -231,6 +235,14 @@
         {
           "key": "X-XSS-Protection",
           "value": "1; mode=block"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin-allow-popups"
         }
       ]
     },

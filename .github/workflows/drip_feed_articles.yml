@@ -36,9 +36,20 @@ jobs:
         run: |
           python scripts/ping_indexnow.py
 
-      - name: Commit & Push Drip Batch
+      - name: Commit & Push Drip Batch (Collision-Safe Merge)
         run: |
           git config user.name "TheBullPrint-Autobot"
           git config user.email "bot@bullprintmedia.com"
-          git add content/posts/ content/posts.json public/content/posts.json public/articles/ public/sitemap-articles.xml public/sitemap-news.xml public/rss.xml public/feed.xml state/article_drip_queue.json content/syndication/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "feat(seo+drip): drip-publish verified 2,500+ word articles & ping IndexNow [skip ci]" && git pull --rebase -X ours origin main && git push origin main)
+          for attempt in 1 2 3; do
+            git add content/posts/ content/posts.json public/content/posts.json public/articles/ public/sitemap-articles.xml public/sitemap-news.xml public/rss.xml public/feed.xml state/article_drip_queue.json content/syndication/
+            git diff --quiet && git diff --staged --quiet && exit 0
+            git commit -m "feat(seo+drip): drip-publish verified 2,500+ word articles & ping IndexNow [skip ci]" || true
+            git fetch origin main
+            if git rebase origin/main; then
+              git push origin main && exit 0
+            else
+              git rebase --abort || true
+              git merge origin/main --no-edit -X theirs || true
+              python scripts/drip_feed_unpublished_articles.py --count 0 || true
+            fi
+          done
