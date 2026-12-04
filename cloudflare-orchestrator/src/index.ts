@@ -25,6 +25,7 @@ export interface Env {
   TIKTOK_ACCESS_TOKEN?: string;
   TIKTOK_REFRESH_TOKEN?: string;
   ORCHESTRATOR_API_KEY?: string;
+  TELEGRAM_WEBHOOK_SECRET?: string;
 }
 
 export default {
@@ -157,6 +158,11 @@ export default {
 
     // Telegram Bot Webhook endpoint for ARIA
     if (path === "/telegram-webhook" && request.method === "POST") {
+      const expectedSecret = env.TELEGRAM_WEBHOOK_SECRET;
+      const providedSecret = request.headers.get("x-telegram-bot-api-secret-token") || "";
+      if (!expectedSecret || providedSecret !== expectedSecret) {
+        return new Response("Unauthorized", { status: 401 });
+      }
       return await handleTelegramWebhook(request, env);
     }
 

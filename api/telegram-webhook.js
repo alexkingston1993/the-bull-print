@@ -544,6 +544,47 @@ function buildActionButtons(latestRun) {
 
 export default async function handler(req, res) {
   try {
+    // ── Telegram webhook security & configuration ──
+    const webhookSecret = process.env.TELEGRAM_WEBHOOK_SECRET;
+    const providedSecret = req.headers['x-telegram-bot-api-secret-token'];
+    const requestUrl = new URL(req.url || '/', `https://${req.headers.host || 'bullprintmedia.com'}`);
+
+    if (requestUrl.searchParams.get('webhook_info') === '1' || requestUrl.searchParams.get('configure_webhook') === '1') {
+      if (!webhookSecret || providedSecret !== webhookSecret) {
+        return res.status(401).json({ error: 'Unauthorized webhook admin request.' });
+      }
+      if (!TG_TOKEN) {
+        return res.status(500).json({ error: 'TELEGRAM_BOT_TOKEN is not configured.' });
+      }
+      if (requestUrl.searchParams.get('configure_webhook') === '1') {
+        const targetUrl = requestUrl.searchParams.get('url') || `https://${req.headers.host}/api/telegram-webhook`;
+        const tgRes = await fetch(`https://api.telegram.org/bot${TG_TOKEN}/setWebhook`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            url: targetUrl,
+            secret_token: webhookSecret,
+            allowed_updates: ['message', 'callback_query']
+          })
+        });
+        const data = await tgRes.json().catch(() => ({}));
+        return res.status(tgRes.ok ? 200 : 502).json({ ok: tgRes.ok, telegram: data });
+      }
+      const tgRes = await fetch(`https://api.telegram.org/bot${TG_TOKEN}/getWebhookInfo`);
+      const data = await tgRes.json().catch(() => ({}));
+      const info = data.result || {};
+      return res.status(tgRes.ok ? 200 : 502).json({
+        ok: tgRes.ok,
+        url: info.url,
+        pending_update_count: info.pending_update_count,
+        last_error_message: info.last_error_message
+      });
+    }
+
+    if (!webhookSecret || providedSecret !== webhookSecret) {
+      return res.status(401).json({ error: 'Unauthorized Telegram webhook request.' });
+    }
+
     // Read Body
     let raw = '';
     for await (const chunk of req) raw += chunk;
