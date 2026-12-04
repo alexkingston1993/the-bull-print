@@ -28,62 +28,39 @@ export interface Env {
 
 export default {
   /**
-   * Cloudflare Edge Cron Scheduler (100% SLA — Guaranteed Delivery)
-   * 1. '30 23 * * *' (5:00 AM IST): Master Production Dispatch
-   * 2. '* /30 * * * *' (Every 30 Mins): YouTube Privacy & R2 Vault Sync Sweep
+   * Cloudflare Edge Cron: every 30 minutes, YouTube Privacy & R2 Vault sync sweep.
+   * GitHub Actions scheduling is owned exclusively by Vercel Cron (vercel.json).
    */
   async scheduled(event: ScheduledEvent, env: Env, ctx: ExecutionContext): Promise<void> {
     console.log(`⏰ [Cron Triggered] Cron pattern: "${event.cron}" at ${new Date().toISOString()}`);
 
-    if (event.cron === "30 23 * * *") {
-      // 5:00 AM IST Master Dispatch
-      console.log("🚀 [Master Dispatch] Triggering 5:00 AM IST daily production pipeline...");
-      await dispatchGitHubWorkflow(env, env.MASTER_WORKFLOW);
-      if (env.TELEGRAM_BOT_TOKEN && env.TELEGRAM_CHAT_ID) {
-        await sendTelegramMessage(
-          env.TELEGRAM_BOT_TOKEN,
-          env.TELEGRAM_CHAT_ID,
-          "🚀 *[5:00 AM IST BATCH DISPATCHED]*\nMaster Production Workflow triggered via Cloudflare Edge Cron (`daily_5am_production_master.yml`)."
-        );
-      }
-    } else {
-      // 30-minute sync sweep
-      console.log("🔄 [Sync Sweep] Running 30-minute YouTube Privacy & R2 Vault sync...");
-      const syncResult = await syncYouTubePrivacyAndVault(env);
+    // 30-minute sync sweep
+    console.log("🔄 [Sync Sweep] Running 30-minute YouTube Privacy & R2 Vault sync...");
+    const syncResult = await syncYouTubePrivacyAndVault(env);
 
-      // Automatic Instagram Reels Drip (spaced >= 2 hours apart)
-      console.log("📸 [Instagram Drip] Checking for pending public shorts to release as Reels...");
-      try {
-        await dripFeedInstagramReels(env);
-      } catch (igErr) {
-        console.error("Error in scheduled Instagram drip:", igErr);
-      }
+    // Automatic Instagram Reels Drip (spaced >= 2 hours apart)
+    console.log("📸 [Instagram Drip] Checking for pending public shorts to release as Reels...");
+    try {
+      await dripFeedInstagramReels(env);
+    } catch (igErr) {
+      console.error("Error in scheduled Instagram drip:", igErr);
+    }
 
-      // Automatic TikTok Drip (spaced >= 2 hours apart)
-      console.log("📱 [TikTok Drip] Checking for pending public shorts to release on TikTok...");
-      try {
-        await dripFeedTikTok(env);
-      } catch (ttErr) {
-        console.error("Error in scheduled TikTok drip:", ttErr);
-      }
+    // Automatic TikTok Drip (spaced >= 2 hours apart)
+    console.log("📱 [TikTok Drip] Checking for pending public shorts to release on TikTok...");
+    try {
+      await dripFeedTikTok(env);
+    } catch (ttErr) {
+      console.error("Error in scheduled TikTok drip:", ttErr);
+    }
 
-      // Notify if state transitions occurred
-      if ((syncResult.purged > 0 || syncResult.restored > 0) && env.TELEGRAM_BOT_TOKEN && env.TELEGRAM_CHAT_ID) {
-        await sendTelegramMessage(
-          env.TELEGRAM_BOT_TOKEN,
-          env.TELEGRAM_CHAT_ID,
-          `🔄 *[R2 VAULT SYNC SWEEP]*\n• Videos Checked: ${syncResult.checked}\n• Purged (Made Private/Deleted): ${syncResult.purged}\n• Restored (Public Release): ${syncResult.restored}`
-        );
-      }
-
-      // Check for 1:35 PM IST (08:05 UTC) Deferred Publisher trigger
-      const now = new Date();
-      const utcHours = now.getUTCHours();
-      const utcMins = now.getUTCMinutes();
-      if (utcHours === 8 && utcMins >= 0 && utcMins < 30) {
-        console.log("📦 [1:35 PM IST Publisher] Triggering deferred artifact publisher after PT midnight reset...");
-        await dispatchGitHubWorkflow(env, env.DEFERRED_WORKFLOW);
-      }
+    // Notify if state transitions occurred
+    if ((syncResult.purged > 0 || syncResult.restored > 0) && env.TELEGRAM_BOT_TOKEN && env.TELEGRAM_CHAT_ID) {
+      await sendTelegramMessage(
+        env.TELEGRAM_BOT_TOKEN,
+        env.TELEGRAM_CHAT_ID,
+        `🔄 *[R2 VAULT SYNC SWEEP]*\n• Videos Checked: ${syncResult.checked}\n• Purged (Made Private/Deleted): ${syncResult.purged}\n• Restored (Public Release): ${syncResult.restored}`
+      );
     }
   },
 

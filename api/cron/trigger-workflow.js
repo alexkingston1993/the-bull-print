@@ -8,13 +8,25 @@ module.exports = async function handler(req, res) {
   // Verify Cron caller or authorized request
   const authHeader = req.headers['authorization'];
   const cronSecret = process.env.CRON_SECRET;
-  
-  if (cronSecret && authHeader !== `Bearer ${cronSecret}` && req.headers['x-admin-key'] !== process.env.ADMIN_DASHBOARD_PASS) {
-    // If CRON_SECRET is configured, enforce security
+  const adminKey = req.headers['x-admin-key'];
+  const isVercelCron = req.headers['x-vercel-cron'] === '1';
+  const isAuthorized =
+    isVercelCron ||
+    (cronSecret && authHeader === `Bearer ${cronSecret}`) ||
+    (adminKey && adminKey === process.env.ADMIN_DASHBOARD_PASS);
+
+  if (!isAuthorized) {
     return res.status(401).json({ error: 'Unauthorized cron dispatch request.' });
   }
 
-  const { workflow = 'daily_longtail_seo.yml', ref = 'main' } = req.query;
+  const { workflow = 'daily_longtail_seo.yml', ref = 'main', ...rawInputs } = req.query;
+
+  // Forward any extra query params (e.g. article_slot=pre_market) as workflow_dispatch inputs.
+  const inputs = {};
+  for (const [key, value] of Object.entries(rawInputs)) {
+    inputs[key] = Array.isArray(value) ? value[0] : value;
+  }
+  const payload = Object.keys(inputs).length > 0 ? { ref, inputs } : { ref };
 
   if (!GH_TOKEN) {
     return res.status(500).json({ error: 'Missing GITHUB_TOKEN or GITHUB_PAT_TOKEN in environment.' });
@@ -31,7 +43,7 @@ module.exports = async function handler(req, res) {
         'User-Agent': 'TheBullPrint-EdgeCron/1.0',
         'Content-Type': 'application/json',
       },
-      body: JSON.stringify({ ref }),
+      body: JSON.stringify(payload),
     });
 
     if (dispatchRes.status === 204) {
@@ -40,6 +52,7 @@ module.exports = async function handler(req, res) {
         success: true,
         workflow,
         ref,
+        inputs,
         timestamp: new Date().toISOString(),
         message: 'Dispatched to GitHub Actions with 0-jitter precision.'
       });

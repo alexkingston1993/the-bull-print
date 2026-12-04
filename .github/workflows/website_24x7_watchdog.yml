@@ -1,7 +1,7 @@
 name: 24x7 Website Watchdog & Auto-Healer
 
 on:
-  # Triggered exclusively by Vercel Cron (0 */2 * * *) via workflow_dispatch
+  # Triggered by Vercel Cron via workflow_dispatch (12 separate daily crons, every 2 hours)
   workflow_dispatch:
 
 concurrency:

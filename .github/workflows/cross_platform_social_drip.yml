@@ -1,11 +1,7 @@
 name: "Cross-Platform Social Drip Engine (Instagram & Facebook)"
 
 on:
-  schedule:
-    # 02:30 UTC = 08:00 IST (Morning Slot)
-    # 08:30 UTC = 14:00 IST (Afternoon Slot)
-    # 15:00 UTC = 20:30 IST (Evening Slot)
-    - cron: '30 2,8,15 * * *'
+  # Triggered by Vercel Cron via workflow_dispatch (3 separate daily crons: 08:00, 14:00, 20:30 IST)
   workflow_dispatch:
     inputs:
       count:

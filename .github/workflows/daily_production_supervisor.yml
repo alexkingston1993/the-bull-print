@@ -1,8 +1,7 @@
 name: Daily Production Supervisor & Auto-Healer (6 AM - 10 AM IST)
 
 on:
-  schedule:
-    - cron: '30 0,1,2,3,4 * * *'  # Exactly 6:00, 7:00, 8:00, 9:00, 10:00 AM IST Daily
+  # Triggered by Vercel Cron via workflow_dispatch (5 separate daily crons: 06:00-10:00 IST)
   workflow_dispatch:
 
 permissions:

@@ -1,7 +1,7 @@
 name: Drip-Feed Unpublished Articles (Neil Patel SEO + GEO)
 
 on:
-  # Triggered exclusively by Vercel Cron via workflow_dispatch (no duplicate GitHub schedule)
+  # Triggered by Vercel Cron via workflow_dispatch (3 separate daily crons: 08:45, 13:45, 19:45 IST)
   workflow_dispatch:
     inputs:
       count:

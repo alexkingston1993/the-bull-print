@@ -1,13 +1,7 @@
 name: Market Pulse Educational Article Engine
 
 on:
-  schedule:
-    - cron: '33 3 * * 1-5'   # 09:03 AM IST  — article: Pre-Market / Open Brief
-    - cron: '33 5 * * 1-5'   # 11:03 AM IST  — article: Morning Momentum & Sector Rotation
-    - cron: '03 8 * * 1-5'   # 13:33 PM IST  — article: Mid-Day / European Cues
-    - cron: '33 10 * * 1-5'  # 16:03 PM IST  — article: Closing Bell Wrap & Top Movers
-    - cron: '03 14 * * 1-5'  # 19:33 PM IST  — article: Evening FII/DII Deep Dive
-    - cron: '33 5 * * 6'     # 11:03 AM IST Saturday — article: Weekend Masterclass
+  # Triggered by Vercel Cron via workflow_dispatch (6 separate daily crons with explicit article_slot inputs)
   workflow_dispatch:
     inputs:
       article_slot:

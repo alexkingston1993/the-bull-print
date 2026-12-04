@@ -1,8 +1,7 @@
 name: Social Media Expert & Channel Auditor (Every 6 Hours)
 
 on:
-  schedule:
-    - cron: '0 */6 * * *'  # Every 6 hours daily
+  # Triggered by Vercel Cron via workflow_dispatch (4 separate daily crons, every 6 hours)
   workflow_dispatch:
 
 permissions:
