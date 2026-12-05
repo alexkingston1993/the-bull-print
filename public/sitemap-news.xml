@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/top-chinese-golf-resorts-shut-in-crackdown</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T00:37:53Z</news:publication_date>
+      <news:title>Top Chinese Golf Resorts Shut In Crackdown</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bullprintmedia.com/articles/gold-soars-as-digital-panic-hits-markets</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T00:30:43Z</news:publication_date>
+      <news:title>Nvidia Delay Exposes Silicon Protocol Flaws</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-04-1653-ist</loc>
     <news:news>
       <news:publication>
@@ -186,61 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T03:00:36Z</news:publication_date>
       <news:title>The Senate Grilling: Nvidia, Jensen Huang, and Washington&#x27;s AI Cartel</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/hidden-fee-extraction-uncovering-the-consumer-ba</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T02:04:46Z</news:publication_date>
-      <news:title>Hidden Fee Extraction: Uncovering the Consumer Banking Traps and Overdraft Loops Squeezing Main Street</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/warren-buffetts-final-warning-on-us-tax-codes</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T00:01:16Z</news:publication_date>
-      <news:title>Warren Buffett&#x27;s Final Warning on U.S. Tax Codes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/fed-minutes-reveal-inflation-fears-over-ai-energ</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T23:50:19Z</news:publication_date>
-      <news:title>Salesforce Earnings Plunge Exposes Wall Street AI Growth Fears</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/social-security-age-62-warning-locks-in-45-life</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T19:16:45Z</news:publication_date>
-      <news:title>Social Security Age 62 Warning Locks in 45% Lifetime Benefit Cut</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/fed-minutes-expose-secret-inflation-warnings-ove</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T18:57:01Z</news:publication_date>
-      <news:title>Nvidia Legal Defense Tests Washington Tech Regulations</news:title>
     </news:news>
   </url>
 </urlset>

@@ -2,9 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-04T18:51:27Z</updated>
+  <updated>2026-12-05T02:48:06Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Top Chinese Golf Resorts Shut In Crackdown</title>
+    <link href="https://bullprintmedia.com/articles/top-chinese-golf-resorts-shut-in-crackdown" />
+    <id>https://bullprintmedia.com/articles/top-chinese-golf-resorts-shut-in-crackdown</id>
+    <updated>2026-12-05T00:37:53Z</updated>
+    <summary>Top Chinese Golf Resorts Shut In Crackdown</summary>
+  </entry>
+  <entry>
+    <title>Nvidia Delay Exposes Silicon Protocol Flaws</title>
+    <link href="https://bullprintmedia.com/articles/gold-soars-as-digital-panic-hits-markets" />
+    <id>https://bullprintmedia.com/articles/gold-soars-as-digital-panic-hits-markets</id>
+    <updated>2026-12-05T00:30:43Z</updated>
+    <summary>Nvidia Delay Exposes Silicon Protocol Flaws</summary>
+  </entry>
   <entry>
     <title>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</title>
     <link href="https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-04-1653-ist" />
@@ -200,19 +214,5 @@
     <id>https://bullprintmedia.com/articles/oil-prices-surge-why-supply-lines-mask-real-econ</id>
     <updated>2026-12-01T23:50:46Z</updated>
     <summary>Oil Prices Surge: Why Supply Lines Mask Real Economic Strain</summary>
-  </entry>
-  <entry>
-    <title>Big Foreign Banks Sell ₹3,200 Cr Before the Bell: The Ultimate Beginner Market Guide</title>
-    <link href="https://bullprintmedia.com/articles/big-foreign-banks-sell-3200-cr-before-the-bell-the-ultima-2026-12-01-2153-ist" />
-    <id>https://bullprintmedia.com/articles/big-foreign-banks-sell-3200-cr-before-the-bell-the-ultima-2026-12-01-2153-ist</id>
-    <updated>2026-12-01T22:06:16Z</updated>
-    <summary>Big Foreign Banks Sell ₹3,200 Cr Before the Bell: The Ultimate Beginner Market Guide</summary>
-  </entry>
-  <entry>
-    <title>China’s Silicon Wall: The Humanoid Robot Export Ban</title>
-    <link href="https://bullprintmedia.com/articles/chinas-silicon-wall-the-humanoid-robot-export-b" />
-    <id>https://bullprintmedia.com/articles/chinas-silicon-wall-the-humanoid-robot-export-b</id>
-    <updated>2026-12-01T12:33:47Z</updated>
-    <summary>China’s Silicon Wall: The Humanoid Robot Export Ban</summary>
   </entry>
 </feed>
