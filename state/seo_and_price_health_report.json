@@ -1,14 +1,14 @@
 {
   "provider": "vercel-edge-cron",
-  "session": "market_close",
-  "timestamp": "2026-12-05T15:31:12.645Z",
+  "session": "overnight",
+  "timestamp": "2026-12-05T21:57:18.711Z",
   "crypto_sync": {
     "status": "SUCCESS",
     "source": "Binance Official 24hr Ticker",
     "pairs_updated": 243,
-    "btc_usd": 42915.58,
-    "eth_usd": 1309.4,
-    "sol_usd": 55.16
+    "btc_usd": 43630.09,
+    "eth_usd": 1337.02,
+    "sol_usd": 57.21
   },
   "stocks_sync": {
     "status": "SUCCESS",
@@ -66,5 +66,5 @@
   "github_sync": {
     "status": "SKIPPED"
   },
-  "duration_ms": 2297
+  "duration_ms": 2120
 }
