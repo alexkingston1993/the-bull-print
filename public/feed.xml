@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-05T14:30:12Z</updated>
+  <updated>2026-12-06T02:47:47Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Golf Course Crackdown Reveals Hidden Land Grabs</title>
+    <link href="https://bullprintmedia.com/articles/golf-course-crackdown-reveals-hidden-land-grabs" />
+    <id>https://bullprintmedia.com/articles/golf-course-crackdown-reveals-hidden-land-grabs</id>
+    <updated>2026-12-06T00:49:38Z</updated>
+    <summary>Golf Course Crackdown Reveals Hidden Land Grabs</summary>
+  </entry>
   <entry>
     <title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</title>
     <link href="https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-09-1201-ist" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/the-senate-grilling-nvidia--jensen-huang--and-wa</id>
     <updated>2026-12-03T03:00:36Z</updated>
     <summary>The Senate Grilling: Nvidia, Jensen Huang, and Washington&amp;#x27;s AI Cartel</summary>
-  </entry>
-  <entry>
-    <title>Hidden Fee Extraction: Uncovering the Consumer Banking Traps and Overdraft Loops Squeezing Main Street</title>
-    <link href="https://bullprintmedia.com/articles/hidden-fee-extraction-uncovering-the-consumer-ba" />
-    <id>https://bullprintmedia.com/articles/hidden-fee-extraction-uncovering-the-consumer-ba</id>
-    <updated>2026-12-03T02:04:46Z</updated>
-    <summary>Hidden Fee Extraction: Uncovering the Consumer Banking Traps and Overdraft Loops Squeezing Main Street</summary>
   </entry>
 </feed>
