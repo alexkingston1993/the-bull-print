@@ -2,9 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-06T08:26:48Z</updated>
+  <updated>2026-12-06T14:30:14Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</title>
+    <link href="https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-18-1208-ist" />
+    <id>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-18-1208-ist</id>
+    <updated>2026-12-06T14:30:14Z</updated>
+    <summary>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</summary>
+  </entry>
+  <entry>
+    <title>Treasury Yields Surge Amid Economic Shifts: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/treasury-yields-surge-amid-economic-shifts" />
+    <id>https://bullprintmedia.com/articles/treasury-yields-surge-amid-economic-shifts</id>
+    <updated>2026-12-06T14:30:14Z</updated>
+    <summary>Treasury Yields Surge Amid Economic Shifts: Institutional Market Breakdown</summary>
+  </entry>
+  <entry>
+    <title>U.S.-China Tech Tensions Trigger Maritime Freight Spike: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/u-s--china-tech-tensions-trigger-maritime-freigh" />
+    <id>https://bullprintmedia.com/articles/u-s--china-tech-tensions-trigger-maritime-freigh</id>
+    <updated>2026-12-06T14:30:14Z</updated>
+    <summary>U.S.-China Tech Tensions Trigger Maritime Freight Spike: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</title>
     <link href="https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-17-1221-ist" />
@@ -193,26 +214,5 @@
     <id>https://bullprintmedia.com/articles/higher-for-longer-20-the-feds-new-inflation-of</id>
     <updated>2026-12-04T04:42:04Z</updated>
     <summary>Higher For Longer 2.0: The Fed’s New Inflation Offensive</summary>
-  </entry>
-  <entry>
-    <title>Nasdaq’s Fast-Track Trap</title>
-    <link href="https://bullprintmedia.com/articles/nasdaqs-fast-track-trap" />
-    <id>https://bullprintmedia.com/articles/nasdaqs-fast-track-trap</id>
-    <updated>2026-12-04T02:55:03Z</updated>
-    <summary>Nasdaq’s Fast-Track Trap</summary>
-  </entry>
-  <entry>
-    <title>The Influence Corridor: Beijing’s Global Summit Grab</title>
-    <link href="https://bullprintmedia.com/articles/the-influence-corridor-beijings-global-summit-g" />
-    <id>https://bullprintmedia.com/articles/the-influence-corridor-beijings-global-summit-g</id>
-    <updated>2026-12-04T01:55:43Z</updated>
-    <summary>The Influence Corridor: Beijing’s Global Summit Grab</summary>
-  </entry>
-  <entry>
-    <title>The Prediction Market Crackdown: How Incentive Programs Trap Traders</title>
-    <link href="https://bullprintmedia.com/articles/the-prediction-market-crackdown-how-incentive-pr" />
-    <id>https://bullprintmedia.com/articles/the-prediction-market-crackdown-how-incentive-pr</id>
-    <updated>2026-12-04T00:27:07Z</updated>
-    <summary>The Prediction Market Crackdown: How Incentive Programs Trap Traders</summary>
   </entry>
 </feed>

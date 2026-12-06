@@ -3,7 +3,7 @@ title: "Treasury Yields Surge Amid Economic Shifts: Institutional Market Breakdo
 slug: "treasury-yields-surge-amid-economic-shifts"
 description: "Comprehensive forensic analysis of Treasury Yields Surge Amid Economic Shifts by The Bull Print."
 youtube_video_id: "ZSBXFF1vOmI"
-date: "2026-10-24"
+date: "2026-12-06"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
