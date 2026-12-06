@@ -3,7 +3,7 @@ title: "U.S.-China Tech Tensions Trigger Maritime Freight Spike: Institutional M
 slug: "u.s.-china-tech-tensions-trigger-maritime-freigh"
 description: "Comprehensive forensic analysis of U.S.-China Tech Tensions Trigger Maritime Freight Spike by The Bull Print."
 youtube_video_id: "9A4UBGJZXsM"
-date: "2026-10-24"
+date: "2026-12-06"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
