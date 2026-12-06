@@ -1,13 +1,13 @@
 name: Drip-Feed Unpublished Articles (Neil Patel SEO + GEO)
 
 on:
-  # Triggered by Vercel Cron via workflow_dispatch (3 separate daily crons: 08:45, 13:45, 19:45 IST)
+  # Triggered by 12 individual once-daily Vercel Crons via workflow_dispatch (every 2 hours: 15 0,2,4,...,22 UTC)
   workflow_dispatch:
     inputs:
       count:
         description: 'Articles to drip-publish per run'
         required: false
-        default: '3'
+        default: '1'
 
 concurrency:
   group: drip-feed-articles
@@ -30,7 +30,7 @@ jobs:
 
       - name: Drip-Publish & Verify Next Batch (Neil Patel SEO + AI Optimization)
         run: |
-          python scripts/drip_feed_unpublished_articles.py --count "${{ github.event.inputs.count || '3' }}"
+          python scripts/drip_feed_unpublished_articles.py --count "${{ github.event.inputs.count || '1' }}"
 
       - name: Ping IndexNow
         run: |

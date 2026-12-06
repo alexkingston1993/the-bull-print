@@ -167,7 +167,7 @@ def build_backlog():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--count", type=int, default=3, help="Number of articles to drip-publish in this run")
+    ap.add_argument("--count", type=int, default=1, help="Number of articles to drip-publish in this run")
     args = ap.parse_args()
 
     queue = build_backlog()

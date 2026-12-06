@@ -209,7 +209,19 @@
     },
     {
       "path": "/api/cron/trigger-workflow?workflow=drip_feed_articles.yml",
-      "schedule": "15 3 * * *"
+      "schedule": "15 0 * * *"
+    },
+    {
+      "path": "/api/cron/trigger-workflow?workflow=drip_feed_articles.yml",
+      "schedule": "15 2 * * *"
+    },
+    {
+      "path": "/api/cron/trigger-workflow?workflow=drip_feed_articles.yml",
+      "schedule": "15 4 * * *"
+    },
+    {
+      "path": "/api/cron/trigger-workflow?workflow=drip_feed_articles.yml",
+      "schedule": "15 6 * * *"
     },
     {
       "path": "/api/cron/trigger-workflow?workflow=drip_feed_articles.yml",
@@ -217,7 +229,31 @@
     },
     {
       "path": "/api/cron/trigger-workflow?workflow=drip_feed_articles.yml",
+      "schedule": "15 10 * * *"
+    },
+    {
+      "path": "/api/cron/trigger-workflow?workflow=drip_feed_articles.yml",
+      "schedule": "15 12 * * *"
+    },
+    {
+      "path": "/api/cron/trigger-workflow?workflow=drip_feed_articles.yml",
       "schedule": "15 14 * * *"
+    },
+    {
+      "path": "/api/cron/trigger-workflow?workflow=drip_feed_articles.yml",
+      "schedule": "15 16 * * *"
+    },
+    {
+      "path": "/api/cron/trigger-workflow?workflow=drip_feed_articles.yml",
+      "schedule": "15 18 * * *"
+    },
+    {
+      "path": "/api/cron/trigger-workflow?workflow=drip_feed_articles.yml",
+      "schedule": "15 20 * * *"
+    },
+    {
+      "path": "/api/cron/trigger-workflow?workflow=drip_feed_articles.yml",
+      "schedule": "15 22 * * *"
     },
     {
       "path": "/api/cron/trigger-workflow?workflow=website_24x7_watchdog.yml",
