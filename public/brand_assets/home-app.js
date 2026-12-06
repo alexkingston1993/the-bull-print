@@ -924,7 +924,7 @@ search.focus();
 search.scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
 };
-document.addEventListener('DOMContentLoaded',function(){
+(function onReady(fn){if(document.readyState!=='loading')fn();else document.addEventListener('DOMContentLoaded',fn);})(function(){
 try{performance.mark('tbp-dom-ready');}catch(e){}
 try{performance.mark('tbp-hero-ready');performance.measure('tbp-hero-init','tbp-dom-ready','tbp-hero-ready');}catch(e){}
 var hydrated=false;
