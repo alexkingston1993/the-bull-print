@@ -405,11 +405,12 @@
 
     // 7. Update Navbar Profile & Theme icons on load
     document.addEventListener('DOMContentLoaded', function() {
-        updateThemeToggleIcons(document.documentElement.getAttribute('data-theme') || 'light');
+        var curTheme = document.documentElement.getAttribute('data-theme') || 'light';
+        if (curTheme !== 'light') updateThemeToggleIcons(curTheme);
         setTimeout(function() {
             renderNavAuthSection();
             checkPortfolioStockEvents();
-        }, 0);
+        }, 150);
 
         window.addEventListener('dsa-auth-changed', () => {
             renderNavAuthSection();
