@@ -1,14 +1,14 @@
 {
   "provider": "vercel-edge-cron",
-  "session": "market_close",
-  "timestamp": "2026-12-04T15:31:12.645Z",
+  "session": "market_open",
+  "timestamp": "2026-12-06T03:29:26.598Z",
   "crypto_sync": {
     "status": "SUCCESS",
     "source": "Binance Official 24hr Ticker",
     "pairs_updated": 243,
-    "btc_usd": 50827.52,
-    "eth_usd": 1553.27,
-    "sol_usd": 64.21
+    "btc_usd": 44439.25,
+    "eth_usd": 1399.84,
+    "sol_usd": 59.44
   },
   "stocks_sync": {
     "status": "SUCCESS",
@@ -48,9 +48,9 @@
   },
   "articles_audit": {
     "status": "WARNING",
-    "total_articles": 50,
+    "total_articles": 57,
     "missing_thumbnails": 5,
-    "sample_thumbnail": "/assets/editorial/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-03-1619-ist.webp"
+    "sample_thumbnail": "/brand_assets/opengraph_social_card_1200x630.webp"
   },
   "seo_audit": {
     "status": "EXCELLENT",
@@ -66,5 +66,5 @@
   "github_sync": {
     "status": "SKIPPED"
   },
-  "duration_ms": 2130
+  "duration_ms": 2562
 }
