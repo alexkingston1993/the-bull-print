@@ -935,4 +935,5 @@ var i=0;function next(){if(i>=tasks.length)return;try{tasks[i++]();}catch(e){}se
 }
 ['scroll','pointerdown','keydown'].forEach(function(ev){window.addEventListener(ev,hydrateBelowFold,{once:true,passive:true});});
 setTimeout(hydrateBelowFold,6500);
+setTimeout(function(){document.body.classList.add('tbp-anim-ready');},1800);
 });
