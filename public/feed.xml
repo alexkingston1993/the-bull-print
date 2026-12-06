@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-06T20:33:39Z</updated>
+  <updated>2026-12-06T22:44:07Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Trump Media $450M Debt Repayment From Crypto Donors Exposed: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/trump-media--450m-debt-repayment-from-crypto-don" />
+    <id>https://bullprintmedia.com/articles/trump-media--450m-debt-repayment-from-crypto-don</id>
+    <updated>2026-12-06T22:44:07Z</updated>
+    <summary>Trump Media $450M Debt Repayment From Crypto Donors Exposed: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</title>
     <link href="https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-05-1126-ist" />
@@ -206,13 +213,6 @@
     <link href="https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-04-1653-ist" />
     <id>https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-04-1653-ist</id>
     <updated>2026-12-04T17:02:59Z</updated>
-    <summary>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</summary>
-  </entry>
-  <entry>
-    <title>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</title>
-    <link href="https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-04-0617-ist" />
-    <id>https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-04-0617-ist</id>
-    <updated>2026-12-04T06:19:36Z</updated>
     <summary>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</summary>
   </entry>
 </feed>

@@ -3,7 +3,7 @@ title: "Trump Media $450M Debt Repayment From Crypto Donors Exposed: Institution
 slug: "trump-media-$450m-debt-repayment-from-crypto-don"
 description: "Comprehensive forensic analysis of Trump Media $450M Debt Repayment From Crypto Donors Exposed by The Bull Print."
 youtube_video_id: "1RZ2DZoLhD4"
-date: "2026-10-24"
+date: "2026-12-06"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
