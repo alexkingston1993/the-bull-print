@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-07T10:55:21Z</updated>
+  <updated>2026-12-07T12:33:06Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Warren Buffett&#x27;s Final Warning on U.S. Tax Codes: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/warren-buffett" />
+    <id>https://bullprintmedia.com/articles/warren-buffett</id>
+    <updated>2026-12-07T12:33:06Z</updated>
+    <summary>Warren Buffett&amp;#x27;s Final Warning on U.S. Tax Codes: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</title>
     <link href="https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-10-30-1137-ist" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/golf-course-crackdown-reveals-hidden-land-grabs</id>
     <updated>2026-12-06T00:49:38Z</updated>
     <summary>Golf Course Crackdown Reveals Hidden Land Grabs</summary>
-  </entry>
-  <entry>
-    <title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</title>
-    <link href="https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-09-1201-ist" />
-    <id>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-09-1201-ist</id>
-    <updated>2026-12-05T14:30:12Z</updated>
-    <summary>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</summary>
   </entry>
 </feed>
