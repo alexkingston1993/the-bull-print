@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/the-silicon-curtain-how-trump--xi--and-putin-res</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T16:40:20Z</news:publication_date>
+      <news:title>The Silicon Curtain: How Trump, Xi, and Putin Reshape AI: Institutional Market Breakdown</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/the-maturity-wall-how-commercial-real-estate</loc>
     <news:news>
       <news:publication>
@@ -311,17 +322,6 @@
   </url>
   <url>
     <loc>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-02-1141-ist</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T03:41:01Z</news:publication_date>
-      <news:title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-10-26-1129-ist</loc>
     <news:news>
       <news:publication>
         <news:name>The Bull Print</news:name>

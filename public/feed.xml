@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-07T14:30:38Z</updated>
+  <updated>2026-12-07T16:40:20Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>The Silicon Curtain: How Trump, Xi, and Putin Reshape AI: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/the-silicon-curtain-how-trump--xi--and-putin-res" />
+    <id>https://bullprintmedia.com/articles/the-silicon-curtain-how-trump--xi--and-putin-res</id>
+    <updated>2026-12-07T16:40:20Z</updated>
+    <summary>The Silicon Curtain: How Trump, Xi, and Putin Reshape AI: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>The Maturity Wall: How Commercial Real Estate&#x27;s Trillion-Dollar Refinancing Trap Will Trigger the Next Regional Bank Crisis: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/the-maturity-wall-how-commercial-real-estate" />
@@ -205,13 +212,6 @@
     <title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</title>
     <link href="https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-02-1141-ist" />
     <id>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-02-1141-ist</id>
-    <updated>2026-12-06T03:41:01Z</updated>
-    <summary>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</summary>
-  </entry>
-  <entry>
-    <title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</title>
-    <link href="https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-10-26-1129-ist" />
-    <id>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-10-26-1129-ist</id>
     <updated>2026-12-06T03:41:01Z</updated>
     <summary>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</summary>
   </entry>

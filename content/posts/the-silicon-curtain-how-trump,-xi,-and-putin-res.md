@@ -3,7 +3,7 @@ title: "The Silicon Curtain: How Trump, Xi, and Putin Reshape AI: Institutional 
 slug: "the-silicon-curtain-how-trump,-xi,-and-putin-res"
 description: "Comprehensive forensic analysis of The Silicon Curtain: How Trump, Xi, and Putin Reshape AI by The Bull Print."
 youtube_video_id: "8GBZVSZ-Xf4"
-date: "2026-10-24"
+date: "2026-12-07"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
