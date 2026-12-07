@@ -3,7 +3,7 @@ title: "The Senate Grilling: Nvidia, Jensen Huang, and Washington's AI Cartel: I
 slug: "the-senate-grilling-nvidia,-jensen-huang,-and-wa"
 description: "Comprehensive forensic analysis of The Senate Grilling: Nvidia, Jensen Huang, and Washington's AI Cartel by The Bull Print."
 youtube_video_id: "OSH9dBk3f2o"
-date: "2026-10-24"
+date: "2026-12-07"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
