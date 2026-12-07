@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-06T22:44:07Z</updated>
+  <updated>2026-12-07T00:25:53Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>US-China Trade Freeze: The Taiwan Tension Trap: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/us-china-trade-freeze-the-taiwan-tension-trap" />
+    <id>https://bullprintmedia.com/articles/us-china-trade-freeze-the-taiwan-tension-trap</id>
+    <updated>2026-12-07T00:25:53Z</updated>
+    <summary>US-China Trade Freeze: The Taiwan Tension Trap: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>Trump Media $450M Debt Repayment From Crypto Donors Exposed: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/trump-media--450m-debt-repayment-from-crypto-don" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/gold-soars-as-digital-panic-hits-markets</id>
     <updated>2026-12-05T00:30:43Z</updated>
     <summary>Nvidia Delay Exposes Silicon Protocol Flaws</summary>
-  </entry>
-  <entry>
-    <title>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</title>
-    <link href="https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-04-1653-ist" />
-    <id>https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-04-1653-ist</id>
-    <updated>2026-12-04T17:02:59Z</updated>
-    <summary>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</summary>
   </entry>
 </feed>

@@ -3,7 +3,7 @@ title: "US-China Trade Freeze: The Taiwan Tension Trap: Institutional Market Bre
 slug: "us-china-trade-freeze-the-taiwan-tension-trap"
 description: "Comprehensive forensic analysis of US-China Trade Freeze: The Taiwan Tension Trap by The Bull Print."
 youtube_video_id: "iOHHuCKCWT4"
-date: "2026-10-24"
+date: "2026-12-07"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
