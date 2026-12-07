@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-10-24-1121-ist</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T03:05:54Z</news:publication_date>
+      <news:title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/energy-law-fast-tracks-grid-infrastructure-proje</loc>
     <news:news>
       <news:publication>
@@ -311,17 +322,6 @@
   </url>
   <url>
     <loc>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-10-1137-ist</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T03:41:00Z</news:publication_date>
-      <news:title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-16-1158-ist</loc>
     <news:news>
       <news:publication>
         <news:name>The Bull Print</news:name>
