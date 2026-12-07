@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/energy-law-fast-tracks-grid-infrastructure-proje</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T01:32:54Z</news:publication_date>
+      <news:title>Energy Law Fast-Tracks Grid Infrastructure Projects</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bullprintmedia.com/articles/nvidias-volatile-single-stock-etfs-trap-retail</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T01:18:32Z</news:publication_date>
+      <news:title>Energy Project Law Fast-Tracks Supply Routes Over Main Street</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/us-china-trade-freeze-the-taiwan-tension-trap</loc>
     <news:news>
       <news:publication>
@@ -307,28 +329,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T03:41:00Z</news:publication_date>
       <news:title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/top-chinese-golf-resorts-shut-in-crackdown</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T00:37:53Z</news:publication_date>
-      <news:title>Top Chinese Golf Resorts Shut In Crackdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/gold-soars-as-digital-panic-hits-markets</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T00:30:43Z</news:publication_date>
-      <news:title>Nvidia Delay Exposes Silicon Protocol Flaws</news:title>
     </news:news>
   </url>
 </urlset>
