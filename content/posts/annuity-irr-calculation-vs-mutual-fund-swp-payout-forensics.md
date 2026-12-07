@@ -1,6 +1,6 @@
 ---
 title: "Fixed Annuity Internal Rate of Return (IRR) vs Mutual Fund SWP: Real Inflation-Adjusted Payout Forensics (2026)"
-date: "2026-12-06 06:34:33"
+date: "2026-12-07 06:34:38"
 author: "The Bull Print Wealth Research Desk"
 category: "Personal Finance"
 tags: ["Annuity Trap", "Systematic Withdrawal Plan", "SWP Calculator", "Internal Rate of Return", "Retirement Forensics", "Inflation Drag"]
