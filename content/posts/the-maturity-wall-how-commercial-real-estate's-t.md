@@ -3,7 +3,7 @@ title: "The Maturity Wall: How Commercial Real Estate's Trillion-Dollar Refinanc
 slug: "the-maturity-wall-how-commercial-real-estate's-t"
 description: "Comprehensive forensic analysis of The Maturity Wall: How Commercial Real Estate's Trillion-Dollar Refinancing Trap Will Trigger the Next Regional Bank Crisis by The Bull Print."
 youtube_video_id: "d7pQyMl7Q4Q"
-date: "2026-10-24"
+date: "2026-12-07"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
