@@ -3,7 +3,7 @@ title: "The Tri-Power Summit: The Death of Dollar Hegemony?: Institutional Marke
 slug: "the-tri-power-summit-the-death-of-dollar-hegemon"
 description: "Comprehensive forensic analysis of The Tri-Power Summit: The Death of Dollar Hegemony? by The Bull Print."
 youtube_video_id: "GRfXhB2wgRM"
-date: "2026-10-24"
+date: "2026-12-07"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
