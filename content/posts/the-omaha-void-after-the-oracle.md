@@ -3,7 +3,7 @@ title: "The Omaha Void: After the Oracle: Institutional Market Breakdown"
 slug: "the-omaha-void-after-the-oracle"
 description: "Comprehensive forensic analysis of The Omaha Void: After the Oracle by The Bull Print."
 youtube_video_id: "3JCvgXrhl0Y"
-date: "2026-10-24"
+date: "2026-12-08"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
