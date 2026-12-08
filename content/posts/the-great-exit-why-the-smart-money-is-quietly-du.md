@@ -3,7 +3,7 @@ title: "The Great Exit: Why the Smart Money is Quietly Dumping the S&P 500: Inst
 slug: "the-great-exit-why-the-smart-money-is-quietly-du"
 description: "Comprehensive forensic analysis of The Great Exit: Why the Smart Money is Quietly Dumping the S&P 500 by The Bull Print."
 youtube_video_id: "GBvhbQC5xFw"
-date: "2026-10-24"
+date: "2026-12-08"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
