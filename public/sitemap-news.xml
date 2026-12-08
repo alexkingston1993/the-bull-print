@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/the-warren-buffett-succession-how-berkshire</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T00:26:24Z</news:publication_date>
+      <news:title>The Warren Buffett Succession: How Berkshire&#x27;s Empire Navigates Post-Sage Reality: Institutional Market Breakdown</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bullprintmedia.com/articles/nvidia-10-q-delay-panic</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T00:23:59Z</news:publication_date>
+      <news:title>Nvidia 10-Q Delay Panic</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/the-tri-power-summit-the-death-of-dollar-hegemon</loc>
     <news:news>
       <news:publication>
@@ -307,28 +329,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T14:30:14Z</news:publication_date>
       <news:title>U.S.-China Tech Tensions Trigger Maritime Freight Spike: Institutional Market Breakdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-17-1221-ist</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T08:26:48Z</news:publication_date>
-      <news:title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-19-1202-ist</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T08:26:48Z</news:publication_date>
-      <news:title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</news:title>
     </news:news>
   </url>
 </urlset>

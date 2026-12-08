@@ -2,9 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-07T22:44:17Z</updated>
+  <updated>2026-12-08T00:26:25Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>The Warren Buffett Succession: How Berkshire&#x27;s Empire Navigates Post-Sage Reality: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/the-warren-buffett-succession-how-berkshire" />
+    <id>https://bullprintmedia.com/articles/the-warren-buffett-succession-how-berkshire</id>
+    <updated>2026-12-08T00:26:24Z</updated>
+    <summary>The Warren Buffett Succession: How Berkshire&amp;#x27;s Empire Navigates Post-Sage Reality: Institutional Market Breakdown</summary>
+  </entry>
+  <entry>
+    <title>Nvidia 10-Q Delay Panic</title>
+    <link href="https://bullprintmedia.com/articles/nvidia-10-q-delay-panic" />
+    <id>https://bullprintmedia.com/articles/nvidia-10-q-delay-panic</id>
+    <updated>2026-12-08T00:23:59Z</updated>
+    <summary>Nvidia 10-Q Delay Panic</summary>
+  </entry>
   <entry>
     <title>The Tri-Power Summit: The Death of Dollar Hegemony?: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/the-tri-power-summit-the-death-of-dollar-hegemon" />
@@ -200,19 +214,5 @@
     <id>https://bullprintmedia.com/articles/u-s--china-tech-tensions-trigger-maritime-freigh</id>
     <updated>2026-12-06T14:30:14Z</updated>
     <summary>U.S.-China Tech Tensions Trigger Maritime Freight Spike: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</title>
-    <link href="https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-17-1221-ist" />
-    <id>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-17-1221-ist</id>
-    <updated>2026-12-06T08:26:48Z</updated>
-    <summary>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</summary>
-  </entry>
-  <entry>
-    <title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</title>
-    <link href="https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-19-1202-ist" />
-    <id>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-19-1202-ist</id>
-    <updated>2026-12-06T08:26:48Z</updated>
-    <summary>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</summary>
   </entry>
 </feed>
