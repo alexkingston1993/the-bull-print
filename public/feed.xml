@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-08T02:47:49Z</updated>
+  <updated>2026-12-08T03:05:53Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>The Silicon Ceiling: Power Grid Failures Stalling Nvidia: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/the-silicon-ceiling-power-grid-failures-stalling" />
+    <id>https://bullprintmedia.com/articles/the-silicon-ceiling-power-grid-failures-stalling</id>
+    <updated>2026-12-08T03:05:53Z</updated>
+    <summary>The Silicon Ceiling: Power Grid Failures Stalling Nvidia: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>CoreWeave Valuation Slide Unmasks Neocloud Credit Strain</title>
     <link href="https://bullprintmedia.com/articles/coreweave-valuation-slide-unmasks-neocloud-credi" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-18-1208-ist</id>
     <updated>2026-12-06T14:30:14Z</updated>
     <summary>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</summary>
-  </entry>
-  <entry>
-    <title>Treasury Yields Surge Amid Economic Shifts: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/treasury-yields-surge-amid-economic-shifts" />
-    <id>https://bullprintmedia.com/articles/treasury-yields-surge-amid-economic-shifts</id>
-    <updated>2026-12-06T14:30:14Z</updated>
-    <summary>Treasury Yields Surge Amid Economic Shifts: Institutional Market Breakdown</summary>
   </entry>
 </feed>
