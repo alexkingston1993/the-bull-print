@@ -2,9 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-08T04:23:42Z</updated>
+  <updated>2026-12-08T04:57:14Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Gold Vaults vs. Quantum Hackers: The $3,000 Panic: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/gold-vaults-vs--quantum-hackers-the--3-000-panic" />
+    <id>https://bullprintmedia.com/articles/gold-vaults-vs--quantum-hackers-the--3-000-panic</id>
+    <updated>2026-12-08T04:57:14Z</updated>
+    <summary>Gold Vaults vs. Quantum Hackers: The $3,000 Panic: Institutional Market Breakdown</summary>
+  </entry>
+  <entry>
+    <title>Big Foreign Banks Sell ₹3,200 Cr Before the Bell: The Ultimate Beginner Market Guide</title>
+    <link href="https://bullprintmedia.com/articles/big-foreign-banks-sell-3200-cr-before-the-bell-the-ultima-2026-12-08-0428-ist" />
+    <id>https://bullprintmedia.com/articles/big-foreign-banks-sell-3200-cr-before-the-bell-the-ultima-2026-12-08-0428-ist</id>
+    <updated>2026-12-08T04:29:01Z</updated>
+    <summary>Big Foreign Banks Sell ₹3,200 Cr Before the Bell: The Ultimate Beginner Market Guide</summary>
+  </entry>
   <entry>
     <title>The Logistics Synergy Collapse: Why the Tesla-SpaceX Split Matters</title>
     <link href="https://bullprintmedia.com/articles/the-logistics-synergy-collapse-why-the-tesla-spa" />
@@ -200,19 +214,5 @@
     <id>https://bullprintmedia.com/articles/us-china-trade-freeze-the-taiwan-tension-trap</id>
     <updated>2026-12-07T00:25:53Z</updated>
     <summary>US-China Trade Freeze: The Taiwan Tension Trap: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>Trump Media $450M Debt Repayment From Crypto Donors Exposed: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/trump-media--450m-debt-repayment-from-crypto-don" />
-    <id>https://bullprintmedia.com/articles/trump-media--450m-debt-repayment-from-crypto-don</id>
-    <updated>2026-12-06T22:44:07Z</updated>
-    <summary>Trump Media $450M Debt Repayment From Crypto Donors Exposed: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</title>
-    <link href="https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-05-1126-ist" />
-    <id>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-05-1126-ist</id>
-    <updated>2026-12-06T20:33:38Z</updated>
-    <summary>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</summary>
   </entry>
 </feed>
