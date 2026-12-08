@@ -1300,4 +1300,9 @@
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
+  <url>
+    <loc>https://bullprintmedia.com/articles/the-inheritance-trap-legal-nightmares-of-family</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
 </urlset>
