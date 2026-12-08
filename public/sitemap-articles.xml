@@ -1290,4 +1290,9 @@
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
+  <url>
+    <loc>https://bullprintmedia.com/articles/top-chinese-golf-resorts-shut-in-crackdown</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
 </urlset>

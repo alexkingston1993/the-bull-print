@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-08T06:52:23Z</updated>
+  <updated>2026-12-08T06:58:25Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Top Chinese Golf Resorts Shut In Crackdown: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/top-chinese-golf-resorts-shut-in-crackdown" />
+    <id>https://bullprintmedia.com/articles/top-chinese-golf-resorts-shut-in-crackdown</id>
+    <updated>2026-12-08T06:58:24Z</updated>
+    <summary>Top Chinese Golf Resorts Shut In Crackdown: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>AI Data Center Power Purchase Agreements: Small Modular Nuclear Reactor (SMR) Levelized Cost Forensics (2026)</title>
     <link href="https://bullprintmedia.com/articles/ai-data-center-power-agreements-small-modular-nuclear-reactors-smr" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/energy-law-fast-tracks-grid-infrastructure-proje</id>
     <updated>2026-12-07T01:32:54Z</updated>
     <summary>Energy Law Fast-Tracks Grid Infrastructure Projects</summary>
-  </entry>
-  <entry>
-    <title>Energy Project Law Fast-Tracks Supply Routes Over Main Street</title>
-    <link href="https://bullprintmedia.com/articles/nvidias-volatile-single-stock-etfs-trap-retail" />
-    <id>https://bullprintmedia.com/articles/nvidias-volatile-single-stock-etfs-trap-retail</id>
-    <updated>2026-12-07T01:18:32Z</updated>
-    <summary>Energy Project Law Fast-Tracks Supply Routes Over Main Street</summary>
   </entry>
 </feed>

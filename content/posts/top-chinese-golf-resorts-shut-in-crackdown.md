@@ -3,7 +3,7 @@ title: "Top Chinese Golf Resorts Shut In Crackdown: Institutional Market Breakdo
 slug: "top-chinese-golf-resorts-shut-in-crackdown"
 description: "Comprehensive forensic analysis of Top Chinese Golf Resorts Shut In Crackdown by The Bull Print."
 youtube_video_id: "ujdfAWA721U"
-date: "2026-10-24"
+date: "2026-12-08"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
