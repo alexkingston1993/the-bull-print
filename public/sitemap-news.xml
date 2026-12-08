@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/the-logistics-synergy-collapse-why-the-tesla-spa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T04:11:40Z</news:publication_date>
+      <news:title>The Logistics Synergy Collapse: Why the Tesla-SpaceX Split Matters</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/the-silicon-ceiling-power-grid-failures-stalling</loc>
     <news:news>
       <news:publication>
@@ -317,17 +328,6 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-06T20:33:38Z</news:publication_date>
-      <news:title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-18-1208-ist</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T14:30:14Z</news:publication_date>
       <news:title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</news:title>
     </news:news>
   </url>

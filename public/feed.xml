@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-08T03:05:53Z</updated>
+  <updated>2026-12-08T04:23:42Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>The Logistics Synergy Collapse: Why the Tesla-SpaceX Split Matters</title>
+    <link href="https://bullprintmedia.com/articles/the-logistics-synergy-collapse-why-the-tesla-spa" />
+    <id>https://bullprintmedia.com/articles/the-logistics-synergy-collapse-why-the-tesla-spa</id>
+    <updated>2026-12-08T04:11:40Z</updated>
+    <summary>The Logistics Synergy Collapse: Why the Tesla-SpaceX Split Matters</summary>
+  </entry>
   <entry>
     <title>The Silicon Ceiling: Power Grid Failures Stalling Nvidia: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/the-silicon-ceiling-power-grid-failures-stalling" />
@@ -206,13 +213,6 @@
     <link href="https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-05-1126-ist" />
     <id>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-05-1126-ist</id>
     <updated>2026-12-06T20:33:38Z</updated>
-    <summary>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</summary>
-  </entry>
-  <entry>
-    <title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</title>
-    <link href="https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-18-1208-ist" />
-    <id>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-11-18-1208-ist</id>
-    <updated>2026-12-06T14:30:14Z</updated>
     <summary>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</summary>
   </entry>
 </feed>
