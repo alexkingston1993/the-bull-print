@@ -3,7 +3,7 @@ title: "The OpenAI IPO Delay: Why Private Credit is Freezing: Institutional Mark
 slug: "the-openai-ipo-delay-why-private-credit-is-freez"
 description: "Comprehensive forensic analysis of The OpenAI IPO Delay: Why Private Credit is Freezing by The Bull Print."
 youtube_video_id: "aqSOC5Zx-IA"
-date: "2026-10-24"
+date: "2026-12-08"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
