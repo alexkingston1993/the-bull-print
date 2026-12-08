@@ -3,7 +3,7 @@ title: "The Ghost of 2008: Why Technical Analysis Died in the AI Age: Institutio
 slug: "the-ghost-of-2008-why-technical-analysis-died-in"
 description: "Comprehensive forensic analysis of The Ghost of 2008: Why Technical Analysis Died in the AI Age by The Bull Print."
 youtube_video_id: "eXwXSpiBv6M"
-date: "2026-10-24"
+date: "2026-12-08"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---

@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-08T20:33:42Z</updated>
+  <updated>2026-12-08T22:44:10Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>The Ghost of 2008: Why Technical Analysis Died in the AI Age: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/the-ghost-of-2008-why-technical-analysis-died-in" />
+    <id>https://bullprintmedia.com/articles/the-ghost-of-2008-why-technical-analysis-died-in</id>
+    <updated>2026-12-08T22:44:09Z</updated>
+    <summary>The Ghost of 2008: Why Technical Analysis Died in the AI Age: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>The Industrial Exodus: Why Europe’s Energy Supply Is Snapping: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/the-industrial-exodus-why-europes-energy-supply" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/warren-buffett</id>
     <updated>2026-12-07T12:33:06Z</updated>
     <summary>Warren Buffett&amp;#x27;s Final Warning on U.S. Tax Codes: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</title>
-    <link href="https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-10-30-1137-ist" />
-    <id>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-10-30-1137-ist</id>
-    <updated>2026-12-07T10:55:20Z</updated>
-    <summary>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</summary>
   </entry>
 </feed>
