@@ -1,6 +1,8 @@
 🐂 *THE BULL PRINT — DAILY MARKET INTELLIGENCE BRIEF*
 
 📊 *Top Research Dossiers Today:*
+• Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings
+  👉 https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-08-0626-ist
 • Gold Vaults vs. Quantum Hackers: The $3,000 Panic: Institutional Market Breakdown
   👉 https://bullprintmedia.com/articles/gold-vaults-vs--quantum-hackers-the--3-000-panic
 • Big Foreign Banks Sell ₹3,200 Cr Before the Bell: The Ultimate Beginner Market Guide
@@ -9,8 +11,6 @@
   👉 https://bullprintmedia.com/articles/the-logistics-synergy-collapse-why-the-tesla-spa
 • The Silicon Ceiling: Power Grid Failures Stalling Nvidia: Institutional Market Breakdown
   👉 https://bullprintmedia.com/articles/the-silicon-ceiling-power-grid-failures-stalling
-• CoreWeave Valuation Slide Unmasks Neocloud Credit Strain
-  👉 https://bullprintmedia.com/articles/coreweave-valuation-slide-unmasks-neocloud-credi
 
 🧮 *Free Crypto 115BBH Tax & SIP Calculators:* https://bullprintmedia.com/calculators
 🔍 *2,643 NSE/BSE Stock Screener:* https://bullprintmedia.com/screener

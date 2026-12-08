@@ -1,6 +1,6 @@
 ---
 title: "SEBI New F&O Margin Framework & Weekly Index Expiry Rules: Complete Retail Option Trader Forensics (2026)"
-date: "2026-12-07 06:34:38"
+date: "2026-12-08 06:34:48"
 author: "The Bull Print Dalal Street Desk"
 category: "Equity Research"
 tags: ["SEBI F&O Circular", "Nifty Options", "Bank Nifty Expiry", "Extreme Loss Margin", "Option Buying Trap", "NSE India"]
