@@ -3,7 +3,7 @@ title: "The Silicon Ceiling: Power Grid Failures Stalling Nvidia: Institutional 
 slug: "the-silicon-ceiling-power-grid-failures-stalling"
 description: "Comprehensive forensic analysis of The Silicon Ceiling: Power Grid Failures Stalling Nvidia by The Bull Print."
 youtube_video_id: "gZmt-wHLlXQ"
-date: "2026-10-24"
+date: "2026-12-08"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
