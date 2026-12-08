@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-08-0852-ist</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T09:32:31Z</news:publication_date>
+      <news:title>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/the-medicare-advantage-coverage-heist</loc>
     <news:news>
       <news:publication>
@@ -318,17 +329,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T04:11:06Z</news:publication_date>
       <news:title>Adviser Pushes Mutual Fund Sale For Tax-Loss Harvesting</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-10-24-1121-ist</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T03:05:54Z</news:publication_date>
-      <news:title>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</news:title>
     </news:news>
   </url>
 </urlset>
