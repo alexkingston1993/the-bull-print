@@ -1,14 +1,14 @@
 {
   "provider": "vercel-edge-cron",
-  "session": "market_close",
-  "timestamp": "2026-12-08T15:31:12.640Z",
+  "session": "overnight",
+  "timestamp": "2026-12-08T21:57:18.746Z",
   "crypto_sync": {
     "status": "SUCCESS",
     "source": "Binance Official 24hr Ticker",
     "pairs_updated": 243,
-    "btc_usd": 46809.05,
-    "eth_usd": 1419.24,
-    "sol_usd": 58.95
+    "btc_usd": 47424.86,
+    "eth_usd": 1432.91,
+    "sol_usd": 59.96
   },
   "stocks_sync": {
     "status": "SUCCESS",
@@ -48,9 +48,9 @@
   },
   "articles_audit": {
     "status": "WARNING",
-    "total_articles": 53,
+    "total_articles": 56,
     "missing_thumbnails": 5,
-    "sample_thumbnail": "/assets/editorial/the-omaha-void-after-the-oracle.webp"
+    "sample_thumbnail": "/assets/editorial/the-industrial-exodus-why-europes-energy-supply.webp"
   },
   "seo_audit": {
     "status": "EXCELLENT",
@@ -66,5 +66,5 @@
   "github_sync": {
     "status": "SKIPPED"
   },
-  "duration_ms": 2560
+  "duration_ms": 2586
 }
