@@ -1325,4 +1325,9 @@
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
+  <url>
+    <loc>https://bullprintmedia.com/articles/the-industrial-exodus-why-europes-energy-supply</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
 </urlset>

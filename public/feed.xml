@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-08T19:15:00Z</updated>
+  <updated>2026-12-08T20:33:42Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>The Industrial Exodus: Why Europe’s Energy Supply Is Snapping: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/the-industrial-exodus-why-europes-energy-supply" />
+    <id>https://bullprintmedia.com/articles/the-industrial-exodus-why-europes-energy-supply</id>
+    <updated>2026-12-08T20:33:41Z</updated>
+    <summary>The Industrial Exodus: Why Europe’s Energy Supply Is Snapping: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>The Great Exit: Why the Smart Money is Quietly Dumping the S&amp;P 500: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/the-great-exit-why-the-smart-money-is-quietly-du" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-10-30-1137-ist</id>
     <updated>2026-12-07T10:55:20Z</updated>
     <summary>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</summary>
-  </entry>
-  <entry>
-    <title>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</title>
-    <link href="https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-07-0852-ist" />
-    <id>https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-07-0852-ist</id>
-    <updated>2026-12-07T09:23:13Z</updated>
-    <summary>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</summary>
   </entry>
 </feed>

@@ -3,7 +3,7 @@ title: "The Industrial Exodus: Why Europe’s Energy Supply Is Snapping: Institu
 slug: "the-industrial-exodus-why-europe’s-energy-supply"
 description: "Comprehensive forensic analysis of The Industrial Exodus: Why Europe’s Energy Supply Is Snapping by The Bull Print."
 youtube_video_id: "zBBS6T1w-Hc"
-date: "2026-10-24"
+date: "2026-12-08"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
