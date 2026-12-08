@@ -3,7 +3,7 @@ title: "The Medicare Advantage Coverage Heist: Institutional Market Breakdown"
 slug: "the-medicare-advantage-coverage-heist"
 description: "Comprehensive forensic analysis of The Medicare Advantage Coverage Heist by The Bull Print."
 youtube_video_id: "9kgZx_x7ZhM"
-date: "2026-10-24"
+date: "2026-12-08"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---

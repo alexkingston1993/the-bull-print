@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-08T06:58:25Z</updated>
+  <updated>2026-12-08T08:27:06Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>The Medicare Advantage Coverage Heist: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/the-medicare-advantage-coverage-heist" />
+    <id>https://bullprintmedia.com/articles/the-medicare-advantage-coverage-heist</id>
+    <updated>2026-12-08T08:27:06Z</updated>
+    <summary>The Medicare Advantage Coverage Heist: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>Top Chinese Golf Resorts Shut In Crackdown: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/top-chinese-golf-resorts-shut-in-crackdown" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/why-93-of-everyday-people-lose-money-in-quick-market-bets-2026-10-24-1121-ist</id>
     <updated>2026-12-07T03:05:54Z</updated>
     <summary>Why 93% of Everyday People Lose Money in Quick Market Bets: The SEBI Report Explained Simply</summary>
-  </entry>
-  <entry>
-    <title>Energy Law Fast-Tracks Grid Infrastructure Projects</title>
-    <link href="https://bullprintmedia.com/articles/energy-law-fast-tracks-grid-infrastructure-proje" />
-    <id>https://bullprintmedia.com/articles/energy-law-fast-tracks-grid-infrastructure-proje</id>
-    <updated>2026-12-07T01:32:54Z</updated>
-    <summary>Energy Law Fast-Tracks Grid Infrastructure Projects</summary>
   </entry>
 </feed>
