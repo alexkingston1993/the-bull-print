@@ -3,7 +3,7 @@ title: "Taiwan Strait Tension Spikes Maritime Insurance Premiums: Institutional 
 slug: "taiwan-strait-tension-spikes-maritime-insurance-"
 description: "Comprehensive forensic analysis of Taiwan Strait Tension Spikes Maritime Insurance Premiums by The Bull Print."
 youtube_video_id: "k1KeeYO8CkU"
-date: "2026-10-24"
+date: "2026-12-09"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---

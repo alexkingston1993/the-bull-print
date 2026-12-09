@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-09T06:52:30Z</updated>
+  <updated>2026-12-09T06:58:37Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Taiwan Strait Tension Spikes Maritime Insurance Premiums: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/taiwan-strait-tension-spikes-maritime-insurance" />
+    <id>https://bullprintmedia.com/articles/taiwan-strait-tension-spikes-maritime-insurance</id>
+    <updated>2026-12-09T06:58:37Z</updated>
+    <summary>Taiwan Strait Tension Spikes Maritime Insurance Premiums: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>AI Data Center Power Purchase Agreements: Small Modular Nuclear Reactor (SMR) Levelized Cost Forensics (2026)</title>
     <link href="https://bullprintmedia.com/articles/ai-data-center-power-agreements-small-modular-nuclear-reactors-smr" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/the-logistics-synergy-collapse-why-the-tesla-spa</id>
     <updated>2026-12-08T04:11:40Z</updated>
     <summary>The Logistics Synergy Collapse: Why the Tesla-SpaceX Split Matters</summary>
-  </entry>
-  <entry>
-    <title>The Silicon Ceiling: Power Grid Failures Stalling Nvidia: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/the-silicon-ceiling-power-grid-failures-stalling" />
-    <id>https://bullprintmedia.com/articles/the-silicon-ceiling-power-grid-failures-stalling</id>
-    <updated>2026-12-08T03:05:53Z</updated>
-    <summary>The Silicon Ceiling: Power Grid Failures Stalling Nvidia: Institutional Market Breakdown</summary>
   </entry>
 </feed>

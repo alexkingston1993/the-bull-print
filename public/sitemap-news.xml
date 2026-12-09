@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/taiwan-strait-tension-spikes-maritime-insurance</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T06:58:37Z</news:publication_date>
+      <news:title>Taiwan Strait Tension Spikes Maritime Insurance Premiums: Institutional Market Breakdown</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/ai-data-center-power-agreements-small-modular-nuclear-reactors-smr</loc>
     <news:news>
       <news:publication>
@@ -318,17 +329,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T04:11:40Z</news:publication_date>
       <news:title>The Logistics Synergy Collapse: Why the Tesla-SpaceX Split Matters</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/the-silicon-ceiling-power-grid-failures-stalling</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T03:05:53Z</news:publication_date>
-      <news:title>The Silicon Ceiling: Power Grid Failures Stalling Nvidia: Institutional Market Breakdown</news:title>
     </news:news>
   </url>
 </urlset>
