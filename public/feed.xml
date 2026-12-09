@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-09T08:27:09Z</updated>
+  <updated>2026-12-09T10:10:45Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</title>
+    <link href="https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-09-0852-ist" />
+    <id>https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-09-0852-ist</id>
+    <updated>2026-12-09T08:53:22Z</updated>
+    <summary>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</summary>
+  </entry>
   <entry>
     <title>The $4 Trillion De-Dollarization Pivot: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/the--4-trillion-de-dollarization-pivot" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/gold-vaults-vs--quantum-hackers-the--3-000-panic</id>
     <updated>2026-12-08T04:57:14Z</updated>
     <summary>Gold Vaults vs. Quantum Hackers: The $3,000 Panic: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>Big Foreign Banks Sell ₹3,200 Cr Before the Bell: The Ultimate Beginner Market Guide</title>
-    <link href="https://bullprintmedia.com/articles/big-foreign-banks-sell-3200-cr-before-the-bell-the-ultima-2026-12-08-0428-ist" />
-    <id>https://bullprintmedia.com/articles/big-foreign-banks-sell-3200-cr-before-the-bell-the-ultima-2026-12-08-0428-ist</id>
-    <updated>2026-12-08T04:29:01Z</updated>
-    <summary>Big Foreign Banks Sell ₹3,200 Cr Before the Bell: The Ultimate Beginner Market Guide</summary>
   </entry>
 </feed>
