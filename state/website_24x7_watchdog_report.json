@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-09T06:52:32.322339+00:00",
+  "timestamp": "2026-12-09T08:38:30.172103+00:00",
   "endpoints_checked": 14,
   "endpoint_failures": [],
   "xml_auto_repaired": [],
   "xml_invalid": [],
-  "posts_synced": 50,
-  "thumbnails_auto_repaired": 2,
+  "posts_synced": 52,
+  "thumbnails_auto_repaired": 0,
   "guardian_seo_score": null,
   "guardian_articles_status": {},
   "status": "HEALTHY"
