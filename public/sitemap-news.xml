@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-09-1420-ist</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T14:20:49Z</news:publication_date>
+      <news:title>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/the-asian-trade-wall-secret-tariffs-on-global-ta</loc>
     <news:news>
       <news:publication>
@@ -318,17 +329,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T08:27:06Z</news:publication_date>
       <news:title>The Medicare Advantage Coverage Heist: Institutional Market Breakdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/top-chinese-golf-resorts-shut-in-crackdown</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T06:58:24Z</news:publication_date>
-      <news:title>Top Chinese Golf Resorts Shut In Crackdown: Institutional Market Breakdown</news:title>
     </news:news>
   </url>
 </urlset>
