@@ -3,7 +3,7 @@ title: "The $1,500 Secret: Forensics of a $2.4M Household Lie: Institutional Mar
 slug: "the-$1,500-secret-forensics-of-a-$2.4m-household"
 description: "Comprehensive forensic analysis of The $1,500 Secret: Forensics of a $2.4M Household Lie by The Bull Print."
 youtube_video_id: "U8eC7Jgsg-o"
-date: "2026-10-24"
+date: "2026-12-09"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---

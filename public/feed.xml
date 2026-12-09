@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-09T16:40:38Z</updated>
+  <updated>2026-12-09T19:15:39Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>The $1,500 Secret: Forensics of a $2.4M Household Lie: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/the--1-500-secret-forensics-of-a--2-4m-household" />
+    <id>https://bullprintmedia.com/articles/the--1-500-secret-forensics-of-a--2-4m-household</id>
+    <updated>2026-12-09T19:15:39Z</updated>
+    <summary>The $1,500 Secret: Forensics of a $2.4M Household Lie: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>Tech Outages Spark Panic-Buying Across Retail Stores: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/tech-outages-spark-panic-buying-across-retail-st" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/the-prediction-market-crackdown-how-incentive-pr</id>
     <updated>2026-12-08T12:33:18Z</updated>
     <summary>The Prediction Market Crackdown: How Incentive Programs Trap Traders: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>The Inheritance Trap: Legal Nightmares of Family Houses: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/the-inheritance-trap-legal-nightmares-of-family" />
-    <id>https://bullprintmedia.com/articles/the-inheritance-trap-legal-nightmares-of-family</id>
-    <updated>2026-12-08T10:55:52Z</updated>
-    <summary>The Inheritance Trap: Legal Nightmares of Family Houses: Institutional Market Breakdown</summary>
   </entry>
 </feed>

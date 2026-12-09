@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/the--1-500-secret-forensics-of-a--2-4m-household</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T19:15:39Z</news:publication_date>
+      <news:title>The $1,500 Secret: Forensics of a $2.4M Household Lie: Institutional Market Breakdown</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/tech-outages-spark-panic-buying-across-retail-st</loc>
     <news:news>
       <news:publication>
@@ -318,17 +329,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T12:33:18Z</news:publication_date>
       <news:title>The Prediction Market Crackdown: How Incentive Programs Trap Traders: Institutional Market Breakdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/the-inheritance-trap-legal-nightmares-of-family</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T10:55:52Z</news:publication_date>
-      <news:title>The Inheritance Trap: Legal Nightmares of Family Houses: Institutional Market Breakdown</news:title>
     </news:news>
   </url>
 </urlset>
