@@ -2,9 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-08T22:44:10Z</updated>
+  <updated>2026-12-09T00:26:04Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>The Influence Corridor: Beijing’s Global Summit Grab: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/the-influence-corridor-beijings-global-summit-g" />
+    <id>https://bullprintmedia.com/articles/the-influence-corridor-beijings-global-summit-g</id>
+    <updated>2026-12-09T00:26:04Z</updated>
+    <summary>The Influence Corridor: Beijing’s Global Summit Grab: Institutional Market Breakdown</summary>
+  </entry>
+  <entry>
+    <title>Nvidia Chip Smuggling Ring Exposes Semiconductor Black Market</title>
+    <link href="https://bullprintmedia.com/articles/nvidia-chip-smuggling-ring-exposes-semiconductor" />
+    <id>https://bullprintmedia.com/articles/nvidia-chip-smuggling-ring-exposes-semiconductor</id>
+    <updated>2026-12-09T00:23:24Z</updated>
+    <summary>Nvidia Chip Smuggling Ring Exposes Semiconductor Black Market</summary>
+  </entry>
   <entry>
     <title>The Ghost of 2008: Why Technical Analysis Died in the AI Age: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/the-ghost-of-2008-why-technical-analysis-died-in" />
@@ -200,19 +214,5 @@
     <id>https://bullprintmedia.com/articles/the-maturity-wall-how-commercial-real-estate</id>
     <updated>2026-12-07T14:30:38Z</updated>
     <summary>The Maturity Wall: How Commercial Real Estate&amp;#x27;s Trillion-Dollar Refinancing Trap Will Trigger the Next Regional Bank Crisis: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</title>
-    <link href="https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-07-1418-ist" />
-    <id>https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-07-1418-ist</id>
-    <updated>2026-12-07T14:19:00Z</updated>
-    <summary>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</summary>
-  </entry>
-  <entry>
-    <title>Warren Buffett&#x27;s Final Warning on U.S. Tax Codes: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/warren-buffett" />
-    <id>https://bullprintmedia.com/articles/warren-buffett</id>
-    <updated>2026-12-07T12:33:06Z</updated>
-    <summary>Warren Buffett&amp;#x27;s Final Warning on U.S. Tax Codes: Institutional Market Breakdown</summary>
   </entry>
 </feed>
