@@ -3,7 +3,7 @@ title: "The Influence Corridor: Beijing’s Global Summit Grab: Institutional Ma
 slug: "the-influence-corridor-beijing’s-global-summit-g"
 description: "Comprehensive forensic analysis of The Influence Corridor: Beijing’s Global Summit Grab by The Bull Print."
 youtube_video_id: "hwSqtCPnSrU"
-date: "2026-10-24"
+date: "2026-12-09"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
