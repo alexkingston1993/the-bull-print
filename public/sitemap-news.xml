@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/single-stock-etf-volatility-traps-retail-traders</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T03:51:36Z</news:publication_date>
+      <news:title>Single-Stock ETF Volatility Traps Retail Traders</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/the--300b-pivot-market-fallout-after-the-oracle</loc>
     <news:news>
       <news:publication>
@@ -318,17 +329,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T00:23:59Z</news:publication_date>
       <news:title>Nvidia 10-Q Delay Panic</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/the-tri-power-summit-the-death-of-dollar-hegemon</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T22:44:17Z</news:publication_date>
-      <news:title>The Tri-Power Summit: The Death of Dollar Hegemony?: Institutional Market Breakdown</news:title>
     </news:news>
   </url>
 </urlset>
