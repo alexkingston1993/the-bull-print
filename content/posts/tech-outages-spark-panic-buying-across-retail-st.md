@@ -3,7 +3,7 @@ title: "Tech Outages Spark Panic-Buying Across Retail Stores: Institutional Mark
 slug: "tech-outages-spark-panic-buying-across-retail-st"
 description: "Comprehensive forensic analysis of Tech Outages Spark Panic-Buying Across Retail Stores by The Bull Print."
 youtube_video_id: "QHlbgV8ijSI"
-date: "2026-10-24"
+date: "2026-12-09"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---

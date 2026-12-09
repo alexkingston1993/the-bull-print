@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-09T14:30:35Z</updated>
+  <updated>2026-12-09T16:40:38Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Tech Outages Spark Panic-Buying Across Retail Stores: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/tech-outages-spark-panic-buying-across-retail-st" />
+    <id>https://bullprintmedia.com/articles/tech-outages-spark-panic-buying-across-retail-st</id>
+    <updated>2026-12-09T16:40:38Z</updated>
+    <summary>Tech Outages Spark Panic-Buying Across Retail Stores: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>The AI Chip Cartel: How Nvidia&#x27;s Silicon Monopoly Controls Global Markets: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/the-ai-chip-cartel-how-nvidia" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/the-inheritance-trap-legal-nightmares-of-family</id>
     <updated>2026-12-08T10:55:52Z</updated>
     <summary>The Inheritance Trap: Legal Nightmares of Family Houses: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</title>
-    <link href="https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-08-0852-ist" />
-    <id>https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-08-0852-ist</id>
-    <updated>2026-12-08T09:32:31Z</updated>
-    <summary>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</summary>
   </entry>
 </feed>
