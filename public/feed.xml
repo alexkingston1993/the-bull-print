@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-09T03:06:14Z</updated>
+  <updated>2026-12-09T04:24:06Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Single-Stock ETF Volatility Traps Retail Traders</title>
+    <link href="https://bullprintmedia.com/articles/single-stock-etf-volatility-traps-retail-traders" />
+    <id>https://bullprintmedia.com/articles/single-stock-etf-volatility-traps-retail-traders</id>
+    <updated>2026-12-09T03:51:36Z</updated>
+    <summary>Single-Stock ETF Volatility Traps Retail Traders</summary>
+  </entry>
   <entry>
     <title>The $300B Pivot: Market Fallout After the Oracle’s Death: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/the--300b-pivot-market-fallout-after-the-oracle" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/nvidia-10-q-delay-panic</id>
     <updated>2026-12-08T00:23:59Z</updated>
     <summary>Nvidia 10-Q Delay Panic</summary>
-  </entry>
-  <entry>
-    <title>The Tri-Power Summit: The Death of Dollar Hegemony?: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/the-tri-power-summit-the-death-of-dollar-hegemon" />
-    <id>https://bullprintmedia.com/articles/the-tri-power-summit-the-death-of-dollar-hegemon</id>
-    <updated>2026-12-07T22:44:17Z</updated>
-    <summary>The Tri-Power Summit: The Death of Dollar Hegemony?: Institutional Market Breakdown</summary>
   </entry>
 </feed>
