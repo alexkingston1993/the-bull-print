@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-09T06:58:37Z</updated>
+  <updated>2026-12-09T08:27:09Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>The $4 Trillion De-Dollarization Pivot: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/the--4-trillion-de-dollarization-pivot" />
+    <id>https://bullprintmedia.com/articles/the--4-trillion-de-dollarization-pivot</id>
+    <updated>2026-12-09T08:27:09Z</updated>
+    <summary>The $4 Trillion De-Dollarization Pivot: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>Taiwan Strait Tension Spikes Maritime Insurance Premiums: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/taiwan-strait-tension-spikes-maritime-insurance" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/big-foreign-banks-sell-3200-cr-before-the-bell-the-ultima-2026-12-08-0428-ist</id>
     <updated>2026-12-08T04:29:01Z</updated>
     <summary>Big Foreign Banks Sell ₹3,200 Cr Before the Bell: The Ultimate Beginner Market Guide</summary>
-  </entry>
-  <entry>
-    <title>The Logistics Synergy Collapse: Why the Tesla-SpaceX Split Matters</title>
-    <link href="https://bullprintmedia.com/articles/the-logistics-synergy-collapse-why-the-tesla-spa" />
-    <id>https://bullprintmedia.com/articles/the-logistics-synergy-collapse-why-the-tesla-spa</id>
-    <updated>2026-12-08T04:11:40Z</updated>
-    <summary>The Logistics Synergy Collapse: Why the Tesla-SpaceX Split Matters</summary>
   </entry>
 </feed>

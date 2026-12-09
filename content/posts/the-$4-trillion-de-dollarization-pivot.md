@@ -3,7 +3,7 @@ title: "The $4 Trillion De-Dollarization Pivot: Institutional Market Breakdown"
 slug: "the-$4-trillion-de-dollarization-pivot"
 description: "Comprehensive forensic analysis of The $4 Trillion De-Dollarization Pivot by The Bull Print."
 youtube_video_id: "B4uURIuSs5g"
-date: "2026-10-24"
+date: "2026-12-09"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---

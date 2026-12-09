@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/the--4-trillion-de-dollarization-pivot</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:27:09Z</news:publication_date>
+      <news:title>The $4 Trillion De-Dollarization Pivot: Institutional Market Breakdown</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/taiwan-strait-tension-spikes-maritime-insurance</loc>
     <news:news>
       <news:publication>
@@ -318,17 +329,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T04:29:01Z</news:publication_date>
       <news:title>Big Foreign Banks Sell ₹3,200 Cr Before the Bell: The Ultimate Beginner Market Guide</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/the-logistics-synergy-collapse-why-the-tesla-spa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T04:11:40Z</news:publication_date>
-      <news:title>The Logistics Synergy Collapse: Why the Tesla-SpaceX Split Matters</news:title>
     </news:news>
   </url>
 </urlset>
