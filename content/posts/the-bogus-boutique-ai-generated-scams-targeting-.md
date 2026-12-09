@@ -3,7 +3,7 @@ title: "The Bogus Boutique: AI-Generated Scams Targeting Shoppers: Institutional
 slug: "the-bogus-boutique-ai-generated-scams-targeting-"
 description: "Comprehensive forensic analysis of The Bogus Boutique: AI-Generated Scams Targeting Shoppers by The Bull Print."
 youtube_video_id: "5r2dBQ2_3VI"
-date: "2026-10-24"
+date: "2026-12-09"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
