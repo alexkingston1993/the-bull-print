@@ -3,7 +3,7 @@ title: "Surging Oil Prices Trap Global Supply: Institutional Market Breakdown"
 slug: "surging-oil-prices-trap-global-supply"
 description: "Comprehensive forensic analysis of Surging Oil Prices Trap Global Supply by The Bull Print."
 youtube_video_id: "STaYFYgUTbI"
-date: "2026-10-24"
+date: "2026-12-09"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
