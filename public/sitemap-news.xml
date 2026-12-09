@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/the-3-trillion-handover-how-chinas-wealth-succ</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T02:19:48Z</news:publication_date>
+      <news:title>The $3 Trillion Handover: How China’s Wealth Succession Will Break Markets</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bullprintmedia.com/articles/doj-chip-smuggling-bust-the-shadow-trade-for-nvi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T00:31:07Z</news:publication_date>
+      <news:title>DOJ Chip Smuggling Bust: The Shadow Trade for Nvidia Silicon</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/the-influence-corridor-beijings-global-summit-g</loc>
     <news:news>
       <news:publication>
@@ -307,28 +329,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T20:33:41Z</news:publication_date>
       <news:title>The Senate Grilling: Nvidia, Jensen Huang, and Washington&#x27;s AI Cartel: Institutional Market Breakdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/the-silicon-curtain-how-trump--xi--and-putin-res</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T16:40:20Z</news:publication_date>
-      <news:title>The Silicon Curtain: How Trump, Xi, and Putin Reshape AI: Institutional Market Breakdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/the-maturity-wall-how-commercial-real-estate</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:30:38Z</news:publication_date>
-      <news:title>The Maturity Wall: How Commercial Real Estate&#x27;s Trillion-Dollar Refinancing Trap Will Trigger the Next Regional Bank Crisis: Institutional Market Breakdown</news:title>
     </news:news>
   </url>
 </urlset>
