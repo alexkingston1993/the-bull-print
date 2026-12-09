@@ -1,14 +1,14 @@
 {
   "provider": "vercel-edge-cron",
-  "session": "mid_day",
-  "timestamp": "2026-12-09T09:32:18.754Z",
+  "session": "market_close",
+  "timestamp": "2026-12-09T15:31:12.714Z",
   "crypto_sync": {
     "status": "SUCCESS",
     "source": "Binance Official 24hr Ticker",
     "pairs_updated": 243,
-    "btc_usd": 48273.63,
-    "eth_usd": 1439.13,
-    "sol_usd": 60.2
+    "btc_usd": 50753.14,
+    "eth_usd": 1528.03,
+    "sol_usd": 62.64
   },
   "stocks_sync": {
     "status": "SUCCESS",
@@ -16,41 +16,41 @@
     "sample": [
       {
         "symbol": "RELIANCE",
-        "cmp": "₹ 1,312.10",
-        "cmp_num": 1312.1,
-        "chg": -1.13
+        "cmp": "₹ 1,324.90",
+        "cmp_num": 1324.9,
+        "chg": -0.17
       },
       {
         "symbol": "TCS",
-        "cmp": "₹ 2,720.00",
-        "cmp_num": 2720,
-        "chg": 1.98
+        "cmp": "₹ 2,693.00",
+        "cmp_num": 2693,
+        "chg": 0.97
       },
       {
         "symbol": "HDFCBANK",
-        "cmp": "₹ 867.65",
-        "cmp_num": 867.65,
-        "chg": -0.37
+        "cmp": "₹ 866.50",
+        "cmp_num": 866.5,
+        "chg": -0.51
       },
       {
         "symbol": "BHARTIARTL",
-        "cmp": "₹ 2,013.30",
-        "cmp_num": 2013.3,
-        "chg": -1.01
+        "cmp": "₹ 2,030.90",
+        "cmp_num": 2030.9,
+        "chg": -0.14
       },
       {
         "symbol": "ICICIBANK",
-        "cmp": "₹ 1,660.70",
-        "cmp_num": 1660.7,
-        "chg": -0.35
+        "cmp": "₹ 1,665.30",
+        "cmp_num": 1665.3,
+        "chg": -0.07
       }
     ]
   },
   "articles_audit": {
     "status": "WARNING",
-    "total_articles": 52,
+    "total_articles": 53,
     "missing_thumbnails": 5,
-    "sample_thumbnail": "/brand_assets/opengraph_social_card_1200x630.webp"
+    "sample_thumbnail": "/assets/editorial/the-ai-chip-cartel-how-nvidias-silicon-monopoly.webp"
   },
   "seo_audit": {
     "status": "EXCELLENT",
@@ -66,5 +66,5 @@
   "github_sync": {
     "status": "SKIPPED"
   },
-  "duration_ms": 2135
+  "duration_ms": 2970
 }
