@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-09T10:55:53Z</updated>
+  <updated>2026-12-09T12:33:24Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>The Asian Trade-Wall: Secret Tariffs on Global Tankers: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/the-asian-trade-wall-secret-tariffs-on-global-ta" />
+    <id>https://bullprintmedia.com/articles/the-asian-trade-wall-secret-tariffs-on-global-ta</id>
+    <updated>2026-12-09T12:33:24Z</updated>
+    <summary>The Asian Trade-Wall: Secret Tariffs on Global Tankers: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>The Bogus Boutique: AI-Generated Scams Targeting Shoppers: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/the-bogus-boutique-ai-generated-scams-targeting" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/top-chinese-golf-resorts-shut-in-crackdown</id>
     <updated>2026-12-08T06:58:24Z</updated>
     <summary>Top Chinese Golf Resorts Shut In Crackdown: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</title>
-    <link href="https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-08-0626-ist" />
-    <id>https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-08-0626-ist</id>
-    <updated>2026-12-08T06:27:20Z</updated>
-    <summary>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</summary>
   </entry>
 </feed>

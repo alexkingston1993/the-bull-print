@@ -3,7 +3,7 @@ title: "The Asian Trade-Wall: Secret Tariffs on Global Tankers: Institutional Ma
 slug: "the-asian-trade-wall-secret-tariffs-on-global-ta"
 description: "Comprehensive forensic analysis of The Asian Trade-Wall: Secret Tariffs on Global Tankers by The Bull Print."
 youtube_video_id: "egV2ImnDzGs"
-date: "2026-10-24"
+date: "2026-12-09"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
