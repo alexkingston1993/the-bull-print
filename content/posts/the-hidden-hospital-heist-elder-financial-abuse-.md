@@ -3,7 +3,7 @@ title: "The Hidden Hospital Heist: Elder Financial Abuse Epidemic: Institutional
 slug: "the-hidden-hospital-heist-elder-financial-abuse-"
 description: "Comprehensive forensic analysis of The Hidden Hospital Heist: Elder Financial Abuse Epidemic by The Bull Print."
 youtube_video_id: "tgJMwyUTYdI"
-date: "2026-10-24"
+date: "2026-12-09"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---

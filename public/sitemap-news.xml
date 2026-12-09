@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/the-hidden-hospital-heist-elder-financial-abuse</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T04:57:28Z</news:publication_date>
+      <news:title>The Hidden Hospital Heist: Elder Financial Abuse Epidemic: Institutional Market Breakdown</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bullprintmedia.com/articles/foundation-ceo-ousted-after-secret-loan-dispute</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T04:52:19Z</news:publication_date>
+      <news:title>Foundation CEO Ousted After Secret Loan Dispute</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/single-stock-etf-volatility-traps-retail-traders</loc>
     <news:news>
       <news:publication>
@@ -307,28 +329,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T02:30:52Z</news:publication_date>
       <news:title>CoreWeave Valuation Slide Unmasks Neocloud Credit Strain</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/the-warren-buffett-succession-how-berkshire</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T00:26:24Z</news:publication_date>
-      <news:title>The Warren Buffett Succession: How Berkshire&#x27;s Empire Navigates Post-Sage Reality: Institutional Market Breakdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/nvidia-10-q-delay-panic</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T00:23:59Z</news:publication_date>
-      <news:title>Nvidia 10-Q Delay Panic</news:title>
     </news:news>
   </url>
 </urlset>

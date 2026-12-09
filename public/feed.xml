@@ -2,9 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-09T04:24:06Z</updated>
+  <updated>2026-12-09T04:57:28Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>The Hidden Hospital Heist: Elder Financial Abuse Epidemic: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/the-hidden-hospital-heist-elder-financial-abuse" />
+    <id>https://bullprintmedia.com/articles/the-hidden-hospital-heist-elder-financial-abuse</id>
+    <updated>2026-12-09T04:57:28Z</updated>
+    <summary>The Hidden Hospital Heist: Elder Financial Abuse Epidemic: Institutional Market Breakdown</summary>
+  </entry>
+  <entry>
+    <title>Foundation CEO Ousted After Secret Loan Dispute</title>
+    <link href="https://bullprintmedia.com/articles/foundation-ceo-ousted-after-secret-loan-dispute" />
+    <id>https://bullprintmedia.com/articles/foundation-ceo-ousted-after-secret-loan-dispute</id>
+    <updated>2026-12-09T04:52:19Z</updated>
+    <summary>Foundation CEO Ousted After Secret Loan Dispute</summary>
+  </entry>
   <entry>
     <title>Single-Stock ETF Volatility Traps Retail Traders</title>
     <link href="https://bullprintmedia.com/articles/single-stock-etf-volatility-traps-retail-traders" />
@@ -200,19 +214,5 @@
     <id>https://bullprintmedia.com/articles/coreweave-valuation-slide-unmasks-neocloud-credi</id>
     <updated>2026-12-08T02:30:52Z</updated>
     <summary>CoreWeave Valuation Slide Unmasks Neocloud Credit Strain</summary>
-  </entry>
-  <entry>
-    <title>The Warren Buffett Succession: How Berkshire&#x27;s Empire Navigates Post-Sage Reality: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/the-warren-buffett-succession-how-berkshire" />
-    <id>https://bullprintmedia.com/articles/the-warren-buffett-succession-how-berkshire</id>
-    <updated>2026-12-08T00:26:24Z</updated>
-    <summary>The Warren Buffett Succession: How Berkshire&amp;#x27;s Empire Navigates Post-Sage Reality: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>Nvidia 10-Q Delay Panic</title>
-    <link href="https://bullprintmedia.com/articles/nvidia-10-q-delay-panic" />
-    <id>https://bullprintmedia.com/articles/nvidia-10-q-delay-panic</id>
-    <updated>2026-12-08T00:23:59Z</updated>
-    <summary>Nvidia 10-Q Delay Panic</summary>
   </entry>
 </feed>
