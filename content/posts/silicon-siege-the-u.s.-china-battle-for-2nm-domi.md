@@ -3,7 +3,7 @@ title: "Silicon Siege: The U.S.-China Battle for 2nm Dominance: Institutional Ma
 slug: "silicon-siege-the-u.s.-china-battle-for-2nm-domi"
 description: "Comprehensive forensic analysis of Silicon Siege: The U.S.-China Battle for 2nm Dominance by The Bull Print."
 youtube_video_id: "iifP_c1lSVA"
-date: "2026-10-24"
+date: "2026-12-10"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---

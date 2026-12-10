@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-10T20:33:56Z</updated>
+  <updated>2026-12-10T22:44:13Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Silicon Siege: The U.S.-China Battle for 2nm Dominance: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/silicon-siege-the-u-s--china-battle-for-2nm-domi" />
+    <id>https://bullprintmedia.com/articles/silicon-siege-the-u-s--china-battle-for-2nm-domi</id>
+    <updated>2026-12-10T22:44:13Z</updated>
+    <summary>Silicon Siege: The U.S.-China Battle for 2nm Dominance: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>Salesforce AI Turmoil: The Software Margin Erosion: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/salesforce-ai-turmoil-the-software-margin-erosio" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/the-asian-trade-wall-secret-tariffs-on-global-ta</id>
     <updated>2026-12-09T12:33:24Z</updated>
     <summary>The Asian Trade-Wall: Secret Tariffs on Global Tankers: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>The Bogus Boutique: AI-Generated Scams Targeting Shoppers: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/the-bogus-boutique-ai-generated-scams-targeting" />
-    <id>https://bullprintmedia.com/articles/the-bogus-boutique-ai-generated-scams-targeting</id>
-    <updated>2026-12-09T10:55:53Z</updated>
-    <summary>The Bogus Boutique: AI-Generated Scams Targeting Shoppers: Institutional Market Breakdown</summary>
   </entry>
 </feed>
