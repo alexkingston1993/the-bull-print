@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/social-security-age-62-warning-locks-in-45--life</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T00:26:18Z</news:publication_date>
+      <news:title>Social Security Age 62 Warning Locks in 45% Lifetime Benefit Cut: Institutional Market Breakdown</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bullprintmedia.com/articles/fed-rate-hike-triggers-doubleline-credit-warning</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T00:24:10Z</news:publication_date>
+      <news:title>Fed Rate Hike Triggers DoubleLine Credit Warning</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/surging-oil-prices-trap-global-supply</loc>
     <news:news>
       <news:publication>
@@ -307,28 +329,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T19:15:00Z</news:publication_date>
       <news:title>The Great Exit: Why the Smart Money is Quietly Dumping the S&amp;P 500: Institutional Market Breakdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/the-openai-ipo-delay-why-private-credit-is-freez</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T16:40:36Z</news:publication_date>
-      <news:title>The OpenAI IPO Delay: Why Private Credit is Freezing: Institutional Market Breakdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/the-omaha-void-after-the-oracle</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:30:25Z</news:publication_date>
-      <news:title>The Omaha Void: After the Oracle: Institutional Market Breakdown</news:title>
     </news:news>
   </url>
 </urlset>

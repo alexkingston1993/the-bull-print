@@ -3,7 +3,7 @@ title: "Social Security Age 62 Warning Locks in 45% Lifetime Benefit Cut: Instit
 slug: "social-security-age-62-warning-locks-in-45%-life"
 description: "Comprehensive forensic analysis of Social Security Age 62 Warning Locks in 45% Lifetime Benefit Cut by The Bull Print."
 youtube_video_id: "jqi6GJRksW4"
-date: "2026-10-24"
+date: "2026-12-10"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---

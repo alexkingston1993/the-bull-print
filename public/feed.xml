@@ -2,9 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-09T22:44:27Z</updated>
+  <updated>2026-12-10T00:26:19Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Social Security Age 62 Warning Locks in 45% Lifetime Benefit Cut: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/social-security-age-62-warning-locks-in-45--life" />
+    <id>https://bullprintmedia.com/articles/social-security-age-62-warning-locks-in-45--life</id>
+    <updated>2026-12-10T00:26:18Z</updated>
+    <summary>Social Security Age 62 Warning Locks in 45% Lifetime Benefit Cut: Institutional Market Breakdown</summary>
+  </entry>
+  <entry>
+    <title>Fed Rate Hike Triggers DoubleLine Credit Warning</title>
+    <link href="https://bullprintmedia.com/articles/fed-rate-hike-triggers-doubleline-credit-warning" />
+    <id>https://bullprintmedia.com/articles/fed-rate-hike-triggers-doubleline-credit-warning</id>
+    <updated>2026-12-10T00:24:10Z</updated>
+    <summary>Fed Rate Hike Triggers DoubleLine Credit Warning</summary>
+  </entry>
   <entry>
     <title>Surging Oil Prices Trap Global Supply: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/surging-oil-prices-trap-global-supply" />
@@ -200,19 +214,5 @@
     <id>https://bullprintmedia.com/articles/the-great-exit-why-the-smart-money-is-quietly-du</id>
     <updated>2026-12-08T19:15:00Z</updated>
     <summary>The Great Exit: Why the Smart Money is Quietly Dumping the S&amp;amp;P 500: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>The OpenAI IPO Delay: Why Private Credit is Freezing: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/the-openai-ipo-delay-why-private-credit-is-freez" />
-    <id>https://bullprintmedia.com/articles/the-openai-ipo-delay-why-private-credit-is-freez</id>
-    <updated>2026-12-08T16:40:36Z</updated>
-    <summary>The OpenAI IPO Delay: Why Private Credit is Freezing: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>The Omaha Void: After the Oracle: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/the-omaha-void-after-the-oracle" />
-    <id>https://bullprintmedia.com/articles/the-omaha-void-after-the-oracle</id>
-    <updated>2026-12-08T14:30:25Z</updated>
-    <summary>The Omaha Void: After the Oracle: Institutional Market Breakdown</summary>
   </entry>
 </feed>
