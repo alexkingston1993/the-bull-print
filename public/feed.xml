@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-10T10:10:45Z</updated>
+  <updated>2026-12-10T10:55:51Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Silver Crashes ₹56,000 &amp; Gold Drops: Why Big Banks Are Shaking Out Everyday Investors</title>
+    <link href="https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-12-03-1251-ist" />
+    <id>https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-12-03-1251-ist</id>
+    <updated>2026-12-10T10:55:50Z</updated>
+    <summary>Silver Crashes ₹56,000 &amp;amp; Gold Drops: Why Big Banks Are Shaking Out Everyday Investors</summary>
+  </entry>
   <entry>
     <title>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</title>
     <link href="https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-10-0852-ist" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/foundation-ceo-ousted-after-secret-loan-dispute</id>
     <updated>2026-12-09T04:52:19Z</updated>
     <summary>Foundation CEO Ousted After Secret Loan Dispute</summary>
-  </entry>
-  <entry>
-    <title>Single-Stock ETF Volatility Traps Retail Traders</title>
-    <link href="https://bullprintmedia.com/articles/single-stock-etf-volatility-traps-retail-traders" />
-    <id>https://bullprintmedia.com/articles/single-stock-etf-volatility-traps-retail-traders</id>
-    <updated>2026-12-09T03:51:36Z</updated>
-    <summary>Single-Stock ETF Volatility Traps Retail Traders</summary>
   </entry>
 </feed>
