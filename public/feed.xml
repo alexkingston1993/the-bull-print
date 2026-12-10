@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-10T19:15:42Z</updated>
+  <updated>2026-12-10T20:33:56Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Salesforce AI Turmoil: The Software Margin Erosion: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/salesforce-ai-turmoil-the-software-margin-erosio" />
+    <id>https://bullprintmedia.com/articles/salesforce-ai-turmoil-the-software-margin-erosio</id>
+    <updated>2026-12-10T20:33:55Z</updated>
+    <summary>Salesforce AI Turmoil: The Software Margin Erosion: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>Silver Crashes ₹56,000 &amp; Gold Drops: Why Big Banks Are Shaking Out Everyday Investors. Strictly educational market study. Follow The Bull Print for daily market updates made simple.</title>
     <link href="https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-11-13-1324-ist" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/the-bogus-boutique-ai-generated-scams-targeting</id>
     <updated>2026-12-09T10:55:53Z</updated>
     <summary>The Bogus Boutique: AI-Generated Scams Targeting Shoppers: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</title>
-    <link href="https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-09-0852-ist" />
-    <id>https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-09-0852-ist</id>
-    <updated>2026-12-09T08:53:22Z</updated>
-    <summary>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</summary>
   </entry>
 </feed>

@@ -3,7 +3,7 @@ title: "Salesforce AI Turmoil: The Software Margin Erosion: Institutional Market
 slug: "salesforce-ai-turmoil-the-software-margin-erosio"
 description: "Comprehensive forensic analysis of Salesforce AI Turmoil: The Software Margin Erosion by The Bull Print."
 youtube_video_id: "GOzzUWa97sM"
-date: "2026-10-24"
+date: "2026-12-10"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
