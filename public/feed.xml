@@ -2,22 +2,29 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-10T00:26:19Z</updated>
+  <updated>2026-12-10T02:48:12Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Energy Bill Law Sparks Consumer Pipeline Costs</title>
+    <link href="https://bullprintmedia.com/articles/energy-bill-law-sparks-consumer-pipeline-costs" />
+    <id>https://bullprintmedia.com/articles/energy-bill-law-sparks-consumer-pipeline-costs</id>
+    <updated>2026-12-10T00:38:33Z</updated>
+    <summary>Energy Bill Law Sparks Consumer Pipeline Costs</summary>
+  </entry>
+  <entry>
+    <title>Broadcom Chip Revenue Doubling Masks Fab Bottlenecks</title>
+    <link href="https://bullprintmedia.com/articles/fed-rate-hike-triggers-doubleline-credit-warning" />
+    <id>https://bullprintmedia.com/articles/fed-rate-hike-triggers-doubleline-credit-warning</id>
+    <updated>2026-12-10T00:31:48Z</updated>
+    <summary>Broadcom Chip Revenue Doubling Masks Fab Bottlenecks</summary>
+  </entry>
   <entry>
     <title>Social Security Age 62 Warning Locks in 45% Lifetime Benefit Cut: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/social-security-age-62-warning-locks-in-45--life" />
     <id>https://bullprintmedia.com/articles/social-security-age-62-warning-locks-in-45--life</id>
     <updated>2026-12-10T00:26:18Z</updated>
     <summary>Social Security Age 62 Warning Locks in 45% Lifetime Benefit Cut: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>Fed Rate Hike Triggers DoubleLine Credit Warning</title>
-    <link href="https://bullprintmedia.com/articles/fed-rate-hike-triggers-doubleline-credit-warning" />
-    <id>https://bullprintmedia.com/articles/fed-rate-hike-triggers-doubleline-credit-warning</id>
-    <updated>2026-12-10T00:24:10Z</updated>
-    <summary>Fed Rate Hike Triggers DoubleLine Credit Warning</summary>
   </entry>
   <entry>
     <title>Surging Oil Prices Trap Global Supply: Institutional Market Breakdown</title>
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/the-industrial-exodus-why-europes-energy-supply</id>
     <updated>2026-12-08T20:33:41Z</updated>
     <summary>The Industrial Exodus: Why Europe’s Energy Supply Is Snapping: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>The Great Exit: Why the Smart Money is Quietly Dumping the S&amp;P 500: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/the-great-exit-why-the-smart-money-is-quietly-du" />
-    <id>https://bullprintmedia.com/articles/the-great-exit-why-the-smart-money-is-quietly-du</id>
-    <updated>2026-12-08T19:15:00Z</updated>
-    <summary>The Great Exit: Why the Smart Money is Quietly Dumping the S&amp;amp;P 500: Institutional Market Breakdown</summary>
   </entry>
 </feed>
