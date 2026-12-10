@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/the--2-trillion-whiplash-nvidias-etf-chaos</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:06:11Z</news:publication_date>
+      <news:title>The $2 Trillion Whiplash: Nvidia’s ETF Chaos: Institutional Market Breakdown</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/energy-bill-law-sparks-consumer-pipeline-costs</loc>
     <news:news>
       <news:publication>
@@ -318,17 +329,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T22:44:09Z</news:publication_date>
       <news:title>The Ghost of 2008: Why Technical Analysis Died in the AI Age: Institutional Market Breakdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/the-industrial-exodus-why-europes-energy-supply</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T20:33:41Z</news:publication_date>
-      <news:title>The Industrial Exodus: Why Europe’s Energy Supply Is Snapping: Institutional Market Breakdown</news:title>
     </news:news>
   </url>
 </urlset>

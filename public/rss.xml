@@ -5,9 +5,17 @@
     <link>https://bullprintmedia.com</link>
     <description>Institutional Indian equity research, crypto tax audits, and macro intelligence.</description>
     <language>en-in</language>
-    <lastBuildDate>Thu, 10 Dec 2026 02:48:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:06:11 +0000</lastBuildDate>
     <atom:link href="https://bullprintmedia.com/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>The $2 Trillion Whiplash: Nvidia’s ETF Chaos: Institutional Market Breakdown</title>
+      <link>https://bullprintmedia.com/articles/the--2-trillion-whiplash-nvidias-etf-chaos</link>
+      <guid isPermaLink="true">https://bullprintmedia.com/articles/the--2-trillion-whiplash-nvidias-etf-chaos</guid>
+      <pubDate>Thu, 10 Dec 2026 03:06:11 +0000</pubDate>
+      <description>The $2 Trillion Whiplash: Nvidia’s ETF Chaos: Institutional Market Breakdown</description>
+      <enclosure url="https://bullprintmedia.com/brand_assets/opengraph_social_card_1200x630.webp" type="image/webp" length="50000" />
+    </item>
     <item>
       <title>Energy Bill Law Sparks Consumer Pipeline Costs</title>
       <link>https://bullprintmedia.com/articles/energy-bill-law-sparks-consumer-pipeline-costs</link>
@@ -238,14 +246,6 @@
       <guid isPermaLink="true">https://bullprintmedia.com/articles/the-ghost-of-2008-why-technical-analysis-died-in</guid>
       <pubDate>Tue, 08 Dec 2026 22:44:09 +0000</pubDate>
       <description>The Ghost of 2008: Why Technical Analysis Died in the AI Age: Institutional Market Breakdown</description>
-      <enclosure url="https://bullprintmedia.com/brand_assets/opengraph_social_card_1200x630.webp" type="image/webp" length="50000" />
-    </item>
-    <item>
-      <title>The Industrial Exodus: Why Europe’s Energy Supply Is Snapping: Institutional Market Breakdown</title>
-      <link>https://bullprintmedia.com/articles/the-industrial-exodus-why-europes-energy-supply</link>
-      <guid isPermaLink="true">https://bullprintmedia.com/articles/the-industrial-exodus-why-europes-energy-supply</guid>
-      <pubDate>Tue, 08 Dec 2026 20:33:41 +0000</pubDate>
-      <description>The Industrial Exodus: Why Europe’s Energy Supply Is Snapping: Institutional Market Breakdown</description>
       <enclosure url="https://bullprintmedia.com/brand_assets/opengraph_social_card_1200x630.webp" type="image/webp" length="50000" />
     </item>
   </channel>

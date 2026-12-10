@@ -3,7 +3,7 @@ title: "The $2 Trillion Whiplash: Nvidia’s ETF Chaos: Institutional Market Bre
 slug: "the-$2-trillion-whiplash-nvidia’s-etf-chaos"
 description: "Comprehensive forensic analysis of The $2 Trillion Whiplash: Nvidia’s ETF Chaos by The Bull Print."
 youtube_video_id: "PGywspvXEB8"
-date: "2026-10-24"
+date: "2026-12-10"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
