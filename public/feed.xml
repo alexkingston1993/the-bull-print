@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-10T10:55:51Z</updated>
+  <updated>2026-12-10T12:33:22Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>The Logistics Synergy Collapse: Why the Tesla-SpaceX Split Matters: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/the-logistics-synergy-collapse-why-the-tesla-spa" />
+    <id>https://bullprintmedia.com/articles/the-logistics-synergy-collapse-why-the-tesla-spa</id>
+    <updated>2026-12-10T12:33:22Z</updated>
+    <summary>The Logistics Synergy Collapse: Why the Tesla-SpaceX Split Matters: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>Silver Crashes ₹56,000 &amp; Gold Drops: Why Big Banks Are Shaking Out Everyday Investors</title>
     <link href="https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-12-03-1251-ist" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/the-hidden-hospital-heist-elder-financial-abuse</id>
     <updated>2026-12-09T04:57:28Z</updated>
     <summary>The Hidden Hospital Heist: Elder Financial Abuse Epidemic: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>Foundation CEO Ousted After Secret Loan Dispute</title>
-    <link href="https://bullprintmedia.com/articles/foundation-ceo-ousted-after-secret-loan-dispute" />
-    <id>https://bullprintmedia.com/articles/foundation-ceo-ousted-after-secret-loan-dispute</id>
-    <updated>2026-12-09T04:52:19Z</updated>
-    <summary>Foundation CEO Ousted After Secret Loan Dispute</summary>
   </entry>
 </feed>
