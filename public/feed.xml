@@ -2,9 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-10T03:06:11Z</updated>
+  <updated>2026-12-10T04:57:30Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Silver Crashes ₹56,000 &amp; Gold Drops: Why Big Banks Are Shaking Out Everyday Investors</title>
+    <link href="https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-11-05-1328-ist" />
+    <id>https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-11-05-1328-ist</id>
+    <updated>2026-12-10T04:57:29Z</updated>
+    <summary>Silver Crashes ₹56,000 &amp;amp; Gold Drops: Why Big Banks Are Shaking Out Everyday Investors</summary>
+  </entry>
+  <entry>
+    <title>Big Foreign Banks Sell ₹3,200 Cr Before the Bell: The Ultimate Beginner Market Guide</title>
+    <link href="https://bullprintmedia.com/articles/big-foreign-banks-sell-3200-cr-before-the-bell-the-ultima-2026-12-10-0428-ist" />
+    <id>https://bullprintmedia.com/articles/big-foreign-banks-sell-3200-cr-before-the-bell-the-ultima-2026-12-10-0428-ist</id>
+    <updated>2026-12-10T04:29:28Z</updated>
+    <summary>Big Foreign Banks Sell ₹3,200 Cr Before the Bell: The Ultimate Beginner Market Guide</summary>
+  </entry>
   <entry>
     <title>The $2 Trillion Whiplash: Nvidia’s ETF Chaos: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/the--2-trillion-whiplash-nvidias-etf-chaos" />
@@ -200,19 +214,5 @@
     <id>https://bullprintmedia.com/articles/the-influence-corridor-beijings-global-summit-g</id>
     <updated>2026-12-09T00:26:04Z</updated>
     <summary>The Influence Corridor: Beijing’s Global Summit Grab: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>Nvidia Chip Smuggling Ring Exposes Semiconductor Black Market</title>
-    <link href="https://bullprintmedia.com/articles/nvidia-chip-smuggling-ring-exposes-semiconductor" />
-    <id>https://bullprintmedia.com/articles/nvidia-chip-smuggling-ring-exposes-semiconductor</id>
-    <updated>2026-12-09T00:23:24Z</updated>
-    <summary>Nvidia Chip Smuggling Ring Exposes Semiconductor Black Market</summary>
-  </entry>
-  <entry>
-    <title>The Ghost of 2008: Why Technical Analysis Died in the AI Age: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/the-ghost-of-2008-why-technical-analysis-died-in" />
-    <id>https://bullprintmedia.com/articles/the-ghost-of-2008-why-technical-analysis-died-in</id>
-    <updated>2026-12-08T22:44:09Z</updated>
-    <summary>The Ghost of 2008: Why Technical Analysis Died in the AI Age: Institutional Market Breakdown</summary>
   </entry>
 </feed>
