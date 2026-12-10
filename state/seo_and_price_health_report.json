@@ -1,14 +1,14 @@
 {
   "provider": "vercel-edge-cron",
-  "session": "market_close",
-  "timestamp": "2026-12-10T15:31:12.667Z",
+  "session": "overnight",
+  "timestamp": "2026-12-10T21:57:18.728Z",
   "crypto_sync": {
     "status": "SUCCESS",
     "source": "Binance Official 24hr Ticker",
     "pairs_updated": 243,
-    "btc_usd": 47427.46,
-    "eth_usd": 1451.66,
-    "sol_usd": 59.12
+    "btc_usd": 47361.27,
+    "eth_usd": 1460.42,
+    "sol_usd": 58.79
   },
   "stocks_sync": {
     "status": "SUCCESS",
@@ -48,9 +48,9 @@
   },
   "articles_audit": {
     "status": "WARNING",
-    "total_articles": 53,
+    "total_articles": 56,
     "missing_thumbnails": 5,
-    "sample_thumbnail": "/assets/editorial/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-10-24-1121-ist.webp"
+    "sample_thumbnail": "/brand_assets/opengraph_social_card_1200x630.webp"
   },
   "seo_audit": {
     "status": "EXCELLENT",
@@ -66,5 +66,5 @@
   "github_sync": {
     "status": "SKIPPED"
   },
-  "duration_ms": 2182
+  "duration_ms": 2421
 }
