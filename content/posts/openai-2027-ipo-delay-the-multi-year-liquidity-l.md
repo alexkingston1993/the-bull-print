@@ -3,7 +3,7 @@ title: "OpenAI 2027 IPO Delay: The Multi-Year Liquidity Lock-up: Institutional M
 slug: "openai-2027-ipo-delay-the-multi-year-liquidity-l"
 description: "Comprehensive forensic analysis of OpenAI 2027 IPO Delay: The Multi-Year Liquidity Lock-up by The Bull Print."
 youtube_video_id: "zHrV7pGdxaQ"
-date: "2026-10-24"
+date: "2026-12-11"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
