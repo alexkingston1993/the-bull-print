@@ -2,9 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-10T22:44:13Z</updated>
+  <updated>2026-12-11T00:26:59Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Silver Crashes ₹56,000 &amp; Gold Drops: Why Big Banks Are Shaking Out Everyday Investors</title>
+    <link href="https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-11-11-1257-ist" />
+    <id>https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-11-11-1257-ist</id>
+    <updated>2026-12-11T00:26:59Z</updated>
+    <summary>Silver Crashes ₹56,000 &amp;amp; Gold Drops: Why Big Banks Are Shaking Out Everyday Investors</summary>
+  </entry>
+  <entry>
+    <title>DoubleLine Warns of Classic Signs of Credit Deterioration</title>
+    <link href="https://bullprintmedia.com/articles/doubleline-warns-of-classic-signs-of-credit-dete" />
+    <id>https://bullprintmedia.com/articles/doubleline-warns-of-classic-signs-of-credit-dete</id>
+    <updated>2026-12-11T00:24:21Z</updated>
+    <summary>DoubleLine Warns of Classic Signs of Credit Deterioration</summary>
+  </entry>
   <entry>
     <title>Silicon Siege: The U.S.-China Battle for 2nm Dominance: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/silicon-siege-the-u-s--china-battle-for-2nm-domi" />
@@ -200,19 +214,5 @@
     <id>https://bullprintmedia.com/articles/the-ai-chip-cartel-how-nvidia</id>
     <updated>2026-12-09T14:30:35Z</updated>
     <summary>The AI Chip Cartel: How Nvidia&amp;#x27;s Silicon Monopoly Controls Global Markets: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</title>
-    <link href="https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-09-1420-ist" />
-    <id>https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-09-1420-ist</id>
-    <updated>2026-12-09T14:20:49Z</updated>
-    <summary>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</summary>
-  </entry>
-  <entry>
-    <title>The Asian Trade-Wall: Secret Tariffs on Global Tankers: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/the-asian-trade-wall-secret-tariffs-on-global-ta" />
-    <id>https://bullprintmedia.com/articles/the-asian-trade-wall-secret-tariffs-on-global-ta</id>
-    <updated>2026-12-09T12:33:24Z</updated>
-    <summary>The Asian Trade-Wall: Secret Tariffs on Global Tankers: Institutional Market Breakdown</summary>
   </entry>
 </feed>
