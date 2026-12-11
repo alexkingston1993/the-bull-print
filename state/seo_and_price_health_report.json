@@ -1,14 +1,14 @@
 {
   "provider": "vercel-edge-cron",
-  "session": "overnight",
-  "timestamp": "2026-12-10T21:57:18.728Z",
+  "session": "market_open",
+  "timestamp": "2026-12-11T03:29:26.654Z",
   "crypto_sync": {
     "status": "SUCCESS",
     "source": "Binance Official 24hr Ticker",
-    "pairs_updated": 243,
-    "btc_usd": 47361.27,
-    "eth_usd": 1460.42,
-    "sol_usd": 58.79
+    "pairs_updated": 245,
+    "btc_usd": 46744.91,
+    "eth_usd": 1452.55,
+    "sol_usd": 58.04
   },
   "stocks_sync": {
     "status": "SUCCESS",
@@ -48,7 +48,7 @@
   },
   "articles_audit": {
     "status": "WARNING",
-    "total_articles": 56,
+    "total_articles": 60,
     "missing_thumbnails": 5,
     "sample_thumbnail": "/brand_assets/opengraph_social_card_1200x630.webp"
   },
@@ -66,5 +66,5 @@
   "github_sync": {
     "status": "SKIPPED"
   },
-  "duration_ms": 2421
+  "duration_ms": 2662
 }
