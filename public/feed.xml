@@ -2,9 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-11T00:26:59Z</updated>
+  <updated>2026-12-11T02:48:10Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>The Warsh Pivot: Decoding the Fed’s Next Sovereign Liquidity Crisis</title>
+    <link href="https://bullprintmedia.com/articles/the-warsh-pivot-decoding-the-feds-next-sovereig" />
+    <id>https://bullprintmedia.com/articles/the-warsh-pivot-decoding-the-feds-next-sovereig</id>
+    <updated>2026-12-11T02:25:18Z</updated>
+    <summary>The Warsh Pivot: Decoding the Fed’s Next Sovereign Liquidity Crisis</summary>
+  </entry>
+  <entry>
+    <title>The GME Dilution: Why GameStop Doubled Your Supply</title>
+    <link href="https://bullprintmedia.com/articles/the-gme-dilution-why-gamestop-doubled-your-suppl" />
+    <id>https://bullprintmedia.com/articles/the-gme-dilution-why-gamestop-doubled-your-suppl</id>
+    <updated>2026-12-11T00:32:00Z</updated>
+    <summary>The GME Dilution: Why GameStop Doubled Your Supply</summary>
+  </entry>
   <entry>
     <title>Silver Crashes ₹56,000 &amp; Gold Drops: Why Big Banks Are Shaking Out Everyday Investors</title>
     <link href="https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-11-11-1257-ist" />
@@ -200,19 +214,5 @@
     <id>https://bullprintmedia.com/articles/the--1-500-secret-forensics-of-a--2-4m-household</id>
     <updated>2026-12-09T19:15:39Z</updated>
     <summary>The $1,500 Secret: Forensics of a $2.4M Household Lie: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>Tech Outages Spark Panic-Buying Across Retail Stores: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/tech-outages-spark-panic-buying-across-retail-st" />
-    <id>https://bullprintmedia.com/articles/tech-outages-spark-panic-buying-across-retail-st</id>
-    <updated>2026-12-09T16:40:38Z</updated>
-    <summary>Tech Outages Spark Panic-Buying Across Retail Stores: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>The AI Chip Cartel: How Nvidia&#x27;s Silicon Monopoly Controls Global Markets: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/the-ai-chip-cartel-how-nvidia" />
-    <id>https://bullprintmedia.com/articles/the-ai-chip-cartel-how-nvidia</id>
-    <updated>2026-12-09T14:30:35Z</updated>
-    <summary>The AI Chip Cartel: How Nvidia&amp;#x27;s Silicon Monopoly Controls Global Markets: Institutional Market Breakdown</summary>
   </entry>
 </feed>
