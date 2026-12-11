@@ -3,7 +3,7 @@ title: "Online Shopping Scams Drain Retail Wallets: Institutional Market Breakdo
 slug: "online-shopping-scams-drain-retail-wallets"
 description: "Comprehensive forensic analysis of Online Shopping Scams Drain Retail Wallets by The Bull Print."
 youtube_video_id: "WNgS-2lm6Pc"
-date: "2026-10-24"
+date: "2026-12-11"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
