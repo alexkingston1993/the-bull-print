@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/robot-startup-cash-crunch-leaves-employees-high</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T08:27:14Z</news:publication_date>
+      <news:title>Robot Startup Cash Crunch Leaves Employees High and Dry: Institutional Market Breakdown</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-11-06-1311-ist</loc>
     <news:news>
       <news:publication>
@@ -318,17 +329,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T03:06:11Z</news:publication_date>
       <news:title>The $2 Trillion Whiplash: Nvidia’s ETF Chaos: Institutional Market Breakdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/energy-bill-law-sparks-consumer-pipeline-costs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T00:38:33Z</news:publication_date>
-      <news:title>Energy Bill Law Sparks Consumer Pipeline Costs</news:title>
     </news:news>
   </url>
 </urlset>

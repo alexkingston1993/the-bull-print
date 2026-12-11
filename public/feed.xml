@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-11T06:58:35Z</updated>
+  <updated>2026-12-11T08:27:15Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Robot Startup Cash Crunch Leaves Employees High and Dry: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/robot-startup-cash-crunch-leaves-employees-high" />
+    <id>https://bullprintmedia.com/articles/robot-startup-cash-crunch-leaves-employees-high</id>
+    <updated>2026-12-11T08:27:14Z</updated>
+    <summary>Robot Startup Cash Crunch Leaves Employees High and Dry: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>Silver Crashes ₹56,000 &amp; Gold Drops: Why Big Banks Are Shaking Out Everyday Investors</title>
     <link href="https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-11-06-1311-ist" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/the--2-trillion-whiplash-nvidias-etf-chaos</id>
     <updated>2026-12-10T03:06:11Z</updated>
     <summary>The $2 Trillion Whiplash: Nvidia’s ETF Chaos: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>Energy Bill Law Sparks Consumer Pipeline Costs</title>
-    <link href="https://bullprintmedia.com/articles/energy-bill-law-sparks-consumer-pipeline-costs" />
-    <id>https://bullprintmedia.com/articles/energy-bill-law-sparks-consumer-pipeline-costs</id>
-    <updated>2026-12-10T00:38:33Z</updated>
-    <summary>Energy Bill Law Sparks Consumer Pipeline Costs</summary>
   </entry>
 </feed>

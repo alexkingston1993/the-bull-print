@@ -3,7 +3,7 @@ title: "Robot Startup Cash Crunch Leaves Employees High and Dry: Institutional M
 slug: "robot-startup-cash-crunch-leaves-employees-high-"
 description: "Comprehensive forensic analysis of Robot Startup Cash Crunch Leaves Employees High and Dry by The Bull Print."
 youtube_video_id: "fsuCKta6YpQ"
-date: "2026-10-24"
+date: "2026-12-11"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---

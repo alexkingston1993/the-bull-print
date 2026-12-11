@@ -1,6 +1,8 @@
 🐂 *THE BULL PRINT — DAILY MARKET INTELLIGENCE BRIEF*
 
 📊 *Top Research Dossiers Today:*
+• Robot Startup Cash Crunch Leaves Employees High and Dry: Institutional Market Breakdown
+  👉 https://bullprintmedia.com/articles/robot-startup-cash-crunch-leaves-employees-high
 • Silver Crashes ₹56,000 & Gold Drops: Why Big Banks Are Shaking Out Everyday Investors
   👉 https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-11-06-1311-ist
 • AI Data Center Power Purchase Agreements: Small Modular Nuclear Reactor (SMR) Levelized Cost Forensics (2026)
@@ -9,8 +11,6 @@
   👉 https://bullprintmedia.com/articles/annuity-irr-calculation-vs-mutual-fund-swp-payout-forensics
 • Strait of Hormuz Crude Tanker Freight Rate Spikes: War-Risk Underwriting and VLCC Route Forensics (2026)
   👉 https://bullprintmedia.com/articles/strait-of-hormuz-crude-tanker-freight-rates-war-risk-insurance
-• SEBI New F&O Margin Framework & Weekly Index Expiry Rules: Complete Retail Option Trader Forensics (2026)
-  👉 https://bullprintmedia.com/articles/sebi-new-fo-margin-framework-weekly-expiry-rules-retail-traders
 
 🧮 *Free Crypto 115BBH Tax & SIP Calculators:* https://bullprintmedia.com/calculators
 🔍 *2,643 NSE/BSE Stock Screener:* https://bullprintmedia.com/screener
