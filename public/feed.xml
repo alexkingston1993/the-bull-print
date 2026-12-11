@@ -2,9 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-11T03:06:36Z</updated>
+  <updated>2026-12-11T04:57:23Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Salesforce Earnings Plunge Exposes Wall Street AI Growth Fears: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/salesforce-earnings-plunge-exposes-wall-street-a" />
+    <id>https://bullprintmedia.com/articles/salesforce-earnings-plunge-exposes-wall-street-a</id>
+    <updated>2026-12-11T04:57:23Z</updated>
+    <summary>Salesforce Earnings Plunge Exposes Wall Street AI Growth Fears: Institutional Market Breakdown</summary>
+  </entry>
+  <entry>
+    <title>Big Foreign Banks Sell ₹3,200 Cr Before the Bell: The Ultimate Beginner Market Guide</title>
+    <link href="https://bullprintmedia.com/articles/big-foreign-banks-sell-3200-cr-before-the-bell-the-ultima-2026-12-11-0428-ist" />
+    <id>https://bullprintmedia.com/articles/big-foreign-banks-sell-3200-cr-before-the-bell-the-ultima-2026-12-11-0428-ist</id>
+    <updated>2026-12-11T04:30:08Z</updated>
+    <summary>Big Foreign Banks Sell ₹3,200 Cr Before the Bell: The Ultimate Beginner Market Guide</summary>
+  </entry>
   <entry>
     <title>The Energy Fast-Track: Who Really Pays for the Grid?: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/the-energy-fast-track-who-really-pays-for-the-gr" />
@@ -200,19 +214,5 @@
     <id>https://bullprintmedia.com/articles/social-security-age-62-warning-locks-in-45--life</id>
     <updated>2026-12-10T00:26:18Z</updated>
     <summary>Social Security Age 62 Warning Locks in 45% Lifetime Benefit Cut: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>Surging Oil Prices Trap Global Supply: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/surging-oil-prices-trap-global-supply" />
-    <id>https://bullprintmedia.com/articles/surging-oil-prices-trap-global-supply</id>
-    <updated>2026-12-09T22:44:27Z</updated>
-    <summary>Surging Oil Prices Trap Global Supply: Institutional Market Breakdown</summary>
-  </entry>
-  <entry>
-    <title>Silver Crashes ₹56,000 &amp; Gold Drops: Why Big Banks Are Shaking Out Everyday Investors</title>
-    <link href="https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-11-27-1301-ist" />
-    <id>https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-11-27-1301-ist</id>
-    <updated>2026-12-09T20:34:20Z</updated>
-    <summary>Silver Crashes ₹56,000 &amp;amp; Gold Drops: Why Big Banks Are Shaking Out Everyday Investors</summary>
   </entry>
 </feed>

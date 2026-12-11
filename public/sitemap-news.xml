@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/salesforce-earnings-plunge-exposes-wall-street-a</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T04:57:23Z</news:publication_date>
+      <news:title>Salesforce Earnings Plunge Exposes Wall Street AI Growth Fears: Institutional Market Breakdown</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bullprintmedia.com/articles/big-foreign-banks-sell-3200-cr-before-the-bell-the-ultima-2026-12-11-0428-ist</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T04:30:08Z</news:publication_date>
+      <news:title>Big Foreign Banks Sell ₹3,200 Cr Before the Bell: The Ultimate Beginner Market Guide</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/the-energy-fast-track-who-really-pays-for-the-gr</loc>
     <news:news>
       <news:publication>
@@ -307,28 +329,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T00:26:18Z</news:publication_date>
       <news:title>Social Security Age 62 Warning Locks in 45% Lifetime Benefit Cut: Institutional Market Breakdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/surging-oil-prices-trap-global-supply</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T22:44:27Z</news:publication_date>
-      <news:title>Surging Oil Prices Trap Global Supply: Institutional Market Breakdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-11-27-1301-ist</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T20:34:20Z</news:publication_date>
-      <news:title>Silver Crashes ₹56,000 &amp; Gold Drops: Why Big Banks Are Shaking Out Everyday Investors</news:title>
     </news:news>
   </url>
 </urlset>

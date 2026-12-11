@@ -1,16 +1,16 @@
 🐂 *THE BULL PRINT — DAILY MARKET INTELLIGENCE BRIEF*
 
 📊 *Top Research Dossiers Today:*
+• Salesforce Earnings Plunge Exposes Wall Street AI Growth Fears: Institutional Market Breakdown
+  👉 https://bullprintmedia.com/articles/salesforce-earnings-plunge-exposes-wall-street-a
+• Big Foreign Banks Sell ₹3,200 Cr Before the Bell: The Ultimate Beginner Market Guide
+  👉 https://bullprintmedia.com/articles/big-foreign-banks-sell-3200-cr-before-the-bell-the-ultima-2026-12-11-0428-ist
 • The Energy Fast-Track: Who Really Pays for the Grid?: Institutional Market Breakdown
   👉 https://bullprintmedia.com/articles/the-energy-fast-track-who-really-pays-for-the-gr
 • The Warsh Pivot: Decoding the Fed’s Next Sovereign Liquidity Crisis
   👉 https://bullprintmedia.com/articles/the-warsh-pivot-decoding-the-feds-next-sovereig
 • The GME Dilution: Why GameStop Doubled Your Supply
   👉 https://bullprintmedia.com/articles/the-gme-dilution-why-gamestop-doubled-your-suppl
-• Silver Crashes ₹56,000 & Gold Drops: Why Big Banks Are Shaking Out Everyday Investors
-  👉 https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-11-11-1257-ist
-• DoubleLine Warns of Classic Signs of Credit Deterioration
-  👉 https://bullprintmedia.com/articles/doubleline-warns-of-classic-signs-of-credit-dete
 
 🧮 *Free Crypto 115BBH Tax & SIP Calculators:* https://bullprintmedia.com/calculators
 🔍 *2,643 NSE/BSE Stock Screener:* https://bullprintmedia.com/screener
