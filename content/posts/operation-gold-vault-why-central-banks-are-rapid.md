@@ -3,7 +3,7 @@ title: "Operation Gold Vault: Why Central Banks Are Rapidly Repatriating Physica
 slug: "operation-gold-vault-why-central-banks-are-rapid"
 description: "Comprehensive forensic analysis of Operation Gold Vault: Why Central Banks Are Rapidly Repatriating Physical Reserves Amid Rising Sanctions Risk by The Bull Print."
 youtube_video_id: "is1ryD7M8Ik"
-date: "2026-10-24"
+date: "2026-12-11"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---

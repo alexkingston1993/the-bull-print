@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-11T20:34:01Z</updated>
+  <updated>2026-12-11T22:44:08Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Operation Gold Vault: Why Central Banks Are Rapidly Repatriating Physical Reserves Amid Rising Sanctions Risk: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/operation-gold-vault-why-central-banks-are-rapid" />
+    <id>https://bullprintmedia.com/articles/operation-gold-vault-why-central-banks-are-rapid</id>
+    <updated>2026-12-11T22:44:08Z</updated>
+    <summary>Operation Gold Vault: Why Central Banks Are Rapidly Repatriating Physical Reserves Amid Rising Sanctions Risk: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>OpenAI 2027 IPO Delay: The Multi-Year Liquidity Lock-up: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/openai-2027-ipo-delay-the-multi-year-liquidity-l" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-10-1419-ist</id>
     <updated>2026-12-10T14:19:45Z</updated>
     <summary>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</summary>
-  </entry>
-  <entry>
-    <title>The Logistics Synergy Collapse: Why the Tesla-SpaceX Split Matters: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/the-logistics-synergy-collapse-why-the-tesla-spa" />
-    <id>https://bullprintmedia.com/articles/the-logistics-synergy-collapse-why-the-tesla-spa</id>
-    <updated>2026-12-10T12:33:22Z</updated>
-    <summary>The Logistics Synergy Collapse: Why the Tesla-SpaceX Split Matters: Institutional Market Breakdown</summary>
   </entry>
 </feed>

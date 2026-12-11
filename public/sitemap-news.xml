@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/operation-gold-vault-why-central-banks-are-rapid</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T22:44:08Z</news:publication_date>
+      <news:title>Operation Gold Vault: Why Central Banks Are Rapidly Repatriating Physical Reserves Amid Rising Sanctions Risk: Institutional Market Breakdown</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/openai-2027-ipo-delay-the-multi-year-liquidity-l</loc>
     <news:news>
       <news:publication>
@@ -318,17 +329,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T14:19:45Z</news:publication_date>
       <news:title>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/the-logistics-synergy-collapse-why-the-tesla-spa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:33:22Z</news:publication_date>
-      <news:title>The Logistics Synergy Collapse: Why the Tesla-SpaceX Split Matters: Institutional Market Breakdown</news:title>
     </news:news>
   </url>
 </urlset>
