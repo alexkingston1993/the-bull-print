@@ -3,7 +3,7 @@ title: "Semiconductor Dominance Drives Global Geopolitical Standoff: Institution
 slug: "semiconductor-dominance-drives-global-geopolitic"
 description: "Comprehensive forensic analysis of Semiconductor Dominance Drives Global Geopolitical Standoff by The Bull Print."
 youtube_video_id: "i8w_EKNCfIc"
-date: "2026-10-24"
+date: "2026-12-11"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---

@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-11T10:10:49Z</updated>
+  <updated>2026-12-11T10:55:56Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Semiconductor Dominance Drives Global Geopolitical Standoff: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/semiconductor-dominance-drives-global-geopolitic" />
+    <id>https://bullprintmedia.com/articles/semiconductor-dominance-drives-global-geopolitic</id>
+    <updated>2026-12-11T10:55:56Z</updated>
+    <summary>Semiconductor Dominance Drives Global Geopolitical Standoff: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</title>
     <link href="https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-11-0852-ist" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-11-05-1328-ist</id>
     <updated>2026-12-10T04:57:29Z</updated>
     <summary>Silver Crashes ₹56,000 &amp;amp; Gold Drops: Why Big Banks Are Shaking Out Everyday Investors</summary>
-  </entry>
-  <entry>
-    <title>Big Foreign Banks Sell ₹3,200 Cr Before the Bell: The Ultimate Beginner Market Guide</title>
-    <link href="https://bullprintmedia.com/articles/big-foreign-banks-sell-3200-cr-before-the-bell-the-ultima-2026-12-10-0428-ist" />
-    <id>https://bullprintmedia.com/articles/big-foreign-banks-sell-3200-cr-before-the-bell-the-ultima-2026-12-10-0428-ist</id>
-    <updated>2026-12-10T04:29:28Z</updated>
-    <summary>Big Foreign Banks Sell ₹3,200 Cr Before the Bell: The Ultimate Beginner Market Guide</summary>
   </entry>
 </feed>
