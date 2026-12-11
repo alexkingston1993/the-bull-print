@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-11T08:27:15Z</updated>
+  <updated>2026-12-11T10:10:49Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</title>
+    <link href="https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-11-0852-ist" />
+    <id>https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-11-0852-ist</id>
+    <updated>2026-12-11T08:52:40Z</updated>
+    <summary>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</summary>
+  </entry>
   <entry>
     <title>Robot Startup Cash Crunch Leaves Employees High and Dry: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/robot-startup-cash-crunch-leaves-employees-high" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/big-foreign-banks-sell-3200-cr-before-the-bell-the-ultima-2026-12-10-0428-ist</id>
     <updated>2026-12-10T04:29:28Z</updated>
     <summary>Big Foreign Banks Sell ₹3,200 Cr Before the Bell: The Ultimate Beginner Market Guide</summary>
-  </entry>
-  <entry>
-    <title>The $2 Trillion Whiplash: Nvidia’s ETF Chaos: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/the--2-trillion-whiplash-nvidias-etf-chaos" />
-    <id>https://bullprintmedia.com/articles/the--2-trillion-whiplash-nvidias-etf-chaos</id>
-    <updated>2026-12-10T03:06:11Z</updated>
-    <summary>The $2 Trillion Whiplash: Nvidia’s ETF Chaos: Institutional Market Breakdown</summary>
   </entry>
 </feed>
