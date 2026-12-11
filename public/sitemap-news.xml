@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-11-0626-ist</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:27:23Z</news:publication_date>
+      <news:title>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/salesforce-earnings-plunge-exposes-wall-street-a</loc>
     <news:news>
       <news:publication>
@@ -206,7 +217,7 @@
         <news:name>The Bull Print</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T06:35:01Z</news:publication_date>
+      <news:publication_date>2026-12-11T06:34:57Z</news:publication_date>
       <news:title>AI Data Center Power Purchase Agreements: Small Modular Nuclear Reactor (SMR) Levelized Cost Forensics (2026)</news:title>
     </news:news>
   </url>
@@ -217,7 +228,7 @@
         <news:name>The Bull Print</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T06:35:01Z</news:publication_date>
+      <news:publication_date>2026-12-11T06:34:57Z</news:publication_date>
       <news:title>Fixed Annuity Internal Rate of Return (IRR) vs Mutual Fund SWP: Real Inflation-Adjusted Payout Forensics (2026)</news:title>
     </news:news>
   </url>
@@ -228,7 +239,7 @@
         <news:name>The Bull Print</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T06:35:01Z</news:publication_date>
+      <news:publication_date>2026-12-11T06:34:57Z</news:publication_date>
       <news:title>Strait of Hormuz Crude Tanker Freight Rate Spikes: War-Risk Underwriting and VLCC Route Forensics (2026)</news:title>
     </news:news>
   </url>
@@ -239,7 +250,7 @@
         <news:name>The Bull Print</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T06:35:01Z</news:publication_date>
+      <news:publication_date>2026-12-11T06:34:57Z</news:publication_date>
       <news:title>SEBI New F&amp;O Margin Framework &amp; Weekly Index Expiry Rules: Complete Retail Option Trader Forensics (2026)</news:title>
     </news:news>
   </url>
@@ -250,7 +261,7 @@
         <news:name>The Bull Print</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T06:35:01Z</news:publication_date>
+      <news:publication_date>2026-12-11T06:34:57Z</news:publication_date>
       <news:title>How Much Tax on ₹1 Lakh Crypto Profit in India? Section 115BBH &amp; 194S Complete Forensic Guide (2026)</news:title>
     </news:news>
   </url>
@@ -318,17 +329,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T00:31:48Z</news:publication_date>
       <news:title>Broadcom Chip Revenue Doubling Masks Fab Bottlenecks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/social-security-age-62-warning-locks-in-45--life</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T00:26:18Z</news:publication_date>
-      <news:title>Social Security Age 62 Warning Locks in 45% Lifetime Benefit Cut: Institutional Market Breakdown</news:title>
     </news:news>
   </url>
 </urlset>
