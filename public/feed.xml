@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-11T10:55:56Z</updated>
+  <updated>2026-12-11T12:33:45Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>The $3 Trillion Handover: How China’s Wealth Succession Will Break Markets: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/the--3-trillion-handover-how-chinas-wealth-succ" />
+    <id>https://bullprintmedia.com/articles/the--3-trillion-handover-how-chinas-wealth-succ</id>
+    <updated>2026-12-11T12:33:45Z</updated>
+    <summary>The $3 Trillion Handover: How China’s Wealth Succession Will Break Markets: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>Semiconductor Dominance Drives Global Geopolitical Standoff: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/semiconductor-dominance-drives-global-geopolitic" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-10-0627-ist</id>
     <updated>2026-12-10T06:28:15Z</updated>
     <summary>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</summary>
-  </entry>
-  <entry>
-    <title>Silver Crashes ₹56,000 &amp; Gold Drops: Why Big Banks Are Shaking Out Everyday Investors</title>
-    <link href="https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-11-05-1328-ist" />
-    <id>https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-11-05-1328-ist</id>
-    <updated>2026-12-10T04:57:29Z</updated>
-    <summary>Silver Crashes ₹56,000 &amp;amp; Gold Drops: Why Big Banks Are Shaking Out Everyday Investors</summary>
   </entry>
 </feed>

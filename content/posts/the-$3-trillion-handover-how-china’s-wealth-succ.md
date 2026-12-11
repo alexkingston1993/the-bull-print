@@ -3,7 +3,7 @@ title: "The $3 Trillion Handover: How China’s Wealth Succession Will Break Mar
 slug: "the-$3-trillion-handover-how-china’s-wealth-succ"
 description: "Comprehensive forensic analysis of The $3 Trillion Handover: How China’s Wealth Succession Will Break Markets by The Bull Print."
 youtube_video_id: "TfoGfkQAqeg"
-date: "2026-10-24"
+date: "2026-12-11"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
