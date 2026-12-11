@@ -1,14 +1,14 @@
 {
   "provider": "vercel-edge-cron",
-  "session": "market_open",
-  "timestamp": "2026-12-11T03:29:26.654Z",
+  "session": "mid_day",
+  "timestamp": "2026-12-11T09:32:18.561Z",
   "crypto_sync": {
     "status": "SUCCESS",
     "source": "Binance Official 24hr Ticker",
     "pairs_updated": 245,
-    "btc_usd": 46744.91,
-    "eth_usd": 1452.55,
-    "sol_usd": 58.04
+    "btc_usd": 46563.25,
+    "eth_usd": 1442.6,
+    "sol_usd": 56.93
   },
   "stocks_sync": {
     "status": "SUCCESS",
@@ -16,41 +16,41 @@
     "sample": [
       {
         "symbol": "RELIANCE",
-        "cmp": "₹ 1,278.80",
-        "cmp_num": 1278.8,
-        "chg": -3.48
+        "cmp": "₹ 1,286.20",
+        "cmp_num": 1286.2,
+        "chg": 0.58
       },
       {
         "symbol": "TCS",
-        "cmp": "₹ 2,670.10",
-        "cmp_num": 2670.1,
-        "chg": -0.85
+        "cmp": "₹ 2,648.50",
+        "cmp_num": 2648.5,
+        "chg": -0.81
       },
       {
         "symbol": "HDFCBANK",
-        "cmp": "₹ 854.00",
-        "cmp_num": 854,
-        "chg": -1.44
+        "cmp": "₹ 869.55",
+        "cmp_num": 869.55,
+        "chg": 1.82
       },
       {
         "symbol": "BHARTIARTL",
-        "cmp": "₹ 2,000.00",
-        "cmp_num": 2000,
-        "chg": -1.52
+        "cmp": "₹ 2,022.10",
+        "cmp_num": 2022.1,
+        "chg": 1.1
       },
       {
         "symbol": "ICICIBANK",
-        "cmp": "₹ 1,660.00",
-        "cmp_num": 1660,
-        "chg": -0.32
+        "cmp": "₹ 1,671.80",
+        "cmp_num": 1671.8,
+        "chg": 0.71
       }
     ]
   },
   "articles_audit": {
     "status": "WARNING",
-    "total_articles": 60,
+    "total_articles": 52,
     "missing_thumbnails": 5,
-    "sample_thumbnail": "/brand_assets/opengraph_social_card_1200x630.webp"
+    "sample_thumbnail": "/assets/editorial/robot-startup-cash-crunch-leaves-employees-high.webp"
   },
   "seo_audit": {
     "status": "EXCELLENT",
@@ -66,5 +66,5 @@
   "github_sync": {
     "status": "SKIPPED"
   },
-  "duration_ms": 2662
+  "duration_ms": 2624
 }
