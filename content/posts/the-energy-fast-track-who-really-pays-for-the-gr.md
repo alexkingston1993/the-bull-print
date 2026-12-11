@@ -3,7 +3,7 @@ title: "The Energy Fast-Track: Who Really Pays for the Grid?: Institutional Mark
 slug: "the-energy-fast-track-who-really-pays-for-the-gr"
 description: "Comprehensive forensic analysis of The Energy Fast-Track: Who Really Pays for the Grid? by The Bull Print."
 youtube_video_id: "eYR_q-9ghSg"
-date: "2026-10-24"
+date: "2026-12-11"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---

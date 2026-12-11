@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-11T02:48:10Z</updated>
+  <updated>2026-12-11T03:06:36Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>The Energy Fast-Track: Who Really Pays for the Grid?: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/the-energy-fast-track-who-really-pays-for-the-gr" />
+    <id>https://bullprintmedia.com/articles/the-energy-fast-track-who-really-pays-for-the-gr</id>
+    <updated>2026-12-11T03:06:36Z</updated>
+    <summary>The Energy Fast-Track: Who Really Pays for the Grid?: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>The Warsh Pivot: Decoding the Fed’s Next Sovereign Liquidity Crisis</title>
     <link href="https://bullprintmedia.com/articles/the-warsh-pivot-decoding-the-feds-next-sovereig" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-11-27-1301-ist</id>
     <updated>2026-12-09T20:34:20Z</updated>
     <summary>Silver Crashes ₹56,000 &amp;amp; Gold Drops: Why Big Banks Are Shaking Out Everyday Investors</summary>
-  </entry>
-  <entry>
-    <title>The $1,500 Secret: Forensics of a $2.4M Household Lie: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/the--1-500-secret-forensics-of-a--2-4m-household" />
-    <id>https://bullprintmedia.com/articles/the--1-500-secret-forensics-of-a--2-4m-household</id>
-    <updated>2026-12-09T19:15:39Z</updated>
-    <summary>The $1,500 Secret: Forensics of a $2.4M Household Lie: Institutional Market Breakdown</summary>
   </entry>
 </feed>
