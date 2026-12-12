@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-12T08:27:23Z</updated>
+  <updated>2026-12-12T10:55:49Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Nifty Today: Bears Tighten Grip as Nifty Cracks Critical Support | Full Analysis &amp; Derivative Setup</title>
+    <link href="https://bullprintmedia.com/articles/nifty-market-analysis-2026-10-23-0941-ist" />
+    <id>https://bullprintmedia.com/articles/nifty-market-analysis-2026-10-23-0941-ist</id>
+    <updated>2026-12-12T10:55:49Z</updated>
+    <summary>Nifty Today: Bears Tighten Grip as Nifty Cracks Critical Support | Full Analysis &amp;amp; Derivative Setup</summary>
+  </entry>
   <entry>
     <title>Nvidia Delay Exposes Silicon Protocol Flaws: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/nvidia-delay-exposes-silicon-protocol-flaws" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/indian-stock-market-guide-for-beginners-what-big-bank-selli-2026-12-11-0626-ist</id>
     <updated>2026-12-11T06:27:23Z</updated>
     <summary>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</summary>
-  </entry>
-  <entry>
-    <title>Salesforce Earnings Plunge Exposes Wall Street AI Growth Fears: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/salesforce-earnings-plunge-exposes-wall-street-a" />
-    <id>https://bullprintmedia.com/articles/salesforce-earnings-plunge-exposes-wall-street-a</id>
-    <updated>2026-12-11T04:57:23Z</updated>
-    <summary>Salesforce Earnings Plunge Exposes Wall Street AI Growth Fears: Institutional Market Breakdown</summary>
   </entry>
 </feed>

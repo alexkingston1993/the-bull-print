@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/nifty-market-analysis-2026-10-23-0941-ist</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T10:55:49Z</news:publication_date>
+      <news:title>Nifty Today: Bears Tighten Grip as Nifty Cracks Critical Support | Full Analysis &amp; Derivative Setup</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/nvidia-delay-exposes-silicon-protocol-flaws</loc>
     <news:news>
       <news:publication>
@@ -318,17 +329,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T06:27:23Z</news:publication_date>
       <news:title>Indian Stock Market Guide for Beginners: What Big Bank Selling Means for Your Family Savings</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/salesforce-earnings-plunge-exposes-wall-street-a</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T04:57:23Z</news:publication_date>
-      <news:title>Salesforce Earnings Plunge Exposes Wall Street AI Growth Fears: Institutional Market Breakdown</news:title>
     </news:news>
   </url>
 </urlset>
