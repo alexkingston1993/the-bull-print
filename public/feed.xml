@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-12T04:24:13Z</updated>
+  <updated>2026-12-12T04:57:39Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Nifty Today: Bears Tighten Grip as Nifty Cracks Critical Support | Full Analysis &amp; Derivative Setup</title>
+    <link href="https://bullprintmedia.com/articles/nifty-market-analysis-2026-10-23-1529-ist" />
+    <id>https://bullprintmedia.com/articles/nifty-market-analysis-2026-10-23-1529-ist</id>
+    <updated>2026-12-12T04:57:39Z</updated>
+    <summary>Nifty Today: Bears Tighten Grip as Nifty Cracks Critical Support | Full Analysis &amp;amp; Derivative Setup</summary>
+  </entry>
   <entry>
     <title>Single-Stock ETF Volatility Traps Retail Traders: Institutional Market Breakdown</title>
     <link href="https://bullprintmedia.com/articles/single-stock-etf-volatility-traps-retail-traders" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/the-warsh-pivot-decoding-the-feds-next-sovereig</id>
     <updated>2026-12-11T02:25:18Z</updated>
     <summary>The Warsh Pivot: Decoding the Fed’s Next Sovereign Liquidity Crisis</summary>
-  </entry>
-  <entry>
-    <title>The GME Dilution: Why GameStop Doubled Your Supply</title>
-    <link href="https://bullprintmedia.com/articles/the-gme-dilution-why-gamestop-doubled-your-suppl" />
-    <id>https://bullprintmedia.com/articles/the-gme-dilution-why-gamestop-doubled-your-suppl</id>
-    <updated>2026-12-11T00:32:00Z</updated>
-    <summary>The GME Dilution: Why GameStop Doubled Your Supply</summary>
   </entry>
 </feed>
