@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-12T02:48:37Z</updated>
+  <updated>2026-12-12T03:06:59Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Single-Stock ETF Volatility Traps Retail Traders: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/single-stock-etf-volatility-traps-retail-traders" />
+    <id>https://bullprintmedia.com/articles/single-stock-etf-volatility-traps-retail-traders</id>
+    <updated>2026-12-12T03:06:58Z</updated>
+    <summary>Single-Stock ETF Volatility Traps Retail Traders: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>10-Year Treasury Yield Plunges in December Relief</title>
     <link href="https://bullprintmedia.com/articles/10-year-treasury-yield-plunges-in-december-relie" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/doubleline-warns-of-classic-signs-of-credit-dete</id>
     <updated>2026-12-11T00:24:21Z</updated>
     <summary>DoubleLine Warns of Classic Signs of Credit Deterioration</summary>
-  </entry>
-  <entry>
-    <title>Silicon Siege: The U.S.-China Battle for 2nm Dominance: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/silicon-siege-the-u-s--china-battle-for-2nm-domi" />
-    <id>https://bullprintmedia.com/articles/silicon-siege-the-u-s--china-battle-for-2nm-domi</id>
-    <updated>2026-12-10T22:44:13Z</updated>
-    <summary>Silicon Siege: The U.S.-China Battle for 2nm Dominance: Institutional Market Breakdown</summary>
   </entry>
 </feed>

@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bullprintmedia.com/articles/single-stock-etf-volatility-traps-retail-traders</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Bull Print</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T03:06:58Z</news:publication_date>
+      <news:title>Single-Stock ETF Volatility Traps Retail Traders: Institutional Market Breakdown</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bullprintmedia.com/articles/10-year-treasury-yield-plunges-in-december-relie</loc>
     <news:news>
       <news:publication>
@@ -318,17 +329,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T00:24:21Z</news:publication_date>
       <news:title>DoubleLine Warns of Classic Signs of Credit Deterioration</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bullprintmedia.com/articles/silicon-siege-the-u-s--china-battle-for-2nm-domi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Bull Print</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T22:44:13Z</news:publication_date>
-      <news:title>Silicon Siege: The U.S.-China Battle for 2nm Dominance: Institutional Market Breakdown</news:title>
     </news:news>
   </url>
 </urlset>

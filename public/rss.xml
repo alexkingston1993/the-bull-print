@@ -5,9 +5,17 @@
     <link>https://bullprintmedia.com</link>
     <description>Institutional Indian equity research, crypto tax audits, and macro intelligence.</description>
     <language>en-in</language>
-    <lastBuildDate>Sat, 12 Dec 2026 02:48:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:06:59 +0000</lastBuildDate>
     <atom:link href="https://bullprintmedia.com/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>Single-Stock ETF Volatility Traps Retail Traders: Institutional Market Breakdown</title>
+      <link>https://bullprintmedia.com/articles/single-stock-etf-volatility-traps-retail-traders</link>
+      <guid isPermaLink="true">https://bullprintmedia.com/articles/single-stock-etf-volatility-traps-retail-traders</guid>
+      <pubDate>Sat, 12 Dec 2026 03:06:58 +0000</pubDate>
+      <description>Single-Stock ETF Volatility Traps Retail Traders: Institutional Market Breakdown</description>
+      <enclosure url="https://bullprintmedia.com/brand_assets/opengraph_social_card_1200x630.webp" type="image/webp" length="50000" />
+    </item>
     <item>
       <title>10-Year Treasury Yield Plunges in December Relief</title>
       <link>https://bullprintmedia.com/articles/10-year-treasury-yield-plunges-in-december-relie</link>
@@ -238,14 +246,6 @@
       <guid isPermaLink="true">https://bullprintmedia.com/articles/doubleline-warns-of-classic-signs-of-credit-dete</guid>
       <pubDate>Fri, 11 Dec 2026 00:24:21 +0000</pubDate>
       <description>DoubleLine Warns of Classic Signs of Credit Deterioration</description>
-      <enclosure url="https://bullprintmedia.com/brand_assets/opengraph_social_card_1200x630.webp" type="image/webp" length="50000" />
-    </item>
-    <item>
-      <title>Silicon Siege: The U.S.-China Battle for 2nm Dominance: Institutional Market Breakdown</title>
-      <link>https://bullprintmedia.com/articles/silicon-siege-the-u-s--china-battle-for-2nm-domi</link>
-      <guid isPermaLink="true">https://bullprintmedia.com/articles/silicon-siege-the-u-s--china-battle-for-2nm-domi</guid>
-      <pubDate>Thu, 10 Dec 2026 22:44:13 +0000</pubDate>
-      <description>Silicon Siege: The U.S.-China Battle for 2nm Dominance: Institutional Market Breakdown</description>
       <enclosure url="https://bullprintmedia.com/brand_assets/opengraph_social_card_1200x630.webp" type="image/webp" length="50000" />
     </item>
   </channel>
