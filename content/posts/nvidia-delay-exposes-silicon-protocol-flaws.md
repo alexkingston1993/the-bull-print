@@ -3,7 +3,7 @@ title: "Nvidia Delay Exposes Silicon Protocol Flaws: Institutional Market Breakd
 slug: "nvidia-delay-exposes-silicon-protocol-flaws"
 description: "Comprehensive forensic analysis of Nvidia Delay Exposes Silicon Protocol Flaws by The Bull Print."
 youtube_video_id: "hru0oNYTd2M"
-date: "2026-10-24"
+date: "2026-12-12"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
