@@ -3,7 +3,7 @@ title: "Nvidia’s Ghost Inventory: The U.S.-China Tech Tension Trap: Institutio
 slug: "nvidia’s-ghost-inventory-the-u.s.-china-tech-ten"
 description: "Comprehensive forensic analysis of Nvidia’s Ghost Inventory: The U.S.-China Tech Tension Trap by The Bull Print."
 youtube_video_id: "xyXUj_ezFCM"
-date: "2026-10-24"
+date: "2026-12-12"
 author: "Alex from Chennai"
 reading_time: "8 min read"
 ---
