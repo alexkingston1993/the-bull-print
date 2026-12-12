@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-12T06:52:44Z</updated>
+  <updated>2026-12-12T06:58:39Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <entry>
+    <title>Principal Financial 401(k) Lockdown: Cyber Strike Freezes Funds: Institutional Market Breakdown</title>
+    <link href="https://bullprintmedia.com/articles/principal-financial-401-k--lockdown-cyber-strike" />
+    <id>https://bullprintmedia.com/articles/principal-financial-401-k--lockdown-cyber-strike</id>
+    <updated>2026-12-12T06:58:39Z</updated>
+    <summary>Principal Financial 401(k) Lockdown: Cyber Strike Freezes Funds: Institutional Market Breakdown</summary>
+  </entry>
   <entry>
     <title>AI Data Center Power Purchase Agreements: Small Modular Nuclear Reactor (SMR) Levelized Cost Forensics (2026)</title>
     <link href="https://bullprintmedia.com/articles/ai-data-center-power-agreements-small-modular-nuclear-reactors-smr" />
@@ -207,12 +214,5 @@
     <id>https://bullprintmedia.com/articles/big-foreign-banks-sell-3200-cr-before-the-bell-the-ultima-2026-12-11-0428-ist</id>
     <updated>2026-12-11T04:30:08Z</updated>
     <summary>Big Foreign Banks Sell ₹3,200 Cr Before the Bell: The Ultimate Beginner Market Guide</summary>
-  </entry>
-  <entry>
-    <title>The Energy Fast-Track: Who Really Pays for the Grid?: Institutional Market Breakdown</title>
-    <link href="https://bullprintmedia.com/articles/the-energy-fast-track-who-really-pays-for-the-gr" />
-    <id>https://bullprintmedia.com/articles/the-energy-fast-track-who-really-pays-for-the-gr</id>
-    <updated>2026-12-11T03:06:36Z</updated>
-    <summary>The Energy Fast-Track: Who Really Pays for the Grid?: Institutional Market Breakdown</summary>
   </entry>
 </feed>
