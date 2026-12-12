@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Bull Print — Dalal Street &amp; Macro Forensics</title>
   <id>https://bullprintmedia.com/</id>
-  <updated>2026-12-12T03:06:59Z</updated>
+  <updated>2026-12-12T04:24:13Z</updated>
   <link href="https://bullprintmedia.com/feed.xml" rel="self" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
   <entry>
@@ -13,11 +13,25 @@
     <summary>Single-Stock ETF Volatility Traps Retail Traders: Institutional Market Breakdown</summary>
   </entry>
   <entry>
+    <title>The Aftermath of an Icon: Berkshire Hathaway’s Succession Crisis</title>
+    <link href="https://bullprintmedia.com/articles/the-aftermath-of-an-icon-berkshire-hathaways-su" />
+    <id>https://bullprintmedia.com/articles/the-aftermath-of-an-icon-berkshire-hathaways-su</id>
+    <updated>2026-12-12T03:04:40Z</updated>
+    <summary>The Aftermath of an Icon: Berkshire Hathaway’s Succession Crisis</summary>
+  </entry>
+  <entry>
     <title>10-Year Treasury Yield Plunges in December Relief</title>
     <link href="https://bullprintmedia.com/articles/10-year-treasury-yield-plunges-in-december-relie" />
     <id>https://bullprintmedia.com/articles/10-year-treasury-yield-plunges-in-december-relie</id>
     <updated>2026-12-12T01:26:50Z</updated>
     <summary>10-Year Treasury Yield Plunges in December Relief</summary>
+  </entry>
+  <entry>
+    <title>Nvidia’s Secret Chip Supply Pivot Hides Margin Pressures</title>
+    <link href="https://bullprintmedia.com/articles/nvidias-secret-chip-supply-pivot-hides-margin-p" />
+    <id>https://bullprintmedia.com/articles/nvidias-secret-chip-supply-pivot-hides-margin-p</id>
+    <updated>2026-12-12T01:18:48Z</updated>
+    <summary>Nvidia’s Secret Chip Supply Pivot Hides Margin Pressures</summary>
   </entry>
   <entry>
     <title>Nvidia’s Secret Chip Supply Pivot Hides Margin Pressures</title>
@@ -200,19 +214,5 @@
     <id>https://bullprintmedia.com/articles/the-gme-dilution-why-gamestop-doubled-your-suppl</id>
     <updated>2026-12-11T00:32:00Z</updated>
     <summary>The GME Dilution: Why GameStop Doubled Your Supply</summary>
-  </entry>
-  <entry>
-    <title>Silver Crashes ₹56,000 &amp; Gold Drops: Why Big Banks Are Shaking Out Everyday Investors</title>
-    <link href="https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-11-11-1257-ist" />
-    <id>https://bullprintmedia.com/articles/silver-crashes-56000-gold-drops-why-big-banks-are-shaki-2026-11-11-1257-ist</id>
-    <updated>2026-12-11T00:26:59Z</updated>
-    <summary>Silver Crashes ₹56,000 &amp;amp; Gold Drops: Why Big Banks Are Shaking Out Everyday Investors</summary>
-  </entry>
-  <entry>
-    <title>DoubleLine Warns of Classic Signs of Credit Deterioration</title>
-    <link href="https://bullprintmedia.com/articles/doubleline-warns-of-classic-signs-of-credit-dete" />
-    <id>https://bullprintmedia.com/articles/doubleline-warns-of-classic-signs-of-credit-dete</id>
-    <updated>2026-12-11T00:24:21Z</updated>
-    <summary>DoubleLine Warns of Classic Signs of Credit Deterioration</summary>
   </entry>
 </feed>
