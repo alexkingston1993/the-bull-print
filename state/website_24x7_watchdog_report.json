@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-12T04:24:16.435312+00:00",
+  "timestamp": "2026-12-12T06:52:47.025387+00:00",
   "endpoints_checked": 14,
   "endpoint_failures": [],
   "xml_auto_repaired": [],
   "xml_invalid": [],
-  "posts_synced": 60,
+  "posts_synced": 50,
   "thumbnails_auto_repaired": 1,
   "guardian_seo_score": null,
   "guardian_articles_status": {},
